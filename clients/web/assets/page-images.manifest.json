@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "source": "shared/content/client-ui/hero.png",
+      "source_sha256": "4d2581d11a10e0a5ad10b7ea9d2c4b7deef63f12df86db5b9d5d67c30b4cbfd3",
+      "path": "assets/hero.webp",
+      "sha256": "a8caafe24d0a8c3ceed62bc6815bc2bec4d0db33c24838eaf85522da9f6f1cc3",
+      "source_bytes": 3079732,
+      "bytes": 371952,
+      "dimensions": [
+        2736,
+        1040
+      ],
+      "encoding": "WebP quality=92 method=6; original dimensions"
+    },
+    {
+      "source": "shared/content/client-ui/decks.png",
+      "source_sha256": "e837ed0ce4a3921ff26d575fb364bc56ee0d40f36253905353f49743f6262399",
+      "path": "assets/decks.webp",
+      "sha256": "038458465034d3c2c2d19753ddc7bba4771d0dee56f19f5b7a8755d0a99e8a07",
+      "source_bytes": 1047873,
+      "bytes": 193416,
+      "dimensions": [
+        1200,
+        520
+      ],
+      "encoding": "WebP quality=92 method=6; original dimensions"
+    },
+    {
+      "source": "shared/content/client-ui/puzzle.png",
+      "source_sha256": "b302d9b2a55e8286bfd481356d48ec29bd39a6e915c90ed00a04a3a94bebed0f",
+      "path": "assets/puzzle.webp",
+      "sha256": "78ab62d866de19f29c845894a72e19e62f889a99f728bd23fb1c7e3d057fb284",
+      "source_bytes": 982411,
+      "bytes": 168726,
+      "dimensions": [
+        1200,
+        520
+      ],
+      "encoding": "WebP quality=92 method=6; original dimensions"
+    },
+    {
+      "source": "shared/content/client-ui/academy.png",
+      "source_sha256": "cb35836857171d5236fec2405b4e52514370410ab12b2b41d76842e4758c5ab5",
+      "path": "assets/academy.webp",
+      "sha256": "229bb03fb1d618ecb7814aaae44d6b1236e6aab568a419a198c355c7f543399b",
+      "source_bytes": 1016075,
+      "bytes": 158926,
+      "dimensions": [
+        1200,
+        520
+      ],
+      "encoding": "WebP quality=92 method=6; original dimensions"
+    },
+    {
+      "source": "clients/web/assets/light-board.png",
+      "source_sha256": "02ec514619713404fc5a83e109b1cb87720601b3c9c478fe597f52f1cd8d494a",
+      "path": "assets/light-board.webp",
+      "sha256": "a7f976ed60784523fa1db931db83e38141865b2be9b500fada2ed1c9b6e78a34",
+      "source_bytes": 2570961,
+      "bytes": 311522,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "encoding": "WebP quality=92 method=6; original dimensions"
+    },
+    {
+      "source": "clients/web/assets/light-hall.png",
+      "source_sha256": "b795dc3a3803d959281c9074b8c1ddaf6b8b0292090003a60811d1aa86127af7",
+      "path": "assets/light-hall.webp",
+      "sha256": "f29919158242394c29e3635cf705ce83418a869bcf644593d196a5762bb9abd8",
+      "source_bytes": 2130654,
+      "bytes": 174998,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "encoding": "WebP quality=92 method=6; original dimensions"
+    }
+  ]
+}

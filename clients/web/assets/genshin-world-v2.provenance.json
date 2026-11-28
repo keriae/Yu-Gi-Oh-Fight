@@ -1,0 +1,24 @@
+{
+  "model": "gpt-image-2",
+  "workflow": ".text2image.md",
+  "prompt_file": "docs/design/light-ui-refinement/genshin-world-v2.prompt.txt",
+  "prompt": "Use case: stylized-concept\nAsset type: 原创二次元卡牌冒险游戏全屏界面背景，3840×2160，16:9 横版，完整连续风景。\nPrimary request: 为融合游戏王卡牌幻想与二次元开放世界氛围的高级游戏界面绘制一张安静、轻盈、精致的云海城邦背景。采用原神式清透日光与精致二次元游戏概念美术语言，但不复制任何具体游戏角色、标识、建筑地标或界面。\nScene/backdrop: 远处奶油白石城邦、细金边浮空塔与桥廊漂浮在柔软云海上，浅蓝晴空与空气透视。少量温暖金色树叶和白石台阶仅出现在最下方边缘。天空与远景有自然渐变和微妙空间层次，不是纯白背景，不是平涂色块。\nComposition/framing: 远景、极宽阔、舒展的 16:9 风景。地平线在画面约下方三分之一。建筑和云层尺度小，细节集中在远处和画面边缘，画面中央与左右大部分区域都安静、通透、留有自然空白，方便覆盖半透明卡组列表、侧栏、按钮和正文。不要近景人物，不要巨大雕像、龙身、翅膀、武器、卡牌或强烈轮廓；可以在很远的天空有唯一一条精巧的白龙，其横向长度不得超过整幅画面的 5%，如同天际飞鸟，绝不可成为巨大主体。\nLighting/mood: 清晨柔和漫射日光，轻微暖金反光，空气透明、宁静、优雅、轻快，视觉不拥挤。整体低至中对比，有精细但克制的 cel shading、手绘云层和淡蓝空气透视，具有商业二次元游戏背景美术质量。\nColor palette: 淡蓝、灰蓝、奶油白和柔和暖金。避免翠绿、青绿霓虹、过饱和电光或强烈黑白冲突。\nMaterials/textures: 细腻白石、柔云、微光金属，只使用极少装饰，避免花纹纹理铺满和卡牌边框图案。\nConstraints: 不画任何文字、logo、水印、字母、数字、UI、菜单、按钮、边框、卡牌、棋盘、六角格、拼贴或分格；无巨大前景人物/龙/翅膀；画面连续铺满，3840×2160。\n",
+  "requested_dimensions": [
+    3840,
+    2160
+  ],
+  "source_mime": "image/png",
+  "source_dimensions": [
+    1672,
+    941
+  ],
+  "source_sha256": "5e468452fe06efae7c93843429ac65a6d85d54eac13f22112e2c8a8fe5d2aabe",
+  "file": "genshin-world-v2.webp",
+  "mime": "image/webp",
+  "dimensions": [
+    1672,
+    941
+  ],
+  "sha256": "937dabe541aa6e3574a2173818e36e278881e7ce358af4350ea49d82eb26ccbf",
+  "art_direction": "Quiet pale-blue cloud sea, distant ivory-and-gold citadel, restrained foreground detail and a tiny distant dragon; suitable behind translucent UI."
+}

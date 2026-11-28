@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "attribute": 1,
+      "native_prefab": "SummonMonster_Bgeah_S2",
+      "sprite": "Sprite_Flame_01",
+      "color": {
+        "r": 0.14901961386203766,
+        "g": 0.062745101749897,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "sprite_scaler_fit_mode": 5,
+      "image": "/assets/mac-cutins/common/attribute-1.png"
+    },
+    {
+      "attribute": 2,
+      "native_prefab": "SummonMonster_Bgwtr_S2",
+      "sprite": "Sprite_Flame_01",
+      "color": {
+        "r": 0.0,
+        "g": 0.0784313753247261,
+        "b": 0.1882352977991104,
+        "a": 1.0
+      },
+      "sprite_scaler_fit_mode": 5,
+      "image": "/assets/mac-cutins/common/attribute-2.png"
+    },
+    {
+      "attribute": 4,
+      "native_prefab": "SummonMonster_Bgfie_S2",
+      "sprite": "Sprite_Flame_01",
+      "color": {
+        "r": 0.20000000298023224,
+        "g": 0.019607843831181526,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "sprite_scaler_fit_mode": 5,
+      "image": "/assets/mac-cutins/common/attribute-4.png"
+    },
+    {
+      "attribute": 8,
+      "native_prefab": "SummonMonster_Bgwid_S2",
+      "sprite": "Sprite_Flame_01",
+      "color": {
+        "r": 0.003921568859368563,
+        "g": 0.12156862765550613,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "sprite_scaler_fit_mode": 5,
+      "image": "/assets/mac-cutins/common/attribute-8.png"
+    },
+    {
+      "attribute": 16,
+      "native_prefab": "SummonMonster_Bglit_S2",
+      "sprite": "Sprite_Flame_01",
+      "color": {
+        "r": 0.16078431904315948,
+        "g": 0.16078431904315948,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "sprite_scaler_fit_mode": 5,
+      "image": "/assets/mac-cutins/common/attribute-16.png"
+    },
+    {
+      "attribute": 32,
+      "native_prefab": "SummonMonster_Bgdak_S2",
+      "sprite": "Sprite_Flame_01",
+      "color": {
+        "r": 0.0941176488995552,
+        "g": 0.0,
+        "b": 0.18039216101169586,
+        "a": 1.0
+      },
+      "sprite_scaler_fit_mode": 5,
+      "image": "/assets/mac-cutins/common/attribute-32.png"
+    },
+    {
+      "attribute": 64,
+      "native_prefab": "SummonMonster_Bgdve_S2",
+      "sprite": "Sprite_Flame_01",
+      "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 1.0
+      },
+      "sprite_scaler_fit_mode": 5,
+      "image": "/assets/mac-cutins/common/attribute-64.png"
+    }
+  ]
+}

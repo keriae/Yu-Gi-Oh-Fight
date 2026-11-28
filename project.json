@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "name": "Yu-Gi-Oh! Fight",
+  "targets": {
+    "macos": {
+      "status": "supported",
+      "host": "Darwin",
+      "build": "tools/client/build_macos.py",
+      "compile": "tools/client/compile_unity.py",
+      "profile": "platforms/macos/client.json",
+      "packages": {
+        "zip": "tools/client/package_macos_zip.py",
+        "dmg": "tools/client/package_macos_dmg.py"
+      }
+    },
+    "web": {
+      "status": "supported",
+      "build": "tools/build_web.py",
+      "compile": "tools/build_web.py",
+      "compile_args": ["--check"]
+    },
+    "windows": {"status": "planned"},
+    "ios": {"status": "planned"}
+  }
+}

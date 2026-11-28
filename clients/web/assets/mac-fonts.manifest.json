@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "name": "SourceHanSansSC-Bold",
+      "path": "assets/mac-body-bold.woff2",
+      "native_path": "assets/mac-fonts/SourceHanSansSC-Bold.otf",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/font_assets_all.bundle",
+      "sha256": "882d4b7c95317e497c4113398315dcccd1eb60afdfb2dbb445d2c96ea341ca9a",
+      "subset_characters": 5289
+    },
+    {
+      "name": "AtkDef",
+      "path": "assets/mac-card-atkdef.woff2",
+      "native_path": "assets/mac-fonts/AtkDef.ttf",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/font_assets_all.bundle",
+      "sha256": "6d9749c7a652fbd72ede4a1b1131b7558eebdb1b9fe37869d95546813327a5e6"
+    },
+    {
+      "name": "RenderFontEnglish",
+      "path": "assets/mac-card-english.woff2",
+      "native_path": "assets/mac-fonts/RenderFontEnglish.ttf",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/font_assets_all.bundle",
+      "sha256": "ced97909d5a421e2e4e683a71d441da16a6c0cc4414f20359f616f5224773941"
+    },
+    {
+      "name": "SourceHanSansSC-Medium",
+      "path": "assets/mac-body-medium.woff2",
+      "native_path": "assets/mac-fonts/SourceHanSansSC-Medium.otf",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/font_assets_all.bundle",
+      "sha256": "2a7bb6b8e4a65ca6a889945af54886419ce974bc18d57ac763cc053aa44ca021",
+      "subset_characters": 5289
+    },
+    {
+      "name": "RenderFontChineseSimplified",
+      "path": "assets/mac-card-chinese.woff2",
+      "native_path": "assets/mac-fonts/RenderFontChineseSimplified.ttf",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/font_assets_all.bundle",
+      "sha256": "910ebefd79a7cefe9292f6e7352af07952888c7a33c24e174f75237b378f7f83"
+    },
+    {
+      "name": "Yu-Gi-Oh! ITC Stone Serif M",
+      "path": "assets/mac-card-serif.woff2",
+      "native_path": "assets/mac-fonts/Yu-Gi-Oh! ITC Stone Serif M.ttf",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/font_assets_all.bundle",
+      "sha256": "b40b46a344dbc84ee8a487b4e74be669e24c0c0e9ada56f9f54454b5af5b9b25"
+    },
+    {
+      "name": "FOT-KafuTechnoStd-H",
+      "path": "assets/mac-lp.woff2",
+      "sha256": "ee586aaacea8d7fb915ec064540a80f0a646d6af852ce2d4451e71017bdd94cf",
+      "native_path": "assets/mac-fonts/FOT-KafuTechnoStd-H.otf",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/font_assets_all.bundle",
+      "subset_characters": "ASCII 32–126"
+    }
+  ]
+}

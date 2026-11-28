@@ -1,0 +1,1738 @@
+/* Adventure page materials. The native page sheets own every position, size,
+   card ratio and scroll viewport; this layer changes the light theme only. */
+:root[data-theme="light"] {
+  --gi-page-paper: rgba(244, 239, 229, .94);
+  --gi-page-rail: var(--gi-dark-glass);
+  --gi-page-reading-paper: rgba(244, 239, 229, .94);
+  --gi-page-text-veil: transparent;
+  --gi-page-backdrop: none;
+  --gi-page-tile-start: rgba(248, 241, 226, .95);
+  --gi-page-tile-end: rgba(231, 221, 200, .95);
+  --gi-page-caption-start: rgba(245, 237, 221, .95);
+  --gi-page-caption-end: rgba(238, 228, 207, .95);
+  --gi-editor-footer: var(--gi-footer-glass);
+  --gi-page-accent: #765e38;
+  --gi-page-muted: #625f56;
+  --gi-page-rule: rgba(148, 126, 84, .28);
+  --gi-page-frame: rgba(177, 153, 106, .48);
+  --gi-page-soft-shadow: 0 8px 24px rgba(32, 43, 62, .10);
+  --gi-page-corners:
+    linear-gradient(#c8ac7840, #c8ac7840) left 10px top 10px / 9px 1px no-repeat,
+    linear-gradient(#c8ac7840, #c8ac7840) left 10px top 10px / 1px 9px no-repeat,
+    linear-gradient(#c8ac7840, #c8ac7840) right 10px bottom 10px / 9px 1px no-repeat,
+    linear-gradient(#c8ac7840, #c8ac7840) right 10px bottom 10px / 1px 9px no-repeat;
+}
+
+/* Reading surfaces stay legible over either the landscape or a saved wallpaper. */
+:root[data-theme="light"] .client-stage:is(
+  [data-page="modes"], [data-page="battle"], [data-page="decks"], [data-page="recommended"],
+  [data-page="competitive"], [data-page="picker"], [data-page="editor"], [data-page="detail"],
+  [data-page="academy"], [data-page="tutorial"], [data-page="puzzles"], [data-page="puzzle"]
+) {
+  --gi-page-paper: var(--ui-paper, rgba(247, 242, 233, .92));
+  --gi-page-muted: var(--ui-muted, #697180);
+  --gi-page-accent: #806943;
+  --gi-page-rule: var(--ui-line, rgba(145, 123, 82, .26));
+  --gi-page-frame: rgba(181, 157, 111, .48);
+  --gi-page-soft-shadow: 0 6px 18px rgba(32, 43, 62, .08);
+  --gi-page-tile-start: rgba(250, 246, 238, .96);
+  --gi-page-tile-end: rgba(237, 230, 214, .94);
+  --gi-page-caption-start: rgba(249, 244, 233, .97);
+  --gi-page-caption-end: rgba(241, 234, 219, .97);
+}
+
+/* A warm paper inventory over the shared, full-screen landscape. */
+:root[data-theme="light"] .client-stage :is(
+  .library-groups, .library-preview, .editor-inspector, .editor-deck, .editor-search,
+  .native-detail-inspector, .native-detail-cards, .native-detail-summary, .cn-catalog, .cn-preview,
+  .cn-category-panel, .puzzle-directory-preview, .puzzle-detail-info, .replay-browser-preview,
+  .library-browser .native-library-empty, .academy-tutorial-workspace > .panel
+) {
+  color: var(--gi-ink);
+  --muted: var(--gi-page-muted);
+  background: var(--gi-page-corners),
+    linear-gradient(135deg, rgba(255, 251, 241, .12), transparent 58%),
+    var(--gi-page-paper);
+  border-color: var(--gi-page-frame);
+  border-image: none;
+  border-radius: 10px;
+  clip-path: none;
+  box-shadow: inset 0 1px 0 rgba(255, 249, 236, .58), var(--gi-page-soft-shadow);
+  backdrop-filter: var(--gi-page-backdrop);
+  -webkit-backdrop-filter: var(--gi-page-backdrop);
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-workspace > .library-groups, .collection-native .cn-category-panel,
+  .academy-tutorial-workspace > .academy-tutorial-route
+) {
+  background: var(--gi-page-corners), var(--gi-page-rail);
+  color: var(--gi-cream);
+  --fg: #ece5d8;
+  --muted: #c0bfb9;
+  --gold: #d3bc8e;
+  --active: #f6e2b8;
+  --border: rgba(211, 188, 142, .28);
+}
+/* Academy categories are a single tab row, not a full-height inventory rail. */
+:root[data-theme="light"] .client-stage[data-page="academy"] .library-groups {
+  height: 44px;
+  min-height: 0;
+  max-height: 44px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+:root[data-theme="light"] .client-stage[data-page="academy"] .library-groups > .group-list {
+  height: 44px;
+  min-height: 0;
+  background: var(--gi-page-rail);
+  border: 1px solid rgba(211, 188, 142, .28);
+  border-radius: 8px;
+}
+
+:root[data-theme="light"] .client-stage :is(
+  .library-groups > .section-label, .library-preview > .section-label, .cn-catalog-title,
+  .cn-preview-caption, .academy-module-label, .native-inspector-effect-heading,
+  .puzzle-description-heading, .replay-browser-divider
+) {
+  color: var(--gi-ink);
+  border-color: var(--gi-page-rule);
+  letter-spacing: .5px;
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-groups > .section-label, .academy-tutorial-route > .academy-module-label
+) {
+  color: var(--gi-cream);
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-preview > .section-label, .cn-catalog-title, .cn-preview-caption,
+  .native-inspector-reader h2, .native-deck-part h2,
+  .academy-preview-name, .academy-tutorial-step-title,
+  .academy-tutorial-summary-reader h2, .puzzle-preview-name,
+  .puzzle-detail-name, .replay-browser-reader > h3
+) {
+  text-shadow: none;
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-groups > .section-label, .library-preview > .section-label,
+  .academy-module-label
+)::before {
+  background: var(--gi-gold);
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-groups > .section-label, .library-preview > .section-label,
+  .academy-module-label, .cn-apply-bar, .editor-effect-bar,
+  .editor-card-actions
+)::after,
+:root[data-theme="light"] .client-stage :is(
+  .cn-catalog-divider, .cn-dialog-divider, .academy-tutorial-route-actions
+)::before {
+  background: linear-gradient(90deg, var(--gi-gold), rgba(211, 188, 142, .16));
+}
+
+/* Directory tabs are the small ivory menu plates used throughout the skin. */
+:root[data-theme="light"] .client-stage :is(
+  .library-tabs, .cn-tabs, .editor-tabs, .native-settings-tabs
+) button {
+  color: var(--gi-cream);
+  background: var(--gi-page-rail);
+  border: 1px solid rgba(211, 188, 142, .38);
+  border-image: none;
+  border-radius: 999px;
+  clip-path: none;
+  box-shadow: inset 0 0 0 2px rgba(236, 229, 216, .06);
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-tabs, .cn-tabs, .editor-tabs, .native-settings-tabs
+) button:hover:not(:disabled) {
+  color: var(--gi-white);
+  background: var(--gi-control-glass-hover);
+  border-color: var(--gi-gold);
+  filter: none;
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-tabs, .cn-tabs, .editor-tabs, .native-settings-tabs
+) button:is(.active, .selected, .active:hover, .selected:hover) {
+  color: var(--gi-ink);
+  background: var(--gi-cream);
+  border-color: var(--gi-white);
+  box-shadow: inset 0 0 0 2px rgba(185, 158, 107, .31),
+    0 2px 8px rgba(32, 43, 62, .16);
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-tabs, .cn-tabs, .editor-tabs, .native-settings-tabs
+) button:active:not(:disabled) {
+  background: var(--gi-control-glass-pressed);
+  box-shadow: inset 0 2px 7px rgba(19, 29, 48, .45),
+    inset 0 0 0 2px rgba(211, 188, 142, .22);
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-tabs, .cn-tabs, .editor-tabs, .native-settings-tabs
+) button:is(.active, .selected):active:not(:disabled) {
+  color: var(--gi-ink);
+  background: #e1d7c6;
+  border-color: var(--gi-gold);
+  box-shadow: inset 0 2px 6px rgba(79, 70, 53, .2),
+    inset 0 0 0 2px rgba(185, 158, 107, .45);
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-tabs, .cn-tabs
+) button.active::before {
+  background: linear-gradient(90deg, transparent, #b49a69, transparent);
+}
+:root[data-theme="light"] .client-stage :is(
+  .library-tabs, .cn-tabs
+) button.active::after {
+  background: #e7cf9f;
+  filter: drop-shadow(0 0 3px rgba(211, 188, 142, .4));
+}
+:root[data-theme="light"] .client-stage :is(
+  .group-list button, .cn-category, .academy-tutorial-route-row
+) {
+  color: #d6d3c9;
+  background: transparent;
+  border-color: transparent;
+  border-image: none;
+  border-radius: 6px;
+  clip-path: none;
+  box-shadow: none;
+}
+:root[data-theme="light"] .client-stage :is(
+  .group-list button, .cn-category, .academy-tutorial-route-row
+):hover:not(:disabled) {
+  color: var(--gi-white);
+  background: rgba(211, 188, 142, .12);
+  border-color: rgba(211, 188, 142, .3);
+  box-shadow: none;
+  filter: none;
+}
+:root[data-theme="light"] .client-stage :is(
+  .group-list button.active, .cn-category.selected, .academy-tutorial-route-row.selected,
+  .group-list button.active:hover, .cn-category.selected:hover,
+  .academy-tutorial-route-row.selected:hover
+) {
+  color: var(--gi-ink);
+  background: var(--gi-cream);
+  border: 1px solid var(--gi-gold);
+  border-image: none;
+  box-shadow: inset 3px 0 0 #bca16c, inset 0 0 0 2px rgba(185, 158, 107, .16);
+}
+:root[data-theme="light"] .client-stage :is(
+  .group-list button.active, .academy-tutorial-route-row.selected
+)::before {
+  background: none;
+}
+:root[data-theme="light"] .client-stage .group-list button.active small {
+  color: #8f805f;
+}
+/* Management actions live on the dark rail, where the global gold text is too faint. */
+:root[data-theme="light"] .client-stage .library-groups .group-actions .text-action {
+  color: #eee5d4;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  text-shadow: none;
+}
+:root[data-theme="light"] .client-stage .library-groups .group-actions .text-action:hover:not(:disabled) {
+  color: var(--gi-white);
+  border-color: rgba(211, 188, 142, .28);
+  background: rgba(244, 232, 203, .09);
+}
+:root[data-theme="light"] .client-stage .library-groups .group-actions .text-action:disabled {
+  color: #c8c5bd;
+  opacity: .42;
+  cursor: not-allowed;
+}
+
+/* Deck covers and academy modules retain their native cell geometry. */
+:root[data-theme="light"] .client-stage :is(
+  .deck-tile, .cn-resource, .cn-animation-row
+) {
+  color: var(--gi-ink);
+  background: linear-gradient(145deg, var(--gi-page-tile-start), var(--gi-page-tile-end));
+  border: 1px solid rgba(191, 168, 125, .60);
+  border-image: none;
+  border-radius: 8px;
+  clip-path: none;
+  box-shadow: 0 3px 9px rgba(32, 43, 62, .10);
+  transition: border-color .16s ease, box-shadow .16s ease, background-color .16s ease;
+}
+
+:root[data-theme="light"] .client-stage :is(
+  .deck-tile, .cn-resource, .cn-animation-row
+):hover:not(:disabled) {
+  background: #fff7e7;
+  border-color: #c3a977;
+  box-shadow: 0 0 0 1px rgba(255, 246, 219, .65), 0 5px 14px rgba(32, 43, 62, .16);
+  filter: none;
+}
+
+:root[data-theme="light"] .client-stage :is(
+  .deck-tile, .cn-resource, .cn-animation-row
+):active:not(:disabled) {
+  background: #e7dcc7;
+  border-color: #c3a977;
+  box-shadow: inset 0 2px 8px rgba(79, 70, 53, .2),
+    inset 0 0 0 2px rgba(185, 158, 107, .35);
+}
+
+:root[data-theme="light"] .client-stage :is(
+  .deck-tile.selected, .cn-resource.selected, .cn-animation-row.selected,
+  .deck-tile.selected:hover, .cn-resource.selected:hover, .cn-animation-row.selected:hover
+) {
+  color: var(--gi-ink);
+  background: #fff6e4;
+  border: 1px solid #b69b64;
+  border-image: none;
+  box-shadow: inset 0 0 0 1px #d8bd87, 0 4px 14px rgba(32, 43, 62, .16);
+}
+
+:root[data-theme="light"] .client-stage :is(
+  .deck-tile, .cn-resource, .cn-animation-row
+).selected:active:not(:disabled) {
+  background: #eee2cb;
+  box-shadow: inset 0 2px 6px rgba(79, 70, 53, .16), inset 0 0 0 1px #d8bd87;
+}
+
+:root[data-theme="light"] .client-stage .deck-tile.selected::before {
+  background: none;
+  border: 0;
+}
+:root[data-theme="light"] .client-stage :is(
+  .cn-resource.selected, .cn-animation-row.selected
+)::after {
+  background: none;
+  border: 0;
+}
+:root[data-theme="light"] .client-stage .deck-cover {
+  background: #bdb19a;
+  border-radius: 5px 5px 0 0;
+  overflow: hidden;
+}
+:root[data-theme="light"] .client-stage .deck-caption {
+  background: linear-gradient(180deg, var(--gi-page-caption-start), var(--gi-page-caption-end));
+}
+:root[data-theme="light"] .client-stage .deck-caption strong,
+:root[data-theme="light"] .client-stage .deck-tile.selected .deck-caption strong {
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage .deck-caption :is(small, .deck-count-line) {
+  color: var(--gi-page-muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+:root[data-theme="light"] .client-stage .deck-tile {
+  border-color: rgba(166, 145, 107, .46);
+  box-shadow: inset 0 1px 0 rgba(255, 252, 246, .74), 0 2px 7px rgba(32, 43, 62, .06);
+}
+:root[data-theme="light"] .client-stage .deck-tile:hover:not(:disabled) {
+  box-shadow: inset 0 1px 0 rgba(255, 252, 246, .86), 0 4px 12px rgba(32, 43, 62, .12);
+}
+:root[data-theme="light"] .client-stage .deck-tile:is(.selected, .selected:hover) {
+  box-shadow: inset 0 0 0 1px rgba(184, 155, 96, .55), 0 3px 10px rgba(32, 43, 62, .1);
+}
+:root[data-theme="light"] .client-stage .deck-tile:focus-visible {
+  outline: 2px solid var(--ui-ink, #495366);
+  outline-offset: -5px;
+}
+:root[data-theme="light"] .client-stage .deck-caption strong {
+  font-size: 22px;
+  line-height: 1.42;
+  overflow-wrap: anywhere;
+}
+:root[data-theme="light"] .client-stage[data-density="compact"] .deck-caption strong {
+  font-size: 20px;
+  line-height: 1.45;
+}
+:root[data-theme="light"] .client-stage .deck-caption::before,
+:root[data-theme="light"] .client-stage .deck-caption::after {
+  background: rgba(160, 132, 84, .12);
+}
+:root[data-theme="light"] .client-stage:not([data-page="academy"]) .deck-tile.selected .deck-cover::after {
+  display: none;
+}
+:root[data-theme="light"] .client-stage .library-browser .native-library-empty > p {
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage :is(
+  .deck-badge, .deck-template-badge, .academy-step-badge,
+  .cn-resource-state, .replay-browser-tag
+) {
+  color: #ead9b3;
+  background: var(--gi-control-glass-hover);
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 1px rgba(211, 188, 142, .36);
+}
+:root[data-theme="light"] .client-stage .cn-resource.selected .cn-resource-state {
+  color: #ffe7b4;
+}
+:root[data-theme="light"] .client-stage :is(
+  .preview-reader > img, .native-detail-cover,
+  .academy-preview-cover > img, .academy-tutorial-summary-reader > img
+) {
+  border-radius: 6px;
+  box-shadow: 0 3px 10px rgba(32, 43, 62, .18);
+}
+:root[data-theme="light"] .client-stage :is(
+  .preview-bottom, .group-actions, .deck-count-strip,
+  .deck-count-strip > span, .native-detail-actions,
+  .native-detail-summary > .deck-count-strip, .native-deck-part > header,
+  .native-inspector-actions, .native-inspector-reader h2
+) {
+  border-color: var(--gi-page-rule);
+}
+:root[data-theme="light"] .client-stage :is(
+  .deck-count-strip b, .native-deck-part h2, .preview-reader h2
+) {
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage :is(
+  .native-inspector-parameters, .native-deck-part header span,
+  .native-inspector-effect-heading
+) {
+  color: var(--gi-page-accent);
+}
+:root[data-theme="light"] .client-stage :is(
+  .native-deck-card, .editor-deck .card-image,
+  .editor-search .card-result, .editor-search .result-card,
+  .academy-tutorial-card > .card-image
+) {
+  background: transparent;
+  border-radius: 3px;
+  box-shadow: 0 2px 5px rgba(32, 43, 62, .16);
+}
+/* Full card fronts fill their own measured cell, without generic menu-button padding. */
+:root[data-theme="light"] .client-stage .native-deck-card {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  transition: transform .16s ease, box-shadow .16s ease;
+}
+:root[data-theme="light"] .client-stage :is(
+  .editor-deck .card-image, .editor-search .card-result, .editor-search .result-card
+) > img {
+  object-fit: contain;
+}
+:root[data-theme="light"] .client-stage :is(
+  .native-deck-card, .editor-deck .card-image, .editor-search .result-card
+):hover:not(:disabled) {
+  background: transparent;
+  filter: none;
+  box-shadow: 0 0 0 1px rgba(211, 188, 142, .8), 0 5px 12px rgba(32, 43, 62, .24);
+}
+:root[data-theme="light"] .client-stage .native-deck-card:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+:root[data-theme="light"] .client-stage :is(
+  .native-deck-card.selected,
+  .editor-deck .card-image:focus-visible,
+  .editor-search .card-result:focus-visible,
+  .editor-search .result-card:focus-visible
+) {
+  outline: 2px solid #c2a568;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 1px rgba(255, 248, 222, .8), 0 4px 10px rgba(32, 43, 62, .22);
+}
+:root[data-theme="light"] .client-stage .native-deck-card:focus-visible {
+  outline: 2px solid var(--ui-ink, #495366);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 1px rgba(255, 248, 222, .8);
+}
+:root[data-theme="light"] :is(.client-stage, #modal-root) .native-deck-card > span {
+  color: #f5e2b8;
+  background: var(--gi-control-glass-pressed);
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 1px rgba(211, 188, 142, .48);
+}
+:root[data-theme="light"] :is(.client-stage, #modal-root) .native-deck-card[data-quantity="1"] > span {
+  display: none;
+}
+:root[data-theme="light"] .native-card-dialog :is(h3, .native-card-dialog-facts p),
+:root[data-theme="light"] .native-card-dialog-effect > div:first-child {
+  color: var(--gi-page-accent);
+  border-color: var(--gi-page-rule);
+}
+
+/* Editor readers keep the measured absolute card/name/effect layout. */
+:root[data-theme="light"] .client-stage .editor-toolbar {
+  padding: 8px 12px;
+  border: 1px solid var(--gi-page-frame);
+  border-radius: 10px;
+  background: var(--gi-page-paper);
+  box-shadow: inset 0 1px 0 rgba(255, 252, 246, .64);
+}
+:root[data-theme="light"] .client-stage .page-heading h1 {
+  color: var(--gi-cream);
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+  text-shadow: 0 1px 3px rgba(24, 32, 51, .72), 0 2px 9px rgba(24, 32, 51, .24);
+}
+:root[data-theme="light"] .client-stage .editor-toolbar h1 {
+  color: var(--ui-ink, #495366);
+  font-size: 30px;
+  line-height: 36px;
+  text-shadow: none;
+}
+:root[data-theme="light"] .client-stage[data-density="compact"] .editor-toolbar h1 {
+  font-size: 24px;
+  line-height: 30px;
+}
+:root[data-theme="light"] .client-stage .page-heading p {
+  color: #ece5d8;
+  text-shadow: 0 1px 2px #182033, 0 2px 5px rgba(24, 32, 51, .7);
+}
+:root[data-theme="light"] .client-stage .editor-toolbar small {
+  color: var(--gi-page-muted);
+  font-size: 14px;
+  line-height: 20px;
+  text-shadow: none;
+}
+:root[data-theme="light"] .client-stage[data-density="compact"] .editor-toolbar small {
+  margin-top: 2px;
+  line-height: 18px;
+}
+:root[data-theme="light"] .client-stage .editor-footnote {
+  color: var(--gi-cream);
+  padding: 0 12px;
+  background: var(--gi-page-rail);
+  border-radius: 7px;
+  border: 1px solid rgba(211, 188, 142, .28);
+  box-shadow: none;
+  text-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+:root[data-theme="light"] .client-stage .editor-footnote > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+:root[data-theme="light"] .client-stage .editor-footnote > :is(button, strong) {
+  flex-shrink: 0;
+}
+:root[data-theme="light"] .client-stage .editor-footnote > strong {
+  color: var(--gi-cream);
+}
+:root[data-theme="light"] .client-stage .editor-footnote button.text-action {
+  color: var(--gi-cream);
+  background: transparent;
+  box-shadow: none;
+}
+:root[data-theme="light"] .client-stage .editor-footnote button.text-action:hover:not(:disabled) {
+  color: var(--gi-white);
+  background: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  box-shadow: none;
+}
+:root[data-theme="light"] .client-stage .editor-inspector > .editor-inspector-name {
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage .editor-inspector-type {
+  color: var(--gi-page-muted);
+}
+:root[data-theme="light"] .client-stage .editor-inspector-parameters {
+  color: var(--gi-page-accent);
+}
+:root[data-theme="light"] .client-stage .editor-effect-reader > p {
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage .editor-effect-bar::before,
+:root[data-theme="light"] .client-stage .editor-card-actions::before {
+  background: linear-gradient(90deg, var(--gi-gold), rgba(211, 188, 142, .16));
+}
+:root[data-theme="light"] .client-stage .editor-inspected-image {
+  border-radius: 3px;
+  box-shadow: 0 3px 9px rgba(32, 43, 62, .24);
+}
+:root[data-theme="light"] .client-stage .deck-section h3 {
+  color: var(--gi-ink);
+  border-color: var(--gi-page-rule);
+}
+:root[data-theme="light"] .client-stage .native-deck-display-order {
+  color: var(--gi-page-muted);
+  padding: 0 10px;
+  border: 1px solid var(--gi-page-rule);
+  border-radius: 7px;
+  background: var(--gi-page-paper);
+}
+:root[data-theme="light"] .client-stage .editor-deck .native-deck-display-order {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+:root[data-theme="light"] .client-stage :is(
+  .native-detail-summary-reader > p, .native-inspector-effect, .editor-effect-reader > p
+) {
+  line-height: 1.72;
+  text-align: left;
+}
+
+/* Academy chapter navigation and challenge readers. */
+:root[data-theme="light"] .client-stage .academy-tutorial-marker {
+  color: #d3bc8e;
+  background: rgba(34, 43, 62, .45);
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(211, 188, 142, .32);
+}
+:root[data-theme="light"] .client-stage .academy-tutorial-route-row.selected .academy-tutorial-marker {
+  color: #fff1cc;
+  background: var(--gi-slate);
+}
+:root[data-theme="light"] .client-stage .academy-tutorial-segments > span {
+  background: rgba(211, 188, 142, .24);
+}
+:root[data-theme="light"] .client-stage .academy-tutorial-segments > .active {
+  background: var(--gi-gold);
+}
+:root[data-theme="light"] .client-stage :is(
+  .academy-preview-goal, .academy-tutorial-caution,
+  .academy-tutorial-actions
+) {
+  background: rgba(255, 249, 233, .34);
+  border-color: var(--gi-page-rule);
+}
+:root[data-theme="light"] .client-stage .academy-tutorial-caution {
+  border-radius: 6px;
+  box-shadow: none;
+}
+:root[data-theme="light"] .client-stage .academy-preview-goal {
+  background: transparent;
+}
+:root[data-theme="light"] .client-stage .academy-preview-reader .academy-preview-name,
+:root[data-theme="light"] .client-stage .academy-tutorial-step-title {
+  font-weight: 600;
+  letter-spacing: .35px;
+}
+:root[data-theme="light"] .client-stage :is(
+  .academy-tutorial-prose, .academy-tutorial-summary-goal, .academy-preview-goal > p
+) {
+  color: var(--ui-ink, #495366);
+  line-height: 1.72;
+}
+:root[data-theme="light"] .client-stage .academy-tutorial-caution p {
+  line-height: 1.65;
+}
+:root[data-theme="light"] .client-stage .academy-tutorial-card > .card-image img {
+  object-fit: contain;
+}
+:root[data-theme="light"] .client-stage .academy-tutorial-route-row {
+  font-weight: 400;
+}
+:root[data-theme="light"] .client-stage .academy-tutorial-route-row.selected {
+  font-weight: 600;
+}
+:root[data-theme="light"] .client-stage .academy-tutorial-route-row:focus-visible {
+  outline-color: var(--gi-cream);
+  outline-offset: -4px;
+}
+:root[data-theme="light"] .client-stage .academy-tutorial-actions {
+  background: var(--gi-page-paper);
+  border-radius: 8px;
+}
+:root[data-theme="light"] .client-stage .academy-preview-actions {
+  border-top: 1px solid var(--gi-page-rule);
+}
+:root[data-theme="light"] .client-stage .academy-preview-actions > .button-row button {
+  text-align: center;
+  font-size: 17px;
+  font-weight: 500;
+}
+:root[data-theme="light"] .client-stage .academy-preview-cover::after {
+  background: var(--gi-page-rule);
+}
+:root[data-theme="light"] .client-stage :is(
+  .academy-tutorial-progress, .academy-tutorial-summary-counts,
+  .academy-tutorial-caution > span
+) {
+  color: var(--gi-page-accent);
+}
+:root[data-theme="light"] .client-stage .puzzle-directory .puzzle-directory-row,
+:root[data-theme="light"] .client-stage .replay-browser .replay-browser-row {
+  color: var(--gi-ink);
+  background: var(--gi-page-paper);
+  border: 1px solid var(--gi-page-frame);
+  border-image: none;
+  border-radius: 7px;
+  box-shadow: 0 3px 9px rgba(32, 43, 62, .09);
+}
+:root[data-theme="light"] .client-stage .puzzle-directory .puzzle-directory-row:hover:not(:disabled),
+:root[data-theme="light"] .client-stage .replay-browser .replay-browser-row:hover:not(:disabled) {
+  color: var(--gi-ink);
+  background: #fff7e7;
+  border-color: #c3a977;
+  box-shadow: 0 3px 12px rgba(32, 43, 62, .14);
+  filter: none;
+}
+:root[data-theme="light"] .client-stage .puzzle-directory .puzzle-directory-row:active:not(:disabled),
+:root[data-theme="light"] .client-stage .replay-browser .replay-browser-row:active:not(:disabled) {
+  background: #e7dcc7;
+  border-color: #c3a977;
+  box-shadow: inset 0 2px 8px rgba(79, 70, 53, .2),
+    inset 0 0 0 2px rgba(185, 158, 107, .35);
+}
+:root[data-theme="light"] .client-stage .puzzle-directory-row:is(.selected, :focus-visible),
+:root[data-theme="light"] .client-stage .puzzle-directory .puzzle-directory-row.selected:hover,
+:root[data-theme="light"] .client-stage .replay-browser .replay-browser-row.selected,
+:root[data-theme="light"] .client-stage .replay-browser .replay-browser-row.selected:hover {
+  color: var(--gi-ink);
+  background: #fff4de;
+  border: 1px solid #b69b64;
+  border-image: none;
+  box-shadow: inset 3px 0 0 #c3a977, 0 3px 12px rgba(32, 43, 62, .14);
+}
+:root[data-theme="light"] .client-stage .puzzle-directory .puzzle-directory-row.selected:active:not(:disabled),
+:root[data-theme="light"] .client-stage .replay-browser .replay-browser-row.selected:active:not(:disabled) {
+  background: #eee2cb;
+  box-shadow: inset 0 2px 8px rgba(79, 70, 53, .2), inset 3px 0 0 #c3a977;
+}
+:root[data-theme="light"] .client-stage :is(
+  .puzzle-directory .puzzle-directory-row,
+  .replay-browser .replay-browser-row
+):focus-visible {
+  outline: 2px solid #927648;
+  outline-offset: -5px;
+}
+:root[data-theme="light"] .client-stage :is(
+  .puzzle-row-icon, .puzzle-row-arrow,
+  .puzzle-directory-row.selected .puzzle-row-icon,
+  .puzzle-directory-row.selected .puzzle-row-arrow,
+  .replay-browser-row-icon,
+  .replay-browser-row.selected .replay-browser-row-icon
+) {
+  color: #a58c5b;
+}
+:root[data-theme="light"] .client-stage .replay-browser-row.selected > strong {
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage .puzzle-detail-visual {
+  border-color: var(--gi-page-frame);
+  border-radius: 10px;
+  border-image: none;
+  clip-path: none;
+  box-shadow: inset 0 0 0 3px rgba(176, 153, 109, .15),
+    var(--gi-page-soft-shadow);
+}
+:root[data-theme="light"] .client-stage .puzzle-detail-shade {
+  background: linear-gradient(180deg, rgba(45, 54, 73, .2), rgba(45, 54, 73, .62));
+}
+:root[data-theme="light"] .client-stage .puzzle-detail-icon {
+  color: #f1d9a6;
+  filter: drop-shadow(0 0 12px rgba(241, 217, 166, .3));
+}
+/* Authored puzzle text carries the light directory; file labels stay secondary. */
+:root[data-theme="light"] .client-stage .puzzle-directory.puzzle-directory--light .puzzle-directory-row {
+  border-radius: 9px;
+  box-shadow: inset 0 1px 0 rgba(255, 249, 236, .58), 0 3px 9px rgba(32, 43, 62, .1);
+}
+:root[data-theme="light"] .client-stage .puzzle-directory--light .puzzle-row-name {
+  font-weight: 600;
+}
+:root[data-theme="light"] .client-stage .puzzle-directory--light .puzzle-row-subtitle {
+  color: var(--gi-page-muted);
+  font-size: 15px;
+}
+:root[data-theme="light"] .client-stage .puzzle-preview-art--light img {
+  object-position: center 36%;
+}
+:root[data-theme="light"] .client-stage .puzzle-directory--light .puzzle-preview-name {
+  margin-bottom: 16px;
+}
+:root[data-theme="light"] .client-stage .puzzle-directory--light .puzzle-preview-copy .puzzle-description-heading {
+  margin: 20px 0 12px;
+  color: var(--gi-page-accent);
+  font-size: 16px;
+  font-weight: 500;
+}
+:root[data-theme="light"] .client-stage .puzzle-preview-description {
+  margin: 0 0 24px;
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage .puzzle-preview-help {
+  max-width: 36ch;
+  margin: 18px 0;
+  color: var(--gi-page-muted);
+  font-size: 18px;
+  line-height: 1.75;
+}
+:root[data-theme="light"] .client-stage .puzzle-record-info {
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid var(--gi-page-rule);
+  color: var(--gi-page-muted);
+  font-size: 13px;
+  line-height: 24px;
+}
+:root[data-theme="light"] .client-stage .puzzle-record-info > summary {
+  cursor: pointer;
+  color: var(--gi-page-accent);
+  border-radius: 4px;
+}
+:root[data-theme="light"] .client-stage .puzzle-record-info > summary:focus-visible {
+  outline: 2px solid var(--ui-ink, #495366);
+  outline-offset: 3px;
+}
+:root[data-theme="light"] .client-stage .puzzle-directory--light .puzzle-directory-row {
+  box-shadow: inset 0 1px 0 rgba(255, 252, 246, .7), 0 2px 7px rgba(32, 43, 62, .06);
+}
+:root[data-theme="light"] .client-stage .puzzle-directory--light .puzzle-directory-row.selected {
+  box-shadow: inset 3px 0 0 #baa06f, 0 3px 10px rgba(32, 43, 62, .08);
+}
+:root[data-theme="light"] .client-stage .puzzle-directory .puzzle-directory-row:focus-visible {
+  outline-color: var(--ui-ink, #495366);
+}
+:root[data-theme="light"] .client-stage .puzzle-directory-preview .puzzle-preview-action {
+  border-color: var(--gi-page-rule);
+}
+:root[data-theme="light"] .client-stage .puzzle-record-info > p {
+  margin: 8px 0 0 16px;
+  font-size: 13px;
+  line-height: 24px;
+}
+:root[data-theme="light"] .client-stage .puzzle-detail--light .puzzle-detail-icon {
+  left: 28px;
+  top: auto;
+  bottom: 28px;
+  width: 48px;
+  height: 48px;
+  padding: 11px;
+  border: 1px solid rgba(211, 188, 142, .55);
+  border-radius: 50%;
+  color: var(--gi-cream);
+  background: rgba(45, 54, 73, .5);
+  filter: none;
+}
+
+/* Collection plates, preview grounds and outfit-scope controls. */
+:root[data-theme="light"] .client-stage .collection-native .cn-catalog {
+  background: rgba(244, 239, 229, .84);
+  box-shadow: 0 6px 22px rgba(32, 43, 62, .09);
+}
+:root[data-theme="light"] .client-stage .collection-native .cn-preview {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+:root[data-theme="light"] .client-stage .collection-native .cn-preview-caption {
+  color: var(--gi-white);
+  font-weight: 600;
+  letter-spacing: .4px;
+  text-shadow: 0 1px 3px rgba(24, 34, 54, .6);
+}
+:root[data-theme="light"] .client-stage .cn-preview-badge,
+:root[data-theme="light"] .client-stage .cn-preview-detail {
+  color: var(--gi-cream);
+  text-shadow: 0 1px 3px rgba(24, 34, 54, .6);
+}
+:root[data-theme="light"] .client-stage .collection-native .cn-resource {
+  background: transparent;
+  border-color: transparent;
+  border-radius: 7px;
+  box-shadow: none;
+}
+:root[data-theme="light"] .client-stage .collection-native .cn-resource:hover:not(:disabled) {
+  background: rgba(255, 250, 235, .44);
+  border-color: rgba(185, 158, 107, .5);
+  box-shadow: none;
+}
+:root[data-theme="light"] .client-stage .collection-native .cn-resource:is(.selected, .selected:hover):not(:disabled) {
+  background: rgba(255, 248, 226, .36);
+  border: 1px solid #b69b64;
+  box-shadow: 0 2px 9px rgba(32, 43, 62, .1);
+}
+:root[data-theme="light"] .client-stage .collection-native .cn-resource:active:not(:disabled) {
+  background: rgba(230, 216, 188, .4);
+  box-shadow: inset 0 2px 7px rgba(79, 70, 53, .13);
+}
+:root[data-theme="light"] .client-stage .cn-resource-caption {
+  color: var(--gi-ink);
+  background: transparent;
+  border-top: 0;
+  font-weight: 500;
+}
+:root[data-theme="light"] .client-stage .cn-resource.selected .cn-resource-caption {
+  border-color: #c3a977;
+}
+
+:root[data-theme="light"] .client-stage .cn-preview-stage {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+:root[data-theme="light"] .client-stage .cn-preview-live {
+  background: transparent;
+}
+:root[data-theme="light"] .client-stage .cn-preview-live::before {
+  content: none;
+}
+/* Portraits and sleeves have their own preview; the scene stays available in
+   the field, grave and stand categories instead of competing with the item. */
+:root[data-theme="light"] .client-stage .collection-native:is(
+  [data-cn-category-current="face"], [data-cn-category-current="frame"],
+  [data-cn-category-current="player_name"], [data-cn-category-current="protector"]
+) .cn-appearance-workspace .cn-preview-live {
+  visibility: hidden;
+}
+:root[data-theme="light"] .client-stage .collection-native:is(
+  [data-cn-category-current="face"], [data-cn-category-current="frame"],
+  [data-cn-category-current="player_name"]
+) .cn-preview-portrait {
+  left: 50%;
+  top: 50%;
+  width: min(58%, 240px);
+  height: auto;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 10px 18px rgba(21, 32, 52, .28));
+}
+:root[data-theme="light"] .client-stage .collection-native:is(
+  [data-cn-category-current="face"], [data-cn-category-current="frame"],
+  [data-cn-category-current="player_name"]
+) .cn-preview-portrait > img {
+  width: 100%;
+  height: 100%;
+}
+:root[data-theme="light"] .client-stage .collection-native:is(
+  [data-cn-category-current="face"], [data-cn-category-current="frame"],
+  [data-cn-category-current="player_name"]
+) .cn-preview-portrait > img.cn-preview-frame {
+  left: -7%;
+  top: -7%;
+  width: 114%;
+  height: 114%;
+}
+:root[data-theme="light"] .client-stage .collection-native:is(
+  [data-cn-category-current="face"], [data-cn-category-current="frame"],
+  [data-cn-category-current="player_name"]
+) .cn-preview-sleeve,
+:root[data-theme="light"] .client-stage .collection-native[data-cn-category-current="protector"] .cn-preview-portrait {
+  display: none;
+}
+:root[data-theme="light"] .client-stage .collection-native[data-cn-category-current="protector"] .cn-preview-sleeve {
+  left: 50%;
+  top: 50%;
+  right: auto;
+  bottom: auto;
+  --cn-sleeve-w: min(calc(var(--cn-stage-w) * .65), 256px, calc(var(--cn-stage-h) * .63));
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 10px 18px rgba(21, 32, 52, .32));
+}
+:root[data-theme="light"] .client-stage .cn-preview-status {
+  color: var(--gi-cream);
+  background: var(--gi-dark-glass);
+  border-radius: 6px;
+}
+:root[data-theme="light"] .client-stage .cn-preview-status.error {
+  color: #f3b2a7;
+}
+:root[data-theme="light"] .client-stage :is(
+  .cn-scope-toolbar > .cn-scope-condition,
+  .cn-scope-toolbar > .cn-scope-player
+) {
+  color: var(--gi-cream);
+  background: var(--gi-page-rail);
+  border: 1px solid rgba(211, 188, 142, .4);
+  border-image: none;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 2px rgba(236, 229, 216, .06);
+}
+:root[data-theme="light"] .client-stage :is(
+  .cn-scope-toolbar > .cn-scope-condition,
+  .cn-scope-toolbar > .cn-scope-player
+):hover:not(:disabled) {
+  color: var(--gi-white);
+  background: var(--gi-control-glass-hover);
+  border-color: var(--gi-gold);
+  box-shadow: inset 0 0 0 2px rgba(211, 188, 142, .18);
+}
+:root[data-theme="light"] .client-stage :is(
+  .cn-scope-toolbar > .cn-scope-condition,
+  .cn-scope-toolbar > .cn-scope-player
+):active:not(:disabled) {
+  background: var(--gi-control-glass-pressed);
+  box-shadow: inset 0 2px 7px rgba(19, 29, 48, .45),
+    inset 0 0 0 2px rgba(211, 188, 142, .22);
+}
+:root[data-theme="light"] .client-stage .cn-scope-toolbar > button:is(.selected, .selected:hover:not(:disabled)) {
+  color: var(--gi-ink);
+  background: var(--gi-cream);
+  border: 1px solid var(--gi-white);
+  border-image: none;
+  box-shadow: inset 0 0 0 2px rgba(185, 158, 107, .31);
+}
+:root[data-theme="light"] .client-stage .cn-scope-toolbar > button.selected:active:not(:disabled) {
+  background: #e1d7c6;
+  border-color: var(--gi-gold);
+  box-shadow: inset 0 2px 6px rgba(79, 70, 53, .2),
+    inset 0 0 0 2px rgba(185, 158, 107, .45);
+}
+:root[data-theme="light"] .client-stage .cn-switch,
+:root[data-theme="light"] .client-stage .cn-switch:hover:not(:disabled) {
+  color: var(--gi-ink);
+  background: transparent;
+  border: 0;
+  border-image: none;
+  box-shadow: none;
+  filter: none;
+}
+:root[data-theme="light"] .client-stage .cn-switch > i {
+  background: #b7b7b4;
+  border-color: #9fa2a5;
+  box-shadow: inset 0 1px 3px rgba(73, 83, 102, .19);
+  transition: background-color .16s ease, border-color .16s ease, box-shadow .16s ease;
+}
+:root[data-theme="light"] .client-stage .cn-switch > i::after,
+:root[data-theme="light"] .client-stage .cn-switch[aria-checked="true"] > i::after {
+  background: var(--gi-white);
+  box-shadow: 0 1px 3px rgba(59, 67, 84, .19);
+  transition: left .16s ease, background-color .16s ease;
+}
+:root[data-theme="light"] .client-stage .cn-switch[aria-checked="true"] > i {
+  background: #baa479;
+  border-color: #a18b60;
+}
+:root[data-theme="light"] .client-stage .cn-switch:hover:not(:disabled) > i {
+  border-color: #927648;
+  box-shadow: inset 0 1px 3px rgba(73, 83, 102, .19),
+    0 0 0 2px rgba(211, 188, 142, .24);
+}
+:root[data-theme="light"] .client-stage .cn-switch:active:not(:disabled) > i {
+  box-shadow: inset 0 2px 5px rgba(73, 83, 102, .35),
+    0 0 0 2px rgba(211, 188, 142, .24);
+}
+:root[data-theme="light"] .client-stage .cn-apply-bar {
+  background: rgba(244, 239, 229, .76);
+  border-color: var(--gi-page-rule);
+  border-radius: 8px;
+  box-shadow: 0 -3px 16px rgba(32, 43, 62, .1);
+}
+:root[data-theme="light"] .client-stage .cn-dirty-label {
+  color: var(--gi-page-accent);
+}
+:root[data-theme="light"] .client-stage .collection-native button:focus-visible {
+  border-image: none;
+  outline: 2px solid #c3a977;
+  outline-offset: -2px;
+  filter: none;
+}
+:root[data-theme="light"] .client-stage .cn-dialog-layer,
+:root[data-theme="light"] .client-stage .replay-browser-dialog-layer {
+  background: rgba(24, 34, 54, .54);
+  backdrop-filter: blur(7px);
+  -webkit-backdrop-filter: blur(7px);
+}
+:root[data-theme="light"] .client-stage :is(.cn-dialog, .replay-browser-dialog) {
+  color: var(--gi-ink);
+  background: var(--gi-dialog-glass);
+  border: 1px solid #f9efd4;
+  border-image: none;
+  border-radius: 12px;
+  box-shadow: inset 0 0 0 4px rgba(199, 180, 139, .23),
+    0 22px 70px rgba(16, 27, 52, .47);
+  backdrop-filter: var(--gi-dialog-backdrop);
+  -webkit-backdrop-filter: var(--gi-dialog-backdrop);
+}
+:root[data-theme="light"] .client-stage :is(.cn-dialog h2, .replay-browser-dialog > h2) {
+  color: var(--gi-ink);
+  border-color: var(--gi-page-rule);
+}
+:root[data-theme="light"] .client-stage .cn-dialog-close {
+  color: #8a795d;
+  background: none;
+  border: 0;
+  border-image: none;
+  box-shadow: none;
+}
+:root[data-theme="light"] .client-stage :is(.cn-dialog-close, .replay-browser-card > button):hover:not(:disabled) {
+  color: #755b30;
+  background: rgba(211, 188, 142, .2);
+  box-shadow: inset 0 0 0 1px rgba(185, 158, 107, .3);
+}
+:root[data-theme="light"] .client-stage :is(.cn-dialog-close, .replay-browser-card > button):active:not(:disabled) {
+  background: rgba(185, 158, 107, .28);
+  box-shadow: inset 0 2px 5px rgba(79, 70, 53, .18);
+}
+:root[data-theme="light"] .client-stage .cn-dialog .cn-danger {
+  color: #a76360;
+  background: #e9d5cd;
+  border: 1px solid #e2b6a8;
+  border-image: none;
+}
+
+/* Settings is a quiet parchment reader with a dark, translucent menu rail. */
+:root[data-theme="light"] .client-stage .native-settings {
+  --settings-border: rgba(148, 126, 84, .28);
+  --muted: var(--gi-page-muted);
+  color: var(--gi-ink);
+  background: var(--gi-page-corners), var(--gi-page-paper);
+  border-color: var(--gi-page-frame);
+  border-image: none;
+  border-radius: 10px;
+  clip-path: none;
+  box-shadow: inset 0 1px 0 rgba(255, 249, 236, .58), var(--gi-page-soft-shadow);
+  backdrop-filter: var(--gi-page-backdrop);
+  -webkit-backdrop-filter: var(--gi-page-backdrop);
+}
+
+:root[data-theme="light"] .client-stage .native-settings-sidebar {
+  color: var(--gi-cream);
+  --muted: #c0bfb9;
+  background: var(--gi-page-corners), var(--gi-page-rail);
+  border-color: rgba(211, 188, 142, .38);
+  border-radius: 9px 0 0 9px;
+  backdrop-filter: var(--gi-page-backdrop);
+  -webkit-backdrop-filter: var(--gi-page-backdrop);
+}
+
+:root[data-theme="light"] .client-stage .native-settings-sidebar-heading {
+  color: var(--gi-gold);
+  border-color: rgba(211, 188, 142, .28);
+}
+:root[data-theme="light"] .client-stage .native-settings-sidebar-heading::after {
+  background: linear-gradient(90deg, transparent, rgba(211, 188, 142, .56), transparent);
+}
+
+:root[data-theme="light"] .client-stage .native-settings-sidebar nav button {
+  color: #d2d0c6;
+  background: transparent;
+  border: 1px solid transparent;
+  border-image: none;
+  border-radius: 6px;
+  clip-path: none;
+  box-shadow: none;
+}
+
+:root[data-theme="light"] .client-stage .native-settings-sidebar nav button:hover:not(:disabled) {
+  color: var(--gi-white);
+  background: rgba(211, 188, 142, .12);
+  border-color: rgba(211, 188, 142, .3);
+  box-shadow: none;
+  filter: none;
+}
+
+:root[data-theme="light"] .client-stage :is(
+  .native-settings-sidebar nav button.active, .native-settings-sidebar nav button.active:hover
+) {
+  color: var(--gi-ink);
+  background: var(--gi-cream);
+  border: 1px solid var(--gi-gold);
+  border-image: none;
+  box-shadow: inset 3px 0 0 #bca16c, inset 0 0 0 2px rgba(185, 158, 107, .16);
+}
+/* Pressed menu plates retain the selected rail without moving their hit boxes. */
+:root[data-theme="light"] .client-stage :is(
+  .group-list button, .cn-category, .academy-tutorial-route-row,
+  .native-settings-sidebar nav button
+):active:not(:disabled) {
+  background: rgba(211, 188, 142, .22);
+  box-shadow: inset 0 2px 6px rgba(24, 32, 53, .24);
+}
+
+:root[data-theme="light"] .client-stage :is(
+  .group-list button.active, .cn-category.selected, .academy-tutorial-route-row.selected,
+  .native-settings-sidebar nav button.active
+):active:not(:disabled) {
+  color: var(--gi-ink);
+  background: #e1d7c6;
+  box-shadow: inset 3px 0 0 #bca16c, inset 0 2px 6px rgba(79, 70, 53, .2),
+    inset 0 0 0 2px rgba(185, 158, 107, .26);
+}
+:root[data-theme="light"] .client-stage .native-settings h1 {
+  color: var(--gi-ink);
+}
+
+:root[data-theme="light"] .client-stage .native-settings-section {
+  color: var(--gi-page-accent);
+}
+:root[data-theme="light"] .client-stage .native-settings-section::before {
+  background: #b49a69;
+}
+
+:root[data-theme="light"] .client-stage .native-settings-section::after {
+  background: linear-gradient(90deg, rgba(180, 154, 105, .5), rgba(180, 154, 105, .08));
+}
+
+:root[data-theme="light"] .client-stage :is(
+  .native-setting-row, .native-settings-data-row
+) {
+  border-color: rgba(148, 126, 84, .15);
+}
+:root[data-theme="light"] .client-stage .native-settings-workspace > header,
+:root[data-theme="light"] .client-stage .native-settings footer {
+  border-color: var(--gi-page-rule);
+}
+:root[data-theme="light"] .client-stage .native-ai-advanced > section,
+:root[data-theme="light"] .client-stage .native-settings-about {
+  background: rgba(229, 218, 197, .55);
+  border: 1px solid rgba(185, 158, 107, .24);
+  border-radius: 7px;
+  box-shadow: inset 0 0 0 2px rgba(255, 249, 236, .35);
+}
+:root[data-theme="light"] .client-stage .native-settings-about h2 {
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage .ai-profile-bar {
+  color: var(--gi-ink);
+  background: rgba(237, 226, 204, .8);
+  border-color: rgba(211, 188, 142, .66);
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 2px rgba(255, 249, 236, .35);
+}
+:root[data-theme="light"] .client-stage .ai-profile-bar > .avatar {
+  border-color: #c7ad77;
+  box-shadow: 0 0 0 3px rgba(255, 249, 236, .6), 0 3px 9px rgba(32, 43, 62, .2);
+}
+:root[data-theme="light"] .client-stage .native-profile-persona label {
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage :is(
+  .native-settings-error, .native-settings .invalid > label,
+  .cn-dirty-label.error, .cn-dialog-error
+) {
+  color: var(--gi-danger-ink);
+}
+
+/* Replay controls are dark glass, with the same ivory button plates. */
+:root[data-theme="light"] .client-stage .replay-browser-list-heading {
+  color: var(--gi-white);
+  background: transparent;
+  border-radius: 0;
+  text-shadow: 0 1px 3px rgba(24, 34, 54, .6);
+}
+:root[data-theme="light"] .client-stage .replay-browser-list-heading > span {
+  color: var(--gi-cream);
+}
+:root[data-theme="light"] .client-stage .replay-browser-player-row:disabled {
+  opacity: 1;
+}
+:root[data-theme="light"] .client-stage .replay-browser-player-number {
+  color: var(--gi-page-accent);
+}
+:root[data-theme="light"] .client-stage .replay-browser-player-row,
+:root[data-theme="light"] .client-stage .replay-browser-player-row:not(:disabled):hover {
+  color: var(--gi-ink);
+  background: rgba(255, 249, 233, .2);
+  border-color: var(--gi-page-rule);
+  border-radius: 6px;
+  box-shadow: none;
+}
+:root[data-theme="light"] .client-stage .replay-browser-player-row:not(:disabled):hover {
+  background: #fff4df;
+  border-color: #c3a977;
+}
+:root[data-theme="light"] .client-stage .replay-browser-player-row:active:not(:disabled) {
+  background: #e7dcc7;
+  box-shadow: inset 0 2px 7px rgba(79, 70, 53, .2),
+    inset 0 0 0 2px rgba(185, 158, 107, .28);
+}
+:root[data-theme="light"] .client-stage .replay-browser-selection-corners {
+  border: 0;
+  border-radius: 4px;
+  background: none;
+}
+:root[data-theme="light"] .client-stage .replay-browser-divider {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: .4px;
+}
+:root[data-theme="light"] .client-stage .replay-browser-row > strong {
+  font-size: 21px;
+  font-weight: 600;
+}
+:root[data-theme="light"] .client-stage .replay-browser-reader > h3 {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: .35px;
+}
+:root[data-theme="light"] .client-stage .replay-browser-players,
+:root[data-theme="light"] .client-stage .replay-browser-preview-actions {
+  border-color: var(--gi-page-rule);
+}
+:root[data-theme="light"] .client-stage :is(
+  .replay-browser-controls, .native-replay .replay-browser-controls,
+  .replay-browser-player-loading, .replay-browser-readonly,
+  .replay-browser-turn
+) {
+  color: var(--gi-cream);
+  background: var(--gi-dark-glass);
+  border-color: rgba(211, 188, 142, .56);
+  border-radius: 8px;
+  box-shadow: inset 0 0 0 2px rgba(211, 188, 142, .1),
+    0 5px 18px rgba(16, 27, 52, .24);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+:root[data-theme="light"] .client-stage .native-replay .replay-browser-play-buttons > label {
+  color: var(--gi-cream);
+}
+:root[data-theme="light"] .client-stage :is(
+  .replay-browser-player-top > button,
+  .replay-browser-play-buttons > button,
+  .native-replay .replay-browser-progress > button
+) {
+  color: var(--gi-ink);
+  background: var(--gi-cream);
+  border: 1px solid var(--gi-white);
+  border-image: none;
+  border-radius: 999px;
+  clip-path: none;
+  box-shadow: inset 0 0 0 2px rgba(185, 158, 107, .25);
+}
+:root[data-theme="light"] .client-stage :is(
+  .replay-browser-player-top > button,
+  .replay-browser-play-buttons > button,
+  .native-replay .replay-browser-progress > button
+):hover:not(:disabled) {
+  color: var(--gi-ink);
+  background: var(--gi-white);
+  border-color: var(--gi-gold);
+  box-shadow: inset 0 0 0 2px rgba(211, 188, 142, .35),
+    0 0 0 2px rgba(255, 246, 219, .22);
+}
+:root[data-theme="light"] .client-stage :is(
+  .replay-browser-player-top > button,
+  .replay-browser-play-buttons > button,
+  .native-replay .replay-browser-progress > button
+):active:not(:disabled) {
+  background: #dcd3c3;
+  box-shadow: inset 0 2px 7px rgba(79, 70, 53, .2),
+    inset 0 0 0 2px rgba(211, 188, 142, .35);
+}
+:root[data-theme="light"] .client-stage :is(
+  .replay-browser-primary, .replay-browser-play-buttons > button.replay-browser-primary,
+  .native-settings footer [data-native-save], .cn-apply
+) {
+  color: var(--gi-cream);
+  background: var(--gi-control-glass);
+  border: 1px solid rgba(211, 188, 142, .7);
+  border-image: none;
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 2px rgba(236, 229, 216, .1),
+    0 3px 8px rgba(32, 43, 62, .16);
+}
+:root[data-theme="light"] .client-stage :is(
+  .replay-browser-primary, .replay-browser-play-buttons > button.replay-browser-primary,
+  .native-settings footer [data-native-save], .cn-apply
+):hover:not(:disabled) {
+  color: var(--gi-white);
+  background: var(--gi-control-glass-hover);
+  border-color: var(--gi-white);
+  box-shadow: inset 0 0 0 2px rgba(211, 188, 142, .2), 0 0 12px rgba(255, 237, 194, .2);
+  filter: none;
+}
+:root[data-theme="light"] .client-stage :is(
+  .replay-browser-primary, .replay-browser-play-buttons > button.replay-browser-primary,
+  .native-settings footer [data-native-save], .cn-apply
+):active:not(:disabled) {
+  background: var(--gi-control-glass-pressed);
+  box-shadow: inset 0 2px 8px rgba(24, 32, 53, .6);
+}
+:root[data-theme="light"] .client-stage .replay-browser-lp {
+  color: var(--gi-cream);
+  background: linear-gradient(100deg, var(--gi-dark-glass), rgba(45, 54, 73, .22));
+  border-color: rgba(211, 188, 142, .46);
+  border-radius: 8px;
+  clip-path: none;
+}
+:root[data-theme="light"] .client-stage .replay-browser-lp.far {
+  background: linear-gradient(-100deg, var(--gi-dark-glass), rgba(45, 54, 73, .22));
+}
+:root[data-theme="light"] .client-stage :is(
+  .replay-browser-lp strong, .replay-browser-lp b
+) {
+  color: var(--gi-white);
+}
+:root[data-theme="light"] .client-stage .replay-browser-lp small,
+:root[data-theme="light"] .client-stage .replay-browser-last-log {
+  color: #d2cebf;
+}
+:root[data-theme="light"] .client-stage .replay-browser-card {
+  color: var(--gi-ink);
+  background: var(--gi-page-reading-paper);
+  border: 1px solid var(--gi-page-frame);
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 3px rgba(176, 153, 109, .15),
+    0 8px 24px rgba(16, 27, 52, .32);
+  backdrop-filter: var(--gi-dialog-backdrop);
+  -webkit-backdrop-filter: var(--gi-dialog-backdrop);
+}
+:root[data-theme="light"] .client-stage .replay-browser-card h3 {
+  color: var(--gi-ink);
+}
+:root[data-theme="light"] .client-stage .replay-browser-card > button {
+  color: #8a795d;
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+
+/* The identity glass reveals the landscape; paper begins below its strip. */
+:root[data-theme="light"] .client-stage .battle-deck {
+  background: linear-gradient(var(--gi-page-paper), var(--gi-page-paper))
+    0 calc(var(--battle-head) + 1px) / 100% calc(100% - var(--battle-head) - 1px) no-repeat;
+  border: 1px solid var(--gi-page-frame);
+  border-radius: 10px;
+  border-image: none;
+  clip-path: none;
+  box-shadow: inset 0 1px 0 rgba(255, 252, 246, .74), var(--gi-page-soft-shadow);
+}
+:root[data-theme="light"] .client-stage .battle-player {
+  background: var(--gi-page-rail) !important;
+  border-bottom-color: rgba(211, 188, 142, .3) !important;
+  border-radius: 8px 8px 0 0;
+  transition: background-color .16s ease;
+}
+:root[data-theme="light"] .client-stage .battle-player:hover:not(:disabled) {
+  background: var(--gi-dark-glass-hover) !important;
+  filter: none;
+}
+:root[data-theme="light"] .client-stage .battle-player:active:not(:disabled) {
+  background: var(--gi-dark-glass-pressed) !important;
+}
+:root[data-theme="light"] .client-stage .battle-player strong {
+  color: var(--gi-cream);
+  font-size: 26px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+:root[data-theme="light"] .client-stage .battle-player small {
+  color: #d0d3d7;
+  font-size: 16px;
+}
+:root[data-theme="light"] .client-stage .battle-player > .icon {
+  color: var(--gi-gold);
+  width: 22px;
+  height: 22px;
+}
+:root[data-theme="light"] .client-stage .battle-player > .avatar {
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+:root[data-theme="light"] .client-stage .battle-deck-art {
+  border-radius: 7px;
+  box-shadow: 0 1px 6px rgba(32, 43, 62, .14);
+}
+:root[data-theme="light"] .client-stage .battle-deck-art > img {
+  object-position: center 36%;
+  transition: filter .18s ease;
+}
+:root[data-theme="light"] .client-stage .battle-deck-art:hover:not(:disabled) {
+  filter: none;
+  box-shadow: 0 0 0 1px var(--gi-gold), 0 2px 9px rgba(32, 43, 62, .16);
+}
+:root[data-theme="light"] .client-stage .battle-deck-art:hover:not(:disabled) > img {
+  filter: brightness(1.04);
+}
+:root[data-theme="light"] .client-stage .battle-deck-caption {
+  gap: 4px;
+  padding: 12px 16px;
+  background: rgba(248, 242, 230, .95);
+  border-top: 1px solid rgba(255, 249, 236, .78);
+}
+:root[data-theme="light"] .client-stage .battle-deck-caption strong {
+  color: var(--ui-ink, #495366);
+  font-size: 25px;
+  line-height: 1.4;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+:root[data-theme="light"] .client-stage .battle-deck-caption small {
+  color: var(--gi-page-muted);
+  font-size: 16px;
+  line-height: 1.5;
+}
+:root[data-theme="light"] .client-stage .battle-deck-caption :is(strong, small) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+:root[data-theme="light"] .client-stage .battle-inspect {
+  color: var(--gi-page-accent);
+  border-color: var(--gi-page-rule);
+  text-align: center;
+  font-size: 19px;
+  font-weight: 500;
+}
+:root[data-theme="light"] .client-stage .battle-inspect:hover:not(:disabled) {
+  color: var(--ui-ink, #495366);
+  background: rgba(211, 188, 142, .1);
+}
+:root[data-theme="light"] .client-stage .battle-player:focus-visible {
+  outline: 2px solid var(--gi-cream);
+  outline-offset: -5px;
+}
+:root[data-theme="light"] .client-stage .battle-deck-art:focus-visible {
+  outline: 2px solid var(--ui-ink, #495366);
+  outline-offset: 3px;
+}
+:root[data-theme="light"] .client-stage .battle-vs .form-error:not(:empty) {
+  color: #884c49;
+  padding: 8px 10px;
+  line-height: 1.55;
+  background: rgba(255, 246, 232, .95);
+  border: 1px solid rgba(169, 114, 101, .3);
+  border-radius: 7px;
+}
+:root[data-theme="light"] .client-stage .matching-deck {
+  background: var(--gi-page-corners), linear-gradient(145deg, rgba(255, 251, 242, .92), rgba(230, 224, 210, .92));
+}
+:root[data-theme="light"] .client-stage .matching-sigil {
+  color: #b79e6f;
+  font-size: 76px;
+}
+:root[data-theme="light"] .client-stage .matching-deck h2 {
+  color: var(--ui-ink, #495366);
+  font-weight: 600;
+}
+:root[data-theme="light"] .client-stage .matching-deck p {
+  color: var(--gi-page-muted);
+  line-height: 1.6;
+}
+:root[data-theme="light"] .client-stage[data-density="compact"] .battle-player strong {
+  font-size: 22px;
+}
+:root[data-theme="light"] .client-stage[data-density="compact"] .battle-player small {
+  font-size: 14px;
+}
+:root[data-theme="light"] .client-stage[data-density="compact"] .battle-deck-caption {
+  padding: 10px 12px;
+}
+:root[data-theme="light"] .client-stage[data-density="compact"] .battle-deck-caption strong {
+  font-size: 21px;
+}
+:root[data-theme="light"] .client-stage[data-density="compact"] .battle-deck-caption small {
+  font-size: 14px;
+}
+:root[data-theme="light"] .client-stage[data-density="compact"] .battle-inspect {
+  font-size: 17px;
+}
+
+/* Mode entrances use the new painted landscapes and blue-gray title plates. */
+:root[data-theme="light"] .client-stage[data-page="modes"] #page {
+  overflow: hidden;
+  scrollbar-gutter: auto;
+}
+:root[data-theme="light"] .client-stage .mode-card {
+  background: transparent;
+  border: 1px solid rgba(247, 230, 194, .72);
+  border-image: none;
+  border-radius: 10px;
+  clip-path: none;
+  box-shadow: inset 0 1px 0 rgba(255, 249, 236, .24),
+    0 8px 22px rgba(26, 37, 59, .2);
+}
+:root[data-theme="light"] .client-stage .mode-card::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(246, 226, 184, .42);
+  border-radius: 6px;
+  z-index: 2;
+  pointer-events: none;
+}
+:root[data-theme="light"] .client-stage .mode-card > img {
+  object-position: 50% 50%;
+  transition: filter .25s ease, transform .4s ease;
+}
+:root[data-theme="light"] .client-stage .mode-card::after {
+  background: linear-gradient(transparent, var(--gi-dark-glass));
+}
+:root[data-theme="light"] .client-stage .mode-body {
+  background: var(--gi-dark-glass);
+  border-color: rgba(211, 188, 142, .64);
+}
+:root[data-theme="light"] .client-stage .mode-body h2 {
+  color: var(--gi-cream);
+  font-weight: 600;
+  font-size: 29px;
+  padding-right: 32px;
+  letter-spacing: .5px;
+}
+:root[data-theme="light"] .client-stage .mode-body p {
+  color: #d0d1ce;
+  padding-right: 18px;
+}
+:root[data-theme="light"] .client-stage .mode-body > .icon,
+:root[data-theme="light"] .client-stage .mode-body .arrow {
+  color: #e4cfa2;
+}
+:root[data-theme="light"] .client-stage .mode-card:hover:not(:disabled) {
+  background: transparent;
+  border-color: #fff3d5;
+  box-shadow: inset 0 1px 0 rgba(255, 249, 236, .4),
+    0 0 0 1px rgba(255, 241, 206, .3), 0 10px 26px rgba(26, 37, 59, .24);
+  filter: none;
+}
+:root[data-theme="light"] .client-stage .mode-card:hover:not(:disabled) > img {
+  filter: brightness(1.05);
+  transform: scale(1.025);
+}
+:root[data-theme="light"] .client-stage .mode-card:active:not(:disabled) > img {
+  filter: brightness(.94);
+}
+:root[data-theme="light"] .client-stage .mode-card:focus-visible {
+  outline: 2px solid var(--gi-cream);
+  outline-offset: -9px;
+}
+:root[data-theme="light"] .client-stage[data-density="compact"] .mode-body h2 {
+  font-size: 25px;
+}
+:root[data-theme="light"] .client-stage .mode-back {
+  color: var(--gi-cream);
+  text-shadow: 0 1px 4px rgba(26, 37, 59, .45);
+}
+
+/* This return control sits directly over the landscape, outside a paper panel. */
+:root[data-theme="light"] .client-stage .puzzle-detail-heading button.text-action {
+  color: var(--gi-cream);
+  background: var(--gi-control-glass);
+  border-radius: 999px;
+  box-shadow: inset 0 0 0 1px rgba(211, 188, 142, .4);
+}
+:root[data-theme="light"] .client-stage .puzzle-detail-heading button.text-action:hover:not(:disabled) {
+  color: var(--gi-white);
+  background: var(--gi-control-glass-hover);
+  box-shadow: inset 0 0 0 1px var(--gi-gold);
+}
+:root[data-theme="light"] .client-stage .puzzle-detail-heading button.text-action:active:not(:disabled) {
+  background: var(--gi-control-glass-pressed);
+}
+
+/* One Chinese UI family; weights and restrained tracking carry the hierarchy.
+   Native battlefield typography and every control's hit box remain authored. */
+:root[data-theme="light"] .client-stage:where(:not(.in-duel):not(.in-replay)) :is(
+  .page-heading h1, .editor-toolbar h1, .native-settings h1
+) {
+  font-family: var(--font);
+  font-weight: 500;
+  letter-spacing: .65px;
+}
+
+:root[data-theme="light"] .client-stage:where(:not(.in-duel):not(.in-replay)) :is(
+  .deck-caption strong, .preview-reader h2, .native-inspector-reader h2, .native-deck-part h2,
+  .academy-preview-name, .academy-tutorial-step-title, .academy-tutorial-summary-reader h2,
+  .puzzle-preview-name, .puzzle-detail-name, .cn-preview-caption, .replay-browser-reader > h3,
+  .native-settings-about h2
+) {
+  font-family: var(--font);
+  font-weight: 500;
+  letter-spacing: .2px;
+}
+
+:root[data-theme="light"] .client-stage:where(:not(.in-duel):not(.in-replay)) :is(
+  .library-groups > .section-label, .library-preview > .section-label, .cn-catalog-title,
+  .academy-module-label, .native-settings-section, .replay-browser-divider,
+  .puzzle-description-heading
+) {
+  font-family: var(--font);
+  font-weight: 500;
+  letter-spacing: .6px;
+}
+
+:root[data-theme="light"] .client-stage:where(:not(.in-duel):not(.in-replay)) :is(
+  .native-inspector-effect, .editor-effect-reader > p, .academy-tutorial-prose,
+  .puzzle-authored-description, .puzzle-detail-source p, .replay-browser-reader p,
+  .native-settings-reader p
+) {
+  font-family: var(--font);
+  font-weight: 400;
+  letter-spacing: .05px;
+}
+
+/* Readers add a small paper veil while the outer frame reveals the scenery.
+   Card images and native picker plates keep their existing opacity. */
+:root[data-theme="light"] .client-stage :is(
+  .preview-reader, .native-inspector-reader, .native-detail-summary-reader,
+  .academy-preview-reader, .academy-tutorial-chapter-reader, .academy-tutorial-summary-reader,
+  .puzzle-preview-copy, .puzzle-detail-reading, .native-settings-reader, .editor-effect-reader,
+  .replay-browser-reader
+) {
+  background-color: var(--gi-page-text-veil);
+}
+:root[data-theme="light"] .client-stage :is(
+  .puzzle-directory-list, .replay-browser-list
+) {
+  backdrop-filter: var(--gi-page-backdrop);
+  -webkit-backdrop-filter: var(--gi-page-backdrop);
+}
+:root[data-theme="light"] .client-stage .puzzle-directory-list {
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root[data-theme="light"] {
+    --gi-page-paper: rgba(244, 239, 229, .82);
+    --gi-page-text-veil: rgba(244, 239, 229, .12);
+    --gi-page-tile-start: rgba(248, 241, 226, .72);
+    --gi-page-tile-end: rgba(231, 221, 200, .80);
+    --gi-page-caption-start: rgba(245, 237, 221, .90);
+    --gi-page-caption-end: rgba(238, 228, 207, .94);
+    --gi-page-backdrop: blur(16px) saturate(.88);
+  }
+}
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  :root[data-theme="light"] {
+    --gi-page-paper: rgba(244, 239, 229, .98);
+    --gi-page-rail: rgba(59, 67, 84, .96);
+    --gi-page-reading-paper: rgba(244, 239, 229, .98);
+    --gi-page-text-veil: transparent;
+    --gi-page-tile-start: #f8f1e2;
+    --gi-page-tile-end: #e7ddc8;
+    --gi-page-caption-start: #f5eddd;
+    --gi-page-caption-end: #eee4cf;
+    --gi-editor-footer: rgba(32, 42, 61, .97);
+    --gi-page-backdrop: none;
+  }
+  :root[data-theme="light"] .client-stage:is(
+    [data-page="modes"], [data-page="battle"], [data-page="decks"], [data-page="recommended"],
+    [data-page="competitive"], [data-page="picker"], [data-page="editor"], [data-page="detail"],
+    [data-page="academy"], [data-page="tutorial"], [data-page="puzzles"], [data-page="puzzle"]
+  ) {
+    --gi-page-paper: #f7f2e9;
+    --gi-page-rail: #303b4e;
+    --gi-page-tile-start: #faf6ee;
+    --gi-page-tile-end: #ede6d6;
+    --gi-page-caption-start: #f9f4e9;
+    --gi-page-caption-end: #f1eadb;
+    --gi-page-backdrop: none;
+  }
+  :root[data-theme="light"] .client-stage .battle-deck-caption {
+    background: #f8f2e6;
+  }
+  :root[data-theme="light"] .client-stage :is(.replay-browser-lp, .replay-browser-lp.far) {
+    background: var(--gi-dark-glass);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root[data-theme="light"] .client-stage :is(
+    .mode-card > img, .battle-deck-art > img, .battle-player,
+    .deck-tile, .native-deck-card, .cn-resource, .cn-animation-row
+  ) {
+    transition-duration: .01ms;
+  }
+  :root[data-theme="light"] .client-stage .native-deck-card:hover:not(:disabled) {
+    transform: none;
+  }
+}
+
+/* Small menu and action buttons use one centered content box. Card tiles,
+   sidebar entries and descriptive directory rows keep authored alignment. */
+.client-stage :is(.library-tabs,.cn-tabs,.cn-scope,.editor-tabs,.native-settings-tabs,.button-row,.detail-actions,.editor-toolbar,.academy-tutorial-actions,.native-empty-actions) > button{display:inline-flex;align-items:center;justify-content:center;text-align:center;line-height:1.25}

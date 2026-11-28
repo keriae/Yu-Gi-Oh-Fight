@@ -1,0 +1,2198 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "name": "rd_Arrow_B",
+      "object_name": "RD_Arrow_B",
+      "path": "assets/mac-rush-templates/rd_Arrow_B.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 59,
+      "height": 32,
+      "sha256": "ee0db441c8b7ce4798addb788241d095c4a303c04920a18641a1772ec324296a"
+    },
+    {
+      "name": "rd_Arrow_BL",
+      "object_name": "RD_Arrow_BL",
+      "path": "assets/mac-rush-templates/rd_Arrow_BL.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 44,
+      "height": 43,
+      "sha256": "86219ca08f4962d7d4d92508b7e6c195071fed15e2b6f8987905b5b3ff957434"
+    },
+    {
+      "name": "rd_Arrow_BR",
+      "object_name": "RD_Arrow_BR",
+      "path": "assets/mac-rush-templates/rd_Arrow_BR.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 43,
+      "height": 44,
+      "sha256": "3b47a07c29d7e91453bc8a9c1fde405193e0654e4b6e07535480f5aded54118e"
+    },
+    {
+      "name": "rd_Arrow_L",
+      "object_name": "RD_Arrow_L",
+      "path": "assets/mac-rush-templates/rd_Arrow_L.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 33,
+      "height": 59,
+      "sha256": "54198f82e349113bd16f23efaa34b6e7f1be3df546e2c0bc8c42d56c32e7896f"
+    },
+    {
+      "name": "rd_Arrow_R",
+      "object_name": "RD_Arrow_R",
+      "path": "assets/mac-rush-templates/rd_Arrow_R.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 32,
+      "height": 59,
+      "sha256": "daab6f7b1ac1d05150d7af733394a341b4ef54a1cdb36bafb327ad1d2295e94a"
+    },
+    {
+      "name": "rd_Arrow_U",
+      "object_name": "RD_Arrow_U",
+      "path": "assets/mac-rush-templates/rd_Arrow_U.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 59,
+      "height": 33,
+      "sha256": "b43ce6b84b8bf6c9bcf2b862c4e3a6dd3a57bd4fe041ca62947d65391d0b1a47"
+    },
+    {
+      "name": "rd_Arrow_UL",
+      "object_name": "RD_Arrow_UL",
+      "path": "assets/mac-rush-templates/rd_Arrow_UL.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 44,
+      "height": 45,
+      "sha256": "db6f9385fd80594dd50476fa5c73f334ccc59636e64c15a691fe0662bb7b2c52"
+    },
+    {
+      "name": "rd_Arrow_UR",
+      "object_name": "RD_Arrow_UR",
+      "path": "assets/mac-rush-templates/rd_Arrow_UR.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 44,
+      "height": 44,
+      "sha256": "975419ee9278c50f30714d45f65f903dce5e44ef5477d045e4927457bb82624f"
+    },
+    {
+      "name": "rd_Attribute_Dark",
+      "object_name": "RD_Attribute_Dark",
+      "path": "assets/mac-rush-templates/rd_Attribute_Dark.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 100,
+      "height": 120,
+      "sha256": "78e4540f37611581234ca2ebeaf856f469d355dd05bb5b266e0f77d1b1ac2efe"
+    },
+    {
+      "name": "rd_Attribute_Divine",
+      "object_name": "RD_Attribute_Divine",
+      "path": "assets/mac-rush-templates/rd_Attribute_Divine.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 100,
+      "height": 120,
+      "sha256": "20babaf7a33ee01adf80746711bf6b44c711fc1571356ca612324a901ab58da6"
+    },
+    {
+      "name": "rd_Attribute_Earth",
+      "object_name": "RD_Attribute_Earth",
+      "path": "assets/mac-rush-templates/rd_Attribute_Earth.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 100,
+      "height": 120,
+      "sha256": "4af2c597f17d324a7dec14a8a98e027f5633857531c5b8f60665e5c7aec90724"
+    },
+    {
+      "name": "rd_Attribute_Fire",
+      "object_name": "RD_Attribute_Fire",
+      "path": "assets/mac-rush-templates/rd_Attribute_Fire.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 100,
+      "height": 120,
+      "sha256": "56ca0115dd6ac7f4821bfcee69d1d04ac786d165234ca1e29bf43417c87385cc"
+    },
+    {
+      "name": "rd_Attribute_Light",
+      "object_name": "RD_Attribute_Light",
+      "path": "assets/mac-rush-templates/rd_Attribute_Light.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 100,
+      "height": 120,
+      "sha256": "c1d81bcc736cb9fef222e295699d62677e423becf5d498ca4e6b3708fcbccf2f"
+    },
+    {
+      "name": "rd_Attribute_Spell",
+      "object_name": "RD_Attribute_Spell",
+      "path": "assets/mac-rush-templates/rd_Attribute_Spell.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 97,
+      "height": 97,
+      "sha256": "d73312bb568c24f047d271785849570d3e0ee8e778709d1add777a3d9d467ca7"
+    },
+    {
+      "name": "rd_Attribute_Trap",
+      "object_name": "RD_Attribute_Trap",
+      "path": "assets/mac-rush-templates/rd_Attribute_Trap.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 100,
+      "height": 120,
+      "sha256": "205b1ac311ae0f77de98e556b125bbe7431f637ab8db6503232d607b6554fd09"
+    },
+    {
+      "name": "rd_Attribute_Water",
+      "object_name": "RD_Attribute_Water",
+      "path": "assets/mac-rush-templates/rd_Attribute_Water.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 97,
+      "height": 97,
+      "sha256": "27d6462499e42c0039ddc0dbe24553c6c2031c2e6d55212acef5d04a66ef9a8f"
+    },
+    {
+      "name": "rd_Attribute_Wind",
+      "object_name": "RD_Attribute_Wind",
+      "path": "assets/mac-rush-templates/rd_Attribute_Wind.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 97,
+      "height": 97,
+      "sha256": "9d73e2505d494c9b2e20e0839b0be5b15526061e275f696c82d8e20a23241696"
+    },
+    {
+      "name": "rd_Frame_Effect",
+      "object_name": "RD_Frame_Effect",
+      "path": "assets/mac-rush-templates/rd_Frame_Effect.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "9abf42baa3196644d273772294830c474a0176e004bec922bcbd562502ecd222"
+    },
+    {
+      "name": "rd_Frame_Fusion",
+      "object_name": "RD_Frame_Fusion",
+      "path": "assets/mac-rush-templates/rd_Frame_Fusion.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "ed2192b55460c5a8d00f7f31de8c6731e88c858bf0d20ac9c5f1fa3fa5062698"
+    },
+    {
+      "name": "rd_Frame_Link",
+      "object_name": "RD_Frame_Link",
+      "path": "assets/mac-rush-templates/rd_Frame_Link.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "85682eb9421be910d8e1266f789b39bded2dbeffc349333a7afc9bf7d2c1302d"
+    },
+    {
+      "name": "rd_Frame_Normal",
+      "object_name": "RD_Frame_Normal",
+      "path": "assets/mac-rush-templates/rd_Frame_Normal.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "27cd5112c1ebc579610fb444221a3187f4c9347f372dae0420915c07fb6bb09b"
+    },
+    {
+      "name": "rd_Frame_Obelisk",
+      "object_name": "RD_Frame_Obelisk",
+      "path": "assets/mac-rush-templates/rd_Frame_Obelisk.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "225298ef2047cf8c58d2ce9c0c187fbce1845d12af2872a9da1752940dc9cf3c"
+    },
+    {
+      "name": "rd_Frame_PendulumEffect",
+      "object_name": "RD_Frame_PendulumEffect",
+      "path": "assets/mac-rush-templates/rd_Frame_PendulumEffect.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "cfd6fe79d691bdacbd3cfd50b651318dc80dee9a613dedc2ea985837c1fe05d7"
+    },
+    {
+      "name": "rd_Frame_PendulumFusion",
+      "object_name": "RD_Frame_PendulumFusion",
+      "path": "assets/mac-rush-templates/rd_Frame_PendulumFusion.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "be241bacfdb74d02e5d503838686a96402cfe0b7699c0917edb7a0120ca7268d"
+    },
+    {
+      "name": "rd_Frame_PendulumLink",
+      "object_name": "RD_Frame_PendulumLink",
+      "path": "assets/mac-rush-templates/rd_Frame_PendulumLink.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "09bea173316ed21ec566b1cb4a3634ece4435f23f1f3b7f74075a45ab3f76f29"
+    },
+    {
+      "name": "rd_Frame_PendulumNormal",
+      "object_name": "RD_Frame_PendulumNormal",
+      "path": "assets/mac-rush-templates/rd_Frame_PendulumNormal.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "64dcc7b9caa7a6223f0c047a1e8b9de1d914bd0c65cf5a918277ce2ae283a7eb"
+    },
+    {
+      "name": "rd_Frame_PendulumRitual",
+      "object_name": "RD_Frame_PendulumRitual",
+      "path": "assets/mac-rush-templates/rd_Frame_PendulumRitual.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "0299ac8f3cbbb669c7fc6f00c6d61fee027bf1fb1b5ba755868f83d3c19780d8"
+    },
+    {
+      "name": "rd_Frame_PendulumSynchro",
+      "object_name": "RD_Frame_PendulumSynchro",
+      "path": "assets/mac-rush-templates/rd_Frame_PendulumSynchro.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "cc94bb7de1a5d85e285c28c25293f7a34d009fe67223984226758e4ca2055025"
+    },
+    {
+      "name": "rd_Frame_PendulumXyz",
+      "object_name": "RD_Frame_PendulumXyz",
+      "path": "assets/mac-rush-templates/rd_Frame_PendulumXyz.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "6b46d4c0e8d8303a419999b0c7c733189bd61813984390f8b57d4ede64ba3386"
+    },
+    {
+      "name": "rd_Frame_Ra",
+      "object_name": "RD_Frame_Ra",
+      "path": "assets/mac-rush-templates/rd_Frame_Ra.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "1f8da234d309c7cdabad63fef3d4e3bd7ff14b36b4af4f5fe5bd91f160c4489b"
+    },
+    {
+      "name": "rd_Frame_Raviel",
+      "object_name": "RD_Frame_Raviel",
+      "path": "assets/mac-rush-templates/rd_Frame_Raviel.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "e96c25ca1dfddaa0bcd1eab146ec4962fee37e7d87394b8c14296b7b66659e1d"
+    },
+    {
+      "name": "rd_Frame_Ritual",
+      "object_name": "RD_Frame_Ritual",
+      "path": "assets/mac-rush-templates/rd_Frame_Ritual.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "e5440fffb5aab9640a148944a944ca852bcedb561ed06be181572591e44f5052"
+    },
+    {
+      "name": "rd_Frame_Slifer",
+      "object_name": "RD_Frame_Slifer",
+      "path": "assets/mac-rush-templates/rd_Frame_Slifer.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "6a72089d5a0d000eb7689f3e489d91d159aefc8e0ca44419452173a5705b48c7"
+    },
+    {
+      "name": "rd_Frame_Spell",
+      "object_name": "RD_Frame_Spell",
+      "path": "assets/mac-rush-templates/rd_Frame_Spell.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "cfff72e383529643b7bb2381c74adf86a4569133903b72bdb0cb72e0880dc453"
+    },
+    {
+      "name": "rd_Frame_Synchro",
+      "object_name": "RD_Frame_Synchro",
+      "path": "assets/mac-rush-templates/rd_Frame_Synchro.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "da5df0b36ac0cce44bf232ef30c0e02ac7eb26cc09f3c36863bfabea19e2757e"
+    },
+    {
+      "name": "rd_Frame_Token",
+      "object_name": "RD_Frame_Token",
+      "path": "assets/mac-rush-templates/rd_Frame_Token.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "7261398603f8090ed551dd1185ea3c90b17c787e0dbaecb19952768740230163"
+    },
+    {
+      "name": "rd_Frame_Trap",
+      "object_name": "RD_Frame_Trap",
+      "path": "assets/mac-rush-templates/rd_Frame_Trap.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "8b93e707f0110c003dcf4a000974c4c002b38daffa8096f184e0402e0344c0ab"
+    },
+    {
+      "name": "rd_Frame_Uria",
+      "object_name": "RD_Frame_Uria",
+      "path": "assets/mac-rush-templates/rd_Frame_Uria.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "f731ba58a6d789459f89daadef21fcfd8fd96495260c21b19838d56145c535f1"
+    },
+    {
+      "name": "rd_Frame_Hamon",
+      "object_name": "RD_Frame_Hamon",
+      "path": "assets/mac-rush-templates/rd_Frame_Hamon.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "b1bb6ce5a3507309c2523233ab60d977430ff2eb587a127001a33deb4d9e3113"
+    },
+    {
+      "name": "rd_Frame_Xyz",
+      "object_name": "RD_Frame_Xyz",
+      "path": "assets/mac-rush-templates/rd_Frame_Xyz.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "7060fb384bd3b39f515a95cc661ed637eeb71304cf09172e7062d8c719a4e76f"
+    },
+    {
+      "name": "rd_Loading_Effect",
+      "object_name": "RD_Frame_Effect_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Effect.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "ccd4b28d6a7bc79b64865a3a5d9798d5a19343bcc4009a7decd20a2486fb2ceb"
+    },
+    {
+      "name": "rd_Loading_Fusion",
+      "object_name": "RD_Frame_Fusion_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Fusion.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "0ebe3aa7cb90cfd75bf2f9ed55aa2cc991f031c2257f1da96469113940752acd"
+    },
+    {
+      "name": "rd_Loading_Link",
+      "object_name": "RD_Frame_Link_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Link.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "6ea5d1d9e6745ecd4d8e875b8c3fbf66671f5c6514cef964fc0bbc38d794b979"
+    },
+    {
+      "name": "rd_Loading_Normal",
+      "object_name": "RD_Frame_Normal_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Normal.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "ff411076a9fad1520d29a02a2c72ee529cfed1c2c53bfe727041fc1a87f458b8"
+    },
+    {
+      "name": "rd_Loading_Obelisk",
+      "object_name": "RD_Frame_Obelisk_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Obelisk.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "3a6a7c23f9e7059120e9462a338eb7cc0d4e61c5faa5082761fce6fc2b040e65"
+    },
+    {
+      "name": "rd_Loading_PendulumEffect",
+      "object_name": "RD_Frame_PendulumEffect_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_PendulumEffect.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "fa19f4bab9e6e6131f1aeeb09f33c12acc4b96207654def2b9e9b5c123e3902c"
+    },
+    {
+      "name": "rd_Loading_PendulumFusion",
+      "object_name": "RD_Frame_PendulumFusion_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_PendulumFusion.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "c8f14f10fc946002b22199647a3d6f11b8602ec26c81125c7e53b7d898849510"
+    },
+    {
+      "name": "rd_Loading_PendulumLink",
+      "object_name": "RD_Frame_PendulumLink_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_PendulumLink.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "6636dcb4a5b9feacd52dff2e99e142612cccbff5f4afb8beaed3263e9c1110a5"
+    },
+    {
+      "name": "rd_Loading_PendulumNormal",
+      "object_name": "RD_Frame_PendulumNormal_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_PendulumNormal.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "54de4ef8216b13e2cf8cea54a9c8f134a038d4983ac2111439ae3ddcf55eacfe"
+    },
+    {
+      "name": "rd_Loading_PendulumRitual",
+      "object_name": "RD_Frame_PendulumRitual_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_PendulumRitual.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "f15150b3f987ef881f7231f229e3260e277617b62c97e11ffc490c2041c2f570"
+    },
+    {
+      "name": "rd_Loading_PendulumSynchro",
+      "object_name": "RD_Frame_PendulumSynchro_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_PendulumSynchro.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "9da825aa0ca7e40cd4220daefd95207ddf2107672b7a1aaf78bdde4e88db7234"
+    },
+    {
+      "name": "rd_Loading_PendulumXyz",
+      "object_name": "RD_Frame_PendulumXyz_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_PendulumXyz.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "3be3c12d6254f97db322d87121128148b3dc7af3c20929e6d4fb0feef4d3a81a"
+    },
+    {
+      "name": "rd_Loading_Ra",
+      "object_name": "RD_Frame_Ra_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Ra.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "40d506d8805be20a22c0daefc89a4fa495ebb4afea14d71c77b20f63e3463cbb"
+    },
+    {
+      "name": "rd_Loading_Raviel",
+      "object_name": "RD_Frame_Raviel_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Raviel.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "9cf616609ccf85bf6b0c30d160e1902c69036e84454098368b975a1e2b8731fb"
+    },
+    {
+      "name": "rd_Loading_Ritual",
+      "object_name": "RD_Frame_Ritual_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Ritual.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "881afd556d54a03fa8e6e6b047b8f5dc534ed67e8692843db351707153fd3486"
+    },
+    {
+      "name": "rd_Loading_Slifer",
+      "object_name": "RD_Frame_Slifer_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Slifer.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "21d782a7f9047316e6a6a38589bc0871620def29ce17b5282cde03db5eb3ff2b"
+    },
+    {
+      "name": "rd_Loading_Spell",
+      "object_name": "RD_Frame_Spell_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Spell.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "e3803ce201005ceb0eb918845c9bb2afb8a944a068184282c545302bca5ffe38"
+    },
+    {
+      "name": "rd_Loading_Synchro",
+      "object_name": "RD_Frame_Synchro_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Synchro.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "c39c30680176939cb73a9cec86c1ad306ece61d9adfb28fbe9a85f45d63dd126"
+    },
+    {
+      "name": "rd_Loading_Token",
+      "object_name": "RD_Frame_Token_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Token.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "f4aab3e35f292821385a06b3cc3eb99a13e76ff69edb91948172bdcc7c41555c"
+    },
+    {
+      "name": "rd_Loading_Trap",
+      "object_name": "RD_Frame_Trap_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Trap.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "15ff99cdeb2846f0e89214e0b21dbfb71f8006edba2884119af1842ca6e843b1"
+    },
+    {
+      "name": "rd_Loading_Uria",
+      "object_name": "RD_Frame_Uria_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Uria.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "c84e9c0f1b51bb368ce83ebae60625117cb2abc256b9317fb999b8fc6643ff9e"
+    },
+    {
+      "name": "rd_Loading_Hamon",
+      "object_name": "RD_Frame_Hamon_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Hamon.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "1c8dd48b3a80759849879367e4aab8c005caf18e72eca24b380793063d4e0c27"
+    },
+    {
+      "name": "rd_Loading_Xyz",
+      "object_name": "RD_Frame_Xyz_Unknown",
+      "path": "assets/mac-rush-templates/rd_Loading_Xyz.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 480,
+      "height": 700,
+      "sha256": "ad786ce471ec976df6c4962c6a2dc2a720762e656dfef695582b24425c299962"
+    },
+    {
+      "name": "rd_Mask",
+      "object_name": "RD_Mask",
+      "path": "assets/mac-rush-templates/rd_Mask.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 512,
+      "height": 512,
+      "sha256": "d2cce180e236b5920c8dc0d24fc5b8ed734e5abd0a71af5bb115be0925897706"
+    },
+    {
+      "name": "rd_KiraMask",
+      "object_name": "RD_KiraMask",
+      "path": "assets/mac-rush-templates/rd_KiraMask.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "832ab806c468917bb5a06eb041f0fb6b6a39d486258f5b61503e4955b9444869"
+    },
+    {
+      "name": "rd_KiraMaskPendulum",
+      "object_name": "RD_KiraMaskPendulum",
+      "path": "assets/mac-rush-templates/rd_KiraMaskPendulum.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 512,
+      "height": 1024,
+      "sha256": "fdeca9354488cd6fc954cf6311499cab512713280ebd449f3efbaab4966ea20d"
+    },
+    {
+      "name": "rd_CardAttributeSet",
+      "object_name": "RD_CardAttributeSet",
+      "path": "assets/mac-rush-templates/rd_CardAttributeSet.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "972678789f8448c8ee2a909412a93b07dcfd246d2a923a7fd0fe71a0a7edd92b"
+    },
+    {
+      "name": "rd_CardNormal",
+      "object_name": "RD_CardNormal",
+      "path": "assets/mac-rush-templates/rd_CardNormal.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 1024,
+      "height": 1024,
+      "sha256": "4d2cd106152cdc45347b07633888282892f32918413b4b1a3b3125349b28d507"
+    },
+    {
+      "name": "rd_CardDescColumnMask",
+      "object_name": "RD_CardDescMask",
+      "path": "assets/mac-rush-templates/rd_CardDescColumnMask.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "63a07f20c1b71d2311f6408fad2e0fc5eda8374985f63e27be6fc45e73aaf91b"
+    },
+    {
+      "name": "rd_CardDescColumnMask2",
+      "object_name": "RD_CardDescMask2",
+      "path": "assets/mac-rush-templates/rd_CardDescColumnMask2.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 512,
+      "height": 1024,
+      "sha256": "0c5bb62059ca75dd0c1a8ced1bc2030a4d4bd6eb353a3bea6fac4c072f627555"
+    },
+    {
+      "name": "rd_CardDescColumnMaskP",
+      "object_name": "RD_CardDescMaskP",
+      "path": "assets/mac-rush-templates/rd_CardDescColumnMaskP.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 704,
+      "height": 1024,
+      "sha256": "90dbdeae1c20d65a3fa52235ab39d994ecc1d458dffe009f0028b1ce3317bb3a"
+    },
+    {
+      "name": "rd_CardDescColumnMaskP2",
+      "object_name": "RD_CardDescMaskP2",
+      "path": "assets/mac-rush-templates/rd_CardDescColumnMaskP2.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle",
+      "width": 512,
+      "height": 1024,
+      "sha256": "08b569d1f71f42513809c6f30fc4cec2aaae10a60821020bb5f21b4b84ffeab2"
+    },
+    {
+      "name": "native-rd_Attribute_Earth",
+      "object_name": "RD_Attribute_Earth",
+      "path": "assets/mac-rush-templates/native-rd_Attribute_Earth.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": -8496998201613266744,
+      "width": 704,
+      "height": 1024,
+      "sha256": "9dd69dc8a0e779a5843c9888f9e91489768505c5a9f2a286ab4d27152ed1bf3e",
+      "trimmed_size": [
+        100,
+        120
+      ],
+      "texture_rect_offset": [
+        570.1183471679688,
+        871.0362548828125
+      ]
+    },
+    {
+      "name": "native-rd_Attribute_Trap",
+      "object_name": "RD_Attribute_Trap",
+      "path": "assets/mac-rush-templates/native-rd_Attribute_Trap.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": -8365689508170647851,
+      "width": 704,
+      "height": 1024,
+      "sha256": "e6b6146bc53fabc34ff99ea06306ff17e4706fe0b8618ac408f83312df6253ec",
+      "trimmed_size": [
+        100,
+        120
+      ],
+      "texture_rect_offset": [
+        570.1183471679688,
+        871.0362548828125
+      ]
+    },
+    {
+      "name": "native-rd_Attribute_Divine",
+      "object_name": "RD_Attribute_Divine",
+      "path": "assets/mac-rush-templates/native-rd_Attribute_Divine.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": -8004103380282383710,
+      "width": 704,
+      "height": 1024,
+      "sha256": "59439eac3eb6765759f333843105caf7feab033cba586d27871c29058a41d090",
+      "trimmed_size": [
+        100,
+        120
+      ],
+      "texture_rect_offset": [
+        570.1183471679688,
+        871.0362548828125
+      ]
+    },
+    {
+      "name": "native-rd_Attribute_Dark",
+      "object_name": "RD_Attribute_Dark",
+      "path": "assets/mac-rush-templates/native-rd_Attribute_Dark.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": -7089729287439510074,
+      "width": 704,
+      "height": 1024,
+      "sha256": "771abeb8a030988a298f7dceb1c93b9ccf9890276fa881bbb84b0193c8944ddb",
+      "trimmed_size": [
+        100,
+        120
+      ],
+      "texture_rect_offset": [
+        570.1183471679688,
+        871.0362548828125
+      ]
+    },
+    {
+      "name": "native-Def",
+      "object_name": "RD_Text_DEF",
+      "path": "assets/mac-rush-templates/native-Def.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": -5630521224020292304,
+      "width": 704,
+      "height": 1024,
+      "sha256": "1d5b2d59c2d26f9bcebc968badcac88acbc13ecacf89bb39aa936ad0bcb161d7",
+      "trimmed_size": [
+        85,
+        37
+      ],
+      "texture_rect_offset": [
+        376.07611083984375,
+        298.07611083984375
+      ]
+    },
+    {
+      "name": "native-Level",
+      "object_name": "RD_Level",
+      "path": "assets/mac-rush-templates/native-Level.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": -77617842111346439,
+      "width": 704,
+      "height": 1024,
+      "sha256": "119efdb0f022b322e3d14807c4086ede4d33b573143c31241dfd6f3dcc9343a3",
+      "trimmed_size": [
+        109,
+        128
+      ],
+      "texture_rect_offset": [
+        39.01291275024414,
+        285.07611083984375
+      ]
+    },
+    {
+      "name": "native-rd_Attribute_Spell",
+      "object_name": "RD_Attribute_Spell",
+      "path": "assets/mac-rush-templates/native-rd_Attribute_Spell.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": 70877477011498598,
+      "width": 704,
+      "height": 1024,
+      "sha256": "b382563dba8fd9fd1be0410732cd60b56fa5a555f6049565119ee981b8b79f6f",
+      "trimmed_size": [
+        97,
+        97
+      ],
+      "texture_rect_offset": [
+        573.0761108398438,
+        894.0761108398438
+      ]
+    },
+    {
+      "name": "native-Atk",
+      "object_name": "RD_Text_ATK",
+      "path": "assets/mac-rush-templates/native-Atk.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": 463843511509930927,
+      "width": 704,
+      "height": 1024,
+      "sha256": "ed9c2e4147050547e822de05a981702b7d91630e90138900149cf375fd6adef1",
+      "trimmed_size": [
+        578,
+        53
+      ],
+      "texture_rect_offset": [
+        91.07611846923828,
+        290.07611083984375
+      ]
+    },
+    {
+      "name": "native-rd_Attribute_Fire",
+      "object_name": "RD_Attribute_Fire",
+      "path": "assets/mac-rush-templates/native-rd_Attribute_Fire.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": 2366855150681729860,
+      "width": 704,
+      "height": 1024,
+      "sha256": "9ffa3985a60d1e4b38d3948f57fd16930922315c1515a2317e6c4299cbf35af8",
+      "trimmed_size": [
+        100,
+        120
+      ],
+      "texture_rect_offset": [
+        570.1183471679688,
+        871.0362548828125
+      ]
+    },
+    {
+      "name": "native-Legend",
+      "object_name": "RD_Legend",
+      "path": "assets/mac-rush-templates/native-Legend.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": 2818545111847131572,
+      "width": 704,
+      "height": 1024,
+      "sha256": "7f50c8e5e9a66dcb87c9de6e45ffe378f8f254040d079663492bf0fad3285902",
+      "trimmed_size": [
+        186,
+        48
+      ],
+      "texture_rect_offset": [
+        40.02675247192383,
+        873.0761108398438
+      ]
+    },
+    {
+      "name": "native-Rank",
+      "object_name": "RD_Level-Rank",
+      "path": "assets/mac-rush-templates/native-Rank.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": 2964308116212801950,
+      "width": 704,
+      "height": 1024,
+      "sha256": "6c971f31815a5851f4bd472f913334ab27a8460cc6a45c6b57d045e0e314bbc2",
+      "trimmed_size": [
+        109,
+        128
+      ],
+      "texture_rect_offset": [
+        39.01291275024414,
+        285.07611083984375
+      ]
+    },
+    {
+      "name": "native-rd_Attribute_Light",
+      "object_name": "RD_Attribute_Light",
+      "path": "assets/mac-rush-templates/native-rd_Attribute_Light.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": 3060920751755177378,
+      "width": 704,
+      "height": 1024,
+      "sha256": "e77da90984536768c0a7809711f455019de2ddb9a965d0e25a0d16c59f2fb925",
+      "trimmed_size": [
+        100,
+        120
+      ],
+      "texture_rect_offset": [
+        570.1183471679688,
+        871.0362548828125
+      ]
+    },
+    {
+      "name": "native-rd_Attribute_Wind",
+      "object_name": "RD_Attribute_Wind",
+      "path": "assets/mac-rush-templates/native-rd_Attribute_Wind.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": 4651371387488400427,
+      "width": 704,
+      "height": 1024,
+      "sha256": "881378b58a728df4efb84a156d9e448019d29c31341085e9dd0cdca853863710",
+      "trimmed_size": [
+        97,
+        97
+      ],
+      "texture_rect_offset": [
+        573.0761108398438,
+        894.0761108398438
+      ]
+    },
+    {
+      "name": "native-rd_Attribute_Water",
+      "object_name": "RD_Attribute_Water",
+      "path": "assets/mac-rush-templates/native-rd_Attribute_Water.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": 7540735221098081006,
+      "width": 704,
+      "height": 1024,
+      "sha256": "860e2eb6c885fed40e2f008b0e8a7cf1bff9db068e3ccb71df194544e4582587",
+      "trimmed_size": [
+        97,
+        97
+      ],
+      "texture_rect_offset": [
+        573.0761108398438,
+        894.0761108398438
+      ]
+    },
+    {
+      "name": "native-MaxAtk",
+      "object_name": "RD_Text_MaximumAtk",
+      "path": "assets/mac-rush-templates/native-MaxAtk.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "sprite_path_id": 7875705011783197097,
+      "width": 704,
+      "height": 1024,
+      "sha256": "04600435095693d852c97abd9d33250122a58f052efcefa33c6259ba6f3f70ac",
+      "trimmed_size": [
+        529,
+        54
+      ],
+      "texture_rect_offset": [
+        94.07611846923828,
+        341.07611083984375
+      ]
+    },
+    {
+      "name": "native-rd_Arrow_UR",
+      "object_name": "RD_Arrow_UR",
+      "path": "assets/mac-rush-templates/native-rd_Arrow_UR.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "width": 124,
+      "height": 158,
+      "sha256": "3105135ce0ad97b2c87429de1b8a31453d841523dc409e904b027f5bef1d2c85"
+    },
+    {
+      "name": "native-rd_Arrow_BR",
+      "object_name": "RD_Arrow_BR",
+      "path": "assets/mac-rush-templates/native-rd_Arrow_BR.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "width": 124,
+      "height": 158,
+      "sha256": "2111374c51a2a0a8fcffe1880298972d878b0d2fee68e13ac13f1ca9b8413fa6"
+    },
+    {
+      "name": "native-rd_Arrow_L",
+      "object_name": "RD_Arrow_L",
+      "path": "assets/mac-rush-templates/native-rd_Arrow_L.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "width": 124,
+      "height": 158,
+      "sha256": "fc35fd139ad687ffdc03fff1896472a3c7d0eb62b3a704483bb51533114d0d41"
+    },
+    {
+      "name": "native-rd_Arrow_B",
+      "object_name": "RD_Arrow_B",
+      "path": "assets/mac-rush-templates/native-rd_Arrow_B.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "width": 124,
+      "height": 158,
+      "sha256": "d28fe4e70ecd0444a169abbef537b6d18bc2c57461177730516fd856e57f497c"
+    },
+    {
+      "name": "native-rd_Arrow_BL",
+      "object_name": "RD_Arrow_BL",
+      "path": "assets/mac-rush-templates/native-rd_Arrow_BL.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "width": 124,
+      "height": 158,
+      "sha256": "d09bf89e2144a39e1c0c73e1dba61d098a9e4ef17b0ec2218623ec001cf1082e"
+    },
+    {
+      "name": "native-rd_Arrow_UL",
+      "object_name": "RD_Arrow_UL",
+      "path": "assets/mac-rush-templates/native-rd_Arrow_UL.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "width": 124,
+      "height": 158,
+      "sha256": "5510b28abcc8cb60049494e2da47476694e3d7012b83620f39304148c6fea1e7"
+    },
+    {
+      "name": "native-rd_Arrow_U",
+      "object_name": "RD_Arrow_U",
+      "path": "assets/mac-rush-templates/native-rd_Arrow_U.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "width": 124,
+      "height": 158,
+      "sha256": "87c773b72eb74d75f3b17539d7ec320a08bf7b5ceaeac34a659a7d284ed004b6"
+    },
+    {
+      "name": "native-rd_Arrow_R",
+      "object_name": "RD_Arrow_R",
+      "path": "assets/mac-rush-templates/native-rd_Arrow_R.png",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle",
+      "width": 124,
+      "height": 158,
+      "sha256": "12313fe6b2707227d76e92e2d71e5148bacfc0068e696dba64b55ab2b4765eee"
+    }
+  ],
+  "layout": [
+    {
+      "name": "NumLevel",
+      "path_id": -8780004611029382345,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": -266.0,
+        "y": -175.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 80.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Level",
+      "path_id": -8628501968050107593,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.0,
+        "y": 1.0
+      }
+    },
+    {
+      "name": "NumDef",
+      "path_id": -8195065739506857161,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": -124.0,
+        "y": -202.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 40.0
+      },
+      "m_AnchorMin": {
+        "x": 1.0,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 1.0,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Link",
+      "path_id": -8058611791891313865,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": -266.29998779296875,
+        "y": -155.5
+      },
+      "m_SizeDelta": {
+        "x": 124.0,
+        "y": 158.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "illust_pendulum",
+      "path_id": -7528762075863889097,
+      "parent": -1378484512551384265,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 10.0
+      },
+      "m_SizeDelta": {
+        "x": 652.0,
+        "y": 829.6314697265625
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Link U",
+      "path_id": -6780283780697339081,
+      "parent": -8058611791891313865,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 18.1700439453125
+      },
+      "m_SizeDelta": {
+        "x": 124.0,
+        "y": 158.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.6150000095367432
+      }
+    },
+    {
+      "name": "Link BR",
+      "path_id": -6717948343686182089,
+      "parent": -8058611791891313865,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 124.0,
+        "y": 158.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "NumAtk",
+      "path_id": -6487729339484845257,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": -348.0,
+        "y": -202.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 40.0
+      },
+      "m_AnchorMin": {
+        "x": 1.0,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 1.0,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Root",
+      "path_id": -6082828888271533257,
+      "parent": 8590454107579239223,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "ImageFrame",
+      "path_id": -5184768214892131529,
+      "parent": 975707149481495351,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 1054.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Link B",
+      "path_id": -5164565177731822793,
+      "parent": -8058611791891313865,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": -52.5
+      },
+      "m_SizeDelta": {
+        "x": 124.0,
+        "y": 158.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.16500000655651093
+      }
+    },
+    {
+      "name": "illust_pendulum_wide",
+      "path_id": -3856016847869752521,
+      "parent": -1378484512551384265,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 165.0
+      },
+      "m_SizeDelta": {
+        "x": 652.0,
+        "y": 513.3858642578125
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "TmpAuthor",
+      "path_id": -3467495431215953097,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": 44.0,
+        "y": 37.0
+      },
+      "m_SizeDelta": {
+        "x": 210.0,
+        "y": 30.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_Pivot": {
+        "x": 0.0,
+        "y": 0.0
+      }
+    },
+    {
+      "name": "TextPassword",
+      "path_id": -3372184502076159177,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": -44.0,
+        "y": 37.0
+      },
+      "m_SizeDelta": {
+        "x": 200.0,
+        "y": 30.0
+      },
+      "m_AnchorMin": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 0.0
+      },
+      "m_Pivot": {
+        "x": 1.0,
+        "y": 0.0
+      }
+    },
+    {
+      "name": "TmpCardName",
+      "path_id": -2898635360267252937,
+      "parent": -766299809860793545,
+      "m_AnchoredPosition": {
+        "x": 40.0,
+        "y": -27.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 72.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "m_AnchorMax": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.0,
+        "y": 1.0
+      }
+    },
+    {
+      "name": "NumRank",
+      "path_id": -2815853987916199113,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": -266.0,
+        "y": -175.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 80.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Link R",
+      "path_id": -2658978207412958409,
+      "parent": -8058611791891313865,
+      "m_AnchoredPosition": {
+        "x": 35.959991455078125,
+        "y": -15.010009765625
+      },
+      "m_SizeDelta": {
+        "x": 124.0,
+        "y": 158.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.7900000214576721,
+        "y": 0.4050000011920929
+      }
+    },
+    {
+      "name": "Rank",
+      "path_id": -2657997234645808329,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.0,
+        "y": 1.0
+      }
+    },
+    {
+      "name": "CardNameCanvas",
+      "path_id": -2414956167464072393,
+      "parent": 4241445376681986871,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Def",
+      "path_id": -2392157266739377353,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Legend",
+      "path_id": -2353263726212527305,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": -363.0,
+        "y": 527.0
+      },
+      "m_SizeDelta": {
+        "x": 724.0,
+        "y": 1054.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.0,
+        "y": 1.0
+      }
+    },
+    {
+      "name": "TmpCardType",
+      "path_id": -2345282932828255433,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": -304.0,
+        "y": -251.0
+      },
+      "m_SizeDelta": {
+        "x": 516.0,
+        "y": 42.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.0,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "ImageAttr",
+      "path_id": -1541499530822399177,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.0,
+        "y": 1.0
+      }
+    },
+    {
+      "name": "Link BL",
+      "path_id": -1402036509159830729,
+      "parent": -8058611791891313865,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 124.0,
+        "y": 158.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Illust",
+      "path_id": -1378484512551384265,
+      "parent": 975707149481495351,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "ImageOverFrame",
+      "path_id": -1123339259722118345,
+      "parent": 975707149481495351,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 724.0,
+        "y": 1054.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "MoveParts",
+      "path_id": -983417691905504457,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 724.0,
+        "y": 1054.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Link UL",
+      "path_id": -862997044844606665,
+      "parent": -8058611791891313865,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 124.0,
+        "y": 158.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Root",
+      "path_id": -766299809860793545,
+      "parent": 9138914152114441015,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 723.093017578125,
+        "y": 210.8000030517578
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 1.0
+      }
+    },
+    {
+      "name": "MainArea",
+      "path_id": 975707149481495351,
+      "parent": -6082828888271533257,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Illust_normal",
+      "path_id": 1575561434880494391,
+      "parent": -1378484512551384265,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 96.0
+      },
+      "m_SizeDelta": {
+        "x": 652.0,
+        "y": 652.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "TextAttrRuby",
+      "path_id": 2237692525593578295,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": 276.70001220703125,
+        "y": 476.5
+      },
+      "m_SizeDelta": {
+        "x": 76.0,
+        "y": 21.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Frame_Overframe",
+      "path_id": 2334371824297921335,
+      "parent": 975707149481495351,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 724.0,
+        "y": 1054.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Link L",
+      "path_id": 2357796281519852343,
+      "parent": -8058611791891313865,
+      "m_AnchoredPosition": {
+        "x": -34.720001220703125,
+        "y": -15.010009765625
+      },
+      "m_SizeDelta": {
+        "x": 124.0,
+        "y": 158.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.2199999988079071,
+        "y": 0.4050000011920929
+      }
+    },
+    {
+      "name": "Link UR",
+      "path_id": 2966752389055400759,
+      "parent": -8058611791891313865,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 124.0,
+        "y": 158.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "TextRScale",
+      "path_id": 3331341752570235703,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": 291.0,
+        "y": -180.0
+      },
+      "m_SizeDelta": {
+        "x": 50.0,
+        "y": 55.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "CardBuilderRushDuel",
+      "path_id": 4241445376681986871,
+      "parent": 0,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 723.093017578125,
+        "y": 1054.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 1.0
+      }
+    },
+    {
+      "name": "BottomArea",
+      "path_id": 4810599124998048567,
+      "parent": -6082828888271533257,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "TmpCardNameOutline",
+      "path_id": 5718293714369465143,
+      "parent": -766299809860793545,
+      "m_AnchoredPosition": {
+        "x": 40.0,
+        "y": -27.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 72.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "m_AnchorMax": {
+        "x": 0.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.0,
+        "y": 1.0
+      }
+    },
+    {
+      "name": "TmpDescription",
+      "path_id": 6372329131325475639,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": -363.0
+      },
+      "m_SizeDelta": {
+        "x": 624.0,
+        "y": 174.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "MaxAtk",
+      "path_id": 6675262779952417591,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "TextLScale",
+      "path_id": 7166346284004297527,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": -291.0,
+        "y": -180.0
+      },
+      "m_SizeDelta": {
+        "x": 50.0,
+        "y": 55.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "illust_overframe",
+      "path_id": 7210042555766164279,
+      "parent": -1378484512551384265,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 724.0,
+        "y": 1054.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "Atk",
+      "path_id": 7255186069136493367,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "TmpDescriptionPendulum",
+      "path_id": 7403972519053380407,
+      "parent": 4810599124998048567,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": -163.0
+      },
+      "m_SizeDelta": {
+        "x": 512.0,
+        "y": 114.0
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "NumMaxAtk",
+      "path_id": 8015208945202645815,
+      "parent": -983417691905504457,
+      "m_AnchoredPosition": {
+        "x": -124.0,
+        "y": -148.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 40.0
+      },
+      "m_AnchorMin": {
+        "x": 1.0,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 0.5
+      },
+      "m_Pivot": {
+        "x": 1.0,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "CardCanvas",
+      "path_id": 8590454107579239223,
+      "parent": 4241445376681986871,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "name": "CardPictureTop",
+      "path_id": 9138914152114441015,
+      "parent": -2414956167464072393,
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMin": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_AnchorMax": {
+        "x": 1.0,
+        "y": 1.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  ],
+  "layout_source": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_prefab.bundle"
+}

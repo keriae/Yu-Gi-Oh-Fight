@@ -1,0 +1,58 @@
+/* MDPro3's timer ring sits beside the mirrored LP plates. */
+.native-duel-clock-layer{position:absolute;inset:0;pointer-events:none;z-index:4}
+.native-duel-clock-layer[hidden]{display:none}
+.native-duel-clock{--clock-color:#57aff4;position:absolute;width:80px;height:80px;transform:scale(var(--duel-hud-scale,1));color:var(--clock-color);opacity:.58;filter:drop-shadow(0 2px 6px #040a1666);transition:opacity .18s}
+.native-duel-clock.near{left:calc(12px * var(--duel-hud-scale,1));bottom:calc(25px * var(--duel-hud-scale,1));transform-origin:bottom left}
+.native-duel-clock.far{--clock-color:#f56c75;right:calc(12px * var(--duel-hud-scale,1));top:calc(25px * var(--duel-hud-scale,1));transform-origin:top right}
+.native-duel-clock-layer[data-single="true"] .native-duel-clock{left:var(--duel-timer-x,21.5%);top:var(--duel-timer-y,58%);right:auto;bottom:auto;transform:translate(-50%,-50%) scale(var(--duel-hud-scale,1));transform-origin:center;opacity:1}
+.native-duel-clock[hidden]{display:none}
+.native-duel-clock-ring{position:absolute;inset:0;width:80px;height:80px;overflow:visible}
+.native-duel-clock-layer[data-single="true"] .native-duel-clock-ring{display:none}
+.native-duel-clock-ring circle{fill:none;stroke-width:4}
+.native-duel-clock-track{stroke:#8392ac33}
+.native-duel-clock-progress{stroke:var(--clock-color);stroke-linecap:round;transform:rotate(-90deg);transform-origin:42px 42px}
+.native-duel-clock-face{position:absolute;inset:13px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;background:#07131eaa;border:1px solid #aec7df24;border-radius:50%;box-shadow:inset 0 1px 0 #ffffff0f}
+.native-duel-clock-face [data-duel-clock-seconds]{font:400 25px/27px FightClientLP,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:0;color:#edf4ff;text-shadow:0 1px 3px #0008}
+.native-duel-clock-face small{font:400 12px/15px sans-serif;color:var(--clock-color)}
+.native-duel-clock-layer[data-single="true"] .native-duel-clock-face{background:none;border:0;box-shadow:none;inset:10px}
+.native-duel-clock-layer[data-single="true"] [data-duel-clock-seconds]{font-size:23px;color:#263e50;text-shadow:0 1px 2px #fff9}
+.native-duel-clock-layer[data-single="true"] .native-duel-clock-face small{display:none}
+/* Keep the scrollable reader above the projected dial without shifting the
+   native timer or either life-point plate. The parent owns the shared anchor. */
+.client-stage .native-duel:has(.native-duel-clock-layer[data-single="true"][data-compact="false"]:not([hidden])) #native-card-info{max-height:min(calc(var(--ch) - 220px * var(--duel-hud-scale)),calc(var(--duel-field-timer-y,100%) - 14px - 48px * var(--duel-hud-scale)))}
+.native-duel-clock[data-active="true"]{opacity:1}
+.native-duel-clock[data-urgent="true"]{--clock-color:#ffc762}
+.native-duel-clock[data-urgent="true"] .native-duel-clock-face{border-color:#ffc76266;box-shadow:inset 0 1px 0 #fff0da1a,0 0 10px #ffc76224}
+.native-duel-clock[data-urgent="true"] [data-duel-clock-seconds]{color:#ffe5b4}
+.native-duel-clock-layer[data-single="true"] .native-duel-clock[data-urgent="true"] .native-duel-clock-face{border:0;box-shadow:none}
+.native-duel-clock-layer[data-single="true"] .native-duel-clock[data-urgent="true"] [data-duel-clock-seconds]{color:#8b4f1d}
+:root[data-theme="light"] .native-duel-clock{--clock-color:#d9c596;filter:drop-shadow(0 3px 7px #14243866)}
+:root[data-theme="light"] .native-duel-clock.far{--clock-color:#e4afa5}
+:root[data-theme="light"] .native-duel-clock-track{stroke:#e9dab832}
+:root[data-theme="light"] .native-duel-clock-face{background:#27364dd1;border-color:#e9d6ac35;box-shadow:inset 0 1px 0 #fff1ce1c}
+:root[data-theme="light"] .native-duel-clock-face [data-duel-clock-seconds]{color:#f5eedc}
+:root[data-theme="light"] .native-duel-clock-layer[data-single="true"] [data-duel-clock-seconds]{color:#6b5435}
+:root[data-theme="light"] .native-duel-clock-layer[data-single="true"] .native-duel-clock[data-urgent="true"] [data-duel-clock-seconds]{color:#8b4f1d}
+:root[data-theme="light"] .native-duel-clock-layer[data-single="true"] .native-duel-clock-face{background:none;border:0;box-shadow:none}
+:root[data-theme="light"] .native-duel-clock[data-urgent="true"]{--clock-color:#ffd27c}
+@media(prefers-reduced-motion:reduce){.native-duel-clock{transition:none}}
+
+/* The live-duel status stays beneath the turn/phase label, clear of the field. */
+.client-stage .native-duel-clock-layer[data-compact="true"]{z-index:5}
+.client-stage .native-duel-clock-layer[data-compact="true"] .native-duel-clock{
+  left:50%;top:64px;right:auto;bottom:auto;
+  width:max-content;max-width:calc(var(--cw) - 32px);height:auto;
+  transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;
+  padding:7px 14px;border:1px solid var(--duel-outline);border-radius:var(--radius);
+  background:var(--duel-surface);color:var(--fg);filter:none;opacity:1;
+  font:500 clamp(12px,calc(14px * var(--duel-hud-scale,1)),20px)/1.4 sans-serif;box-shadow:none;
+}
+.client-stage .native-duel-clock-layer[data-compact="true"] .native-duel-clock[hidden]{display:none}
+.client-stage .native-duel-clock-layer[data-compact="true"] [data-duel-clock-seconds]{font-variant-numeric:tabular-nums;color:var(--fg);font-size:1.1em;text-shadow:none}
+.client-stage .native-duel-clock-layer[data-compact="true"] .native-duel-operation{max-width:min(380px,calc(var(--cw) - 150px));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.client-stage .native-duel-clock-layer[data-compact="true"] .native-duel-clock[data-operation="active"] .native-duel-operation::before{content:'●';font-size:9px;color:#dfca8e;margin-right:7px}
+.client-stage .native-duel-clock-layer[data-compact="true"] [data-duel-clock-overdue]{width:100%;text-align:center;font-size:.85em;color:#ffd27c}
+.client-stage .native-duel-clock-layer[data-compact="true"] [data-duel-clock-overdue][hidden]{display:none}
+.client-stage .native-duel-clock-layer[data-compact="true"] .native-duel-clock[data-urgent="true"] [data-duel-clock-seconds]{color:#ffd27c}
+.client-stage .native-duel:has(.native-duel-clock-layer[data-compact="true"]:not([hidden])) #native-prompt-hint{top:120px}
+.client-stage .native-duel:has(.native-duel-clock-layer[data-compact="true"] .native-duel-clock[data-overdue="true"]:not([hidden])) #native-prompt-hint{top:150px}

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "v22-classic-circular-phase-popup",
-  "catalog": "content/client-ui/duel-scenes/catalog.json",
+  "version": "v23-daylight-duel-city",
+  "catalog": "shared/content/client-ui/duel-scenes/catalog.json",
   "origin": "AI camera-aligned court backgrounds with independent, precisely aligned native instruments. Academy fixtures use porcelain, brushed silver and scholarly crests; Egyptian fixtures use sandstone, lapis, warm gold, winged suns and lotus reliefs; skyscraper fixtures retain their Art Deco steel and brass refinement.",
   "rendering": {
     "environment": "AI camera-aligned overview and court-v3 clean backgrounds; interactive fixtures are separate low circular meshes with soft contact shadows.",
@@ -11,11 +11,12 @@
     "field_readouts": "All three themes have 48 graduated dial ticks and floor-aligned distance-field lettering that borrows the native field font/atlas with an independently owned depth-tested material. Visible glyph bounds fit the larger centred phase value and smaller turn row, with theme-coloured dividers and a restrained seal. Academy uses navy text on an ivory face; Egypt and city use a gold gradient on dark faces. Academy adds silver fasteners and book/laurel shields, Egypt uses winged suns and temple caps, and city retains its skyline crest. Missing-font fallback retains solid engraved glyphs. Timer charge has a separate track below its digits. Grave and banish wells have no number labels; native callbacks and collider identities remain.",
     "hud": "Player and opponent avatar, name, LP label and LP digits use separate mirrored columns. Explicit Face and MyCard images take precedence; the default Face uses the chosen Character, including the AI profile character, independently of voice mute. Superseded asynchronous portrait and expression loads cannot overwrite the current selection.",
     "selection_ui": "Native full-UV card textures stay opaque and complete. Folded-card-back, level, pendulum-scale and tuner indicators sit in a separate 24-unit footer with original native visibility/state; selection frames and unknown-card logic remain native. The card viewport leaves space for this footer and horizontal scrolling. Bottom hand presentation is unchanged.",
-    "court_markings": "22 unique native card zones (ten per side and two extra monster zones) have quiet corner engravings. Occupied field zones share pooled soft contact meshes; no frame allocations."
+    "court_markings": "22 unique native card zones (ten per side and two extra monster zones) have quiet corner engravings. Occupied field zones share pooled soft contact meshes; no frame allocations.",
+    "duel_city": "Daylight city uses separate opening and battle artwork. The battle artwork is uniformly reframed toward the quiet plaza, preserving architecture proportions. Native 22 zones and fixed world-space pile/phase/timer facilities retain their interactions; pale limestone, silver-blue trim and navy readouts distinguish the city from the rooftop theme."
   },
   "assets": [
     {
-      "path": "content/client-ui/duel-scenes/action-glyphs-v2.png",
+      "path": "shared/content/client-ui/duel-scenes/action-glyphs-v2.png",
       "sha256": "892cb293b57dca4fdd37dbca2a55f5c14b9b8d2a196eaabb2363256422d3d530",
       "dimensions": [
         384,
@@ -23,7 +24,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/ancient-egypt-controls-fine.png",
+      "path": "shared/content/client-ui/duel-scenes/ancient-egypt-controls-fine.png",
       "sha256": "8cbc94f98da3f553a377aa370b0085277ba8fd70b1c760c375f4c756ef0714ba",
       "dimensions": [
         1672,
@@ -31,7 +32,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/ancient-egypt-court-v3.png",
+      "path": "shared/content/client-ui/duel-scenes/ancient-egypt-court-v3.png",
       "sha256": "5d570e46d2983a4b6ab3b9986485c197232aa77f6951a4c8d209d4be40af8d81",
       "dimensions": [
         1672,
@@ -39,7 +40,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/ancient-egypt-field-materials-v4.png",
+      "path": "shared/content/client-ui/duel-scenes/ancient-egypt-field-materials-v4.png",
       "sha256": "f7424061469dae79b0f21097489205b7ba5a2d8df757257126eeac7595e49b21",
       "dimensions": [
         1254,
@@ -47,11 +48,11 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/ancient-egypt-fixture-layout-v3.json",
+      "path": "shared/content/client-ui/duel-scenes/ancient-egypt-fixture-layout-v3.json",
       "sha256": "c6cc241ee7b6c54ced2b51183dd0b03a43c35792ea71d04f30c9cdd0032e5890"
     },
     {
-      "path": "content/client-ui/duel-scenes/ancient-egypt-opening-order-v3.png",
+      "path": "shared/content/client-ui/duel-scenes/ancient-egypt-opening-order-v3.png",
       "sha256": "cfeef858f7fe605a201dc53a0fb08e3258f37fef3ee6d02dfcfb8315d9be7092",
       "dimensions": [
         2048,
@@ -59,7 +60,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/ancient-egypt-opening-parts-v2.png",
+      "path": "shared/content/client-ui/duel-scenes/ancient-egypt-opening-parts-v2.png",
       "sha256": "ca1f344dab948e4cbaec52307d579ca1c3385c41be76df18778e1478fe93f4de",
       "dimensions": [
         1920,
@@ -67,7 +68,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/ancient-egypt-overview.png",
+      "path": "shared/content/client-ui/duel-scenes/ancient-egypt-overview.png",
       "sha256": "fc5a27ff3338296d1ad9600d7d2cfd6a667c7c1ba453a81fff46ac4a2168dc9a",
       "dimensions": [
         1672,
@@ -75,7 +76,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/battle-academy-controls-fine.png",
+      "path": "shared/content/client-ui/duel-scenes/battle-academy-controls-fine.png",
       "sha256": "78cedaa74b94bd600f14cde87a112d4e45a94259b22ef61a5e6511b7d04cfbf8",
       "dimensions": [
         1672,
@@ -83,7 +84,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/battle-academy-court-v3.png",
+      "path": "shared/content/client-ui/duel-scenes/battle-academy-court-v3.png",
       "sha256": "318e2649c21c83c13e1d867f5747b879347cfa1672219e430fb41a8a3998dbdd",
       "dimensions": [
         1672,
@@ -91,7 +92,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/battle-academy-field-materials-v4.png",
+      "path": "shared/content/client-ui/duel-scenes/battle-academy-field-materials-v4.png",
       "sha256": "5094ea5ceff7bfeb0e0387e50ec223a6bbc078cc85362ff805fd2c60b8967920",
       "dimensions": [
         1254,
@@ -99,11 +100,11 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/battle-academy-fixture-layout-v3.json",
+      "path": "shared/content/client-ui/duel-scenes/battle-academy-fixture-layout-v3.json",
       "sha256": "dae2147a46d06ddc65916576e92d2b79f385895139a30e60cdf1f88a14092c46"
     },
     {
-      "path": "content/client-ui/duel-scenes/battle-academy-opening-order-v3.png",
+      "path": "shared/content/client-ui/duel-scenes/battle-academy-opening-order-v3.png",
       "sha256": "24fd2abcbf017a697ee0c63adf86ed4ffd4987dc460787dd60ceeaf70eb5fb40",
       "dimensions": [
         2048,
@@ -111,7 +112,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/battle-academy-opening-parts-v2.png",
+      "path": "shared/content/client-ui/duel-scenes/battle-academy-opening-parts-v2.png",
       "sha256": "5718b3e9eac8b4411f36f1d9b0bf99cbeaf45f91b976e9b4537830c6e9a436f6",
       "dimensions": [
         1920,
@@ -119,7 +120,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/battle-academy-overview.png",
+      "path": "shared/content/client-ui/duel-scenes/battle-academy-overview.png",
       "sha256": "67daed99a22c442de6a75f7c454a6ca45b3997fabb0b4d740735935c95751446",
       "dimensions": [
         1672,
@@ -127,11 +128,11 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/catalog.json",
-      "sha256": "9c033d77f2ceee5aeb44b8fe4ab22369c73dd1a62f183efb139dd6739003be34"
+      "path": "shared/content/client-ui/duel-scenes/catalog.json",
+      "sha256": "093a3e2d51ada70e2b3d79add889d5da029baa582e5667c8a8d8889e7ef6a46b"
     },
     {
-      "path": "content/client-ui/duel-scenes/classic-overview.jpg",
+      "path": "shared/content/client-ui/duel-scenes/classic-overview.jpg",
       "sha256": "3c8a982a99de69776f49b6f6f4fd78c3e62aff7ac97dbb9ad7584679b39a403e",
       "dimensions": [
         1280,
@@ -139,7 +140,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/classic.jpg",
+      "path": "shared/content/client-ui/duel-scenes/classic.jpg",
       "sha256": "1a996ec735eb2c435ab4829f2866c3c57b3c2c3183a0df6ade387fade3d0ee67",
       "dimensions": [
         1280,
@@ -147,15 +148,23 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/hud-glyphs-v2.png",
-      "sha256": "02d4fe24ddbe8b969fb9484a88d036927d61fed12a8bd80213f66d55ebd2ab64",
+      "path": "shared/content/client-ui/duel-scenes/duel-city-ai-battle-v3.png",
+      "sha256": "7e5b5f799b50cce7e7312c306dd977e3c796b65db6efcaa0bd27eebc97a8e464",
       "dimensions": [
-        320,
-        240
+        1672,
+        941
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/skyscraper-controls-fine.png",
+      "path": "shared/content/client-ui/duel-scenes/duel-city-ai-opening-v2.png",
+      "sha256": "0fdedf44212e2b31a1a4ab7d7198467c2a050d4765888262bdd2ad4d045d83be",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "shared/content/client-ui/duel-scenes/duel-city-controls-fine.png",
       "sha256": "079e702c65d6f395cba63a628ce1a548a2453fdd94a4aa0170d0ec3f21b75c89",
       "dimensions": [
         1672,
@@ -163,27 +172,19 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/skyscraper-court-v3.png",
-      "sha256": "aecd2781bbe714de5b8e104ccaacb3f0b5e59fa24b3c52911842805be7e228a6",
-      "dimensions": [
-        1672,
-        941
-      ]
-    },
-    {
-      "path": "content/client-ui/duel-scenes/skyscraper-field-materials-v4.png",
-      "sha256": "ca8c0296a65f0d98a2bca22b4f94f7a7362437c35cbb215288f7542deb379519",
+      "path": "shared/content/client-ui/duel-scenes/duel-city-field-materials-v4.png",
+      "sha256": "5fe60a9ba9088da2d873f517120d72fe5b5f666a7e16ce8320684b0717fccc99",
       "dimensions": [
         1254,
         1254
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/skyscraper-fixture-layout-v3.json",
+      "path": "shared/content/client-ui/duel-scenes/duel-city-fixture-layout-v3.json",
       "sha256": "360fc8dd008781c140bfb354a8d48f6659ef18bf1944a92d104c6f49209afe27"
     },
     {
-      "path": "content/client-ui/duel-scenes/skyscraper-opening-order-v3.png",
+      "path": "shared/content/client-ui/duel-scenes/duel-city-opening-order-v3.png",
       "sha256": "0d2ac4f1c5ea9b600964de67f766b0f4e6a6057ad6789ee05da60789123e875b",
       "dimensions": [
         2048,
@@ -191,7 +192,7 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/skyscraper-opening-parts-v2.png",
+      "path": "shared/content/client-ui/duel-scenes/duel-city-opening-parts-v2.png",
       "sha256": "73d792a61b32ba88d2879812b9be2ca3fe13cf9fe7c6704ed82f62bc2df40510",
       "dimensions": [
         1920,
@@ -199,7 +200,59 @@
       ]
     },
     {
-      "path": "content/client-ui/duel-scenes/skyscraper-overview.png",
+      "path": "shared/content/client-ui/duel-scenes/hud-glyphs-v2.png",
+      "sha256": "02d4fe24ddbe8b969fb9484a88d036927d61fed12a8bd80213f66d55ebd2ab64",
+      "dimensions": [
+        320,
+        240
+      ]
+    },
+    {
+      "path": "shared/content/client-ui/duel-scenes/skyscraper-controls-fine.png",
+      "sha256": "079e702c65d6f395cba63a628ce1a548a2453fdd94a4aa0170d0ec3f21b75c89",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "shared/content/client-ui/duel-scenes/skyscraper-court-v3.png",
+      "sha256": "aecd2781bbe714de5b8e104ccaacb3f0b5e59fa24b3c52911842805be7e228a6",
+      "dimensions": [
+        1672,
+        941
+      ]
+    },
+    {
+      "path": "shared/content/client-ui/duel-scenes/skyscraper-field-materials-v4.png",
+      "sha256": "ca8c0296a65f0d98a2bca22b4f94f7a7362437c35cbb215288f7542deb379519",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "shared/content/client-ui/duel-scenes/skyscraper-fixture-layout-v3.json",
+      "sha256": "360fc8dd008781c140bfb354a8d48f6659ef18bf1944a92d104c6f49209afe27"
+    },
+    {
+      "path": "shared/content/client-ui/duel-scenes/skyscraper-opening-order-v3.png",
+      "sha256": "0d2ac4f1c5ea9b600964de67f766b0f4e6a6057ad6789ee05da60789123e875b",
+      "dimensions": [
+        2048,
+        768
+      ]
+    },
+    {
+      "path": "shared/content/client-ui/duel-scenes/skyscraper-opening-parts-v2.png",
+      "sha256": "73d792a61b32ba88d2879812b9be2ca3fe13cf9fe7c6704ed82f62bc2df40510",
+      "dimensions": [
+        1920,
+        1200
+      ]
+    },
+    {
+      "path": "shared/content/client-ui/duel-scenes/skyscraper-overview.png",
       "sha256": "29eae3699bd6431e2aef4b336165830869304495e5b0370017f33dcd99444272",
       "dimensions": [
         1672,
@@ -208,72 +261,82 @@
     }
   ],
   "implementation_sources": {
-    "content/client-ui/duel-scenes/catalog.json": "9c033d77f2ceee5aeb44b8fe4ab22369c73dd1a62f183efb139dd6739003be34",
-    "game/Assets/Scripts/YuGiOhFight/Client/Controllers/OcgCore.cs": "0eae7095159a495492b12d349d465ad9172f204d6fc967df2879cd613b4cda2d",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelBGManager.cs": "4c5a26fc961d644942a479581d94f72870bff917b2aa1d4471eaffd9aa4dee0e",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneBindings.cs": "dee375b536f0d8c90755ad78c498eb2fcfc4a3655708d07c1f40c66f8fcc50f2",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneCatalog.cs": "59be1ae164f915a04efab0d0b0045edd87d0bdfde6ef038c234d5df6a1e9ad14",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneCourtMarkings.cs": "b45e2a1bd756db109811adbe5e90f5e26dbb134be508b081bfe889e6e69de0a1",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneEnvironment.cs": "42eac8fd597d156504e7f1aabf66e617a7e0a95ec5df6cb9d45496189ba3fc1e",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneFieldInstruments.cs": "abf9b608317e58534f818929a209cc042b937e8b920acb71394c5480681a0e95",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneFieldModels.cs": "d7e068a76b3e62fef2251f8dbd38d3e23719071973e143cc46d2c7e97e330ea1",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneFieldProps.cs": "bf5c9e871a72d6d2a06781760fb8271970b374f85db4c0ec3432814877231ae8",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneFieldReadout.cs": "91344bc6296a1bac428eaf3f108c64a644fd9a4c1bd9ed44b55fe7c9553adae1",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneFixtureLayout.cs": "042cafba1988d140d7e103e975bd0a57027045893b7048e1ffc16280d1a196e9",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneGeometry.cs": "c61e400e42a5905f5927c5bb16c7ca987960988065a2574792fda6aa332d415d",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelScenePhotoBackdrop.cs": "8b09a8cd3988cce26d0f61fe18dd88a26206b44f84bcb604e8300675c41e4232",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/GraveBehaviour.cs": "b8a6c02c131292e1e55eeb90072a9f1476b02137d14b60e1171ccb0c78123930",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/GameCard.cs": "6c0d71b161ec9bdc634102c581e4c864ea870ecdc2af9b3b5c094e2b6851ce50",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/Message/DuelMessage.cs": "346a440d29f8dee0cc99f4d2bddd141a31dac52934a8c58fbd2206e4d6c104e6",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/Message/VoiceMessage.cs": "65ea907fcd96ae58575a585ece18749aa0a8c43ee9844a3ab0b8539e4b758129",
-    "game/Assets/Scripts/YuGiOhFight/Client/Runtime/CameraManager.cs": "c5c83321b86670aed27f75753a04861324730becdb69f4f9e4d02744874b94f5",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightClient.DuelScenes.cs": "285f15beb143ae73b1ee1e084fc355bc74a9d613663d981ad822774b68044746",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelActionComposition.cs": "a442e02570bb055438ae3ea31bd8df4215f28781c4e09ca8783c38bbed835da1",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelAuxiliarySkin.cs": "a405af3976e9326707ea5a586a61f888ae66efcc2c5fb0692fa39f78585bd7db",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelCardDetailSkin.cs": "0730ace3e1266d66993b41fa0b965f3f1dedeea724c17c31bcc8dfa270d01d78",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelHudComposition.cs": "b5a57ae21e09821a457d03efb8ff3a1640f0aaa31bf70845819c1e058bafc22f",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelHudSkin.cs": "5bcf601f283a5ea500cf0130c4f075d9c4745c2893877b8f678111f769d66159",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelLaunch.cs": "8d1f5e45238816b92ccccf41a527f3bdb2065ecdd15b500ad195f3346850cfe6",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelLogSkin.cs": "389f3868d171222fe6b60f2cfd7d9009107c0e68343eb988a2a37c14b527b262",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelMenu.Appearance.cs": "cede764fa999289dbe713c6cd81df446eb1f62824a7288c608d588c4cbb98fa4",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelMenu.Cards.cs": "6eee6b3620087ef7622e99c0e027f003a217c568f078d0b3db19565581893129",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelMenu.Navigation.cs": "e78b7a3643d2420afd0f78c915bd86a44a95f10e41a03722cc7edcb74aa23b73",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelMenu.cs": "c855645fe73f521b147af7dd4d386a59108590ed4bf636b26b30d39d891f9c07",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelMessageSkin.cs": "b3e9534936b8fec5fa5809b4d553cbec13a1a0f32f5d5cdea7b91a58a09a6cb3",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelPopupLayout.cs": "51144413a500f61d18b1843267abbe6b6d3ade2f9a9ffc1d10eb802990ee417b",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelPopupSkin.cs": "1e031a9b8b4de25c2a205f8b887f003aa07f21afd13a47b5e233bdc25bacd3fe",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightOpeningCoin.cs": "559e7c2249b22aa624e5172e243730831bffb514672527fff530b39bedc8d61d",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSceneAnnouncement.cs": "1f1da9ae89d9db4474383ef7f2cc24dd7bc678ea5443cf57c795694ee0dc8476",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSceneCinematic.cs": "8977c497c2c5ad30073818f0ff3395946459653115728d26f66faf6cd2d2b261",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSceneCombatFeedback.cs": "6072232941e89897a2c56d5efbb1a84adf6c2ce93b74055c43fea28e0fb2e01d",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSceneOpeningOrder.cs": "9ca0b6f766feeaa533024f685c7f188efd6f930d3e39caeb9e4faab30355ba17",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSceneOpeningRig.cs": "6e59742cf401387d2a8753feabac3ab317b43aeb73e437b437c917c6b17cdb10",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSkin.cs": "1dff2eb08326824607c27063a8fe1d41bfcc805b0a28bce3dfe8db19cda22ae0",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/UIComponents/PhaseButtonHandler.cs": "d8ae006db794e147dc552919f1b1565b777074b023a7879e38d73492181cdbd3",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/UIComponents/PlaceSelector.cs": "1876f38bddde79fba207a236d25cb561372555a2348fd3f3791b27094a08b4b8",
-    "game/Assets/Scripts/YuGiOhFight/Client/UI/UIComponents/TimerHandler.cs": "7715c629e39fa3e2d92a79d47f5443ba9e22815318521edf6ac01b8b66796f81",
-    "scripts/client_ui_assets.py": "0b156554dabdf4fcc79684f1cd9554ed5f8dac8e8a9c9c93232f82fc3b0ec5ce",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneAcademyInstruments.cs": "d7fd7bd1a122bede0360c5f3ca170b2627e978b6d3de467bcf083e85fdd3063a",
-    "game/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneEgyptInstruments.cs": "982cbddcdd0421a9583858776f3901d0c9109cbcece5e7e6f7c1cd05a12f1dd2"
+    "shared/content/client-ui/duel-scenes/catalog.json": "093a3e2d51ada70e2b3d79add889d5da029baa582e5667c8a8d8889e7ef6a46b",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Controllers/OcgCore.cs": "b3b033f32264ce3b1a20bd7c46b3f08d1f2796b45d97ca8cf36443e86e7d7b3e",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelBGManager.cs": "bbb4698e4febb4ce501ba82801cd77b9aeaf4c9258f675a93f921bf1fb141b78",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneBindings.cs": "dee375b536f0d8c90755ad78c498eb2fcfc4a3655708d07c1f40c66f8fcc50f2",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneCatalog.cs": "c235b212751d19a3454ce1917700c60e7b932fa80d261c93d0d4ace4a64bf09d",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneCourtMarkings.cs": "b45e2a1bd756db109811adbe5e90f5e26dbb134be508b081bfe889e6e69de0a1",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneEnvironment.cs": "42eac8fd597d156504e7f1aabf66e617a7e0a95ec5df6cb9d45496189ba3fc1e",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneFieldInstruments.cs": "6cdcd85639fba709459b5501a77c617da2403923df979a6ffb64f7f079759b79",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneFieldModels.cs": "2b8420394b43191ba701280d841f2fa7433b8a1ecc0174ba4d7d2772df9d7dd8",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneFieldProps.cs": "69ee18c91d5026584cff365dced6332a2c889b081a7ecceebe9c0d55fbc78839",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneFieldReadout.cs": "0d7e4eb87cae19aeedd6138ba3a3d8f0e5249553ad3389f5af3407f2507503ae",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneFixtureLayout.cs": "042cafba1988d140d7e103e975bd0a57027045893b7048e1ffc16280d1a196e9",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneGeometry.cs": "9d95bfc5cfc0f835b41449b6f1ff9fa5a08781895992f4a9540edafa9f30a3e3",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelScenePhotoBackdrop.cs": "864edfa541d1701942508d2e2da7442c29ce998c3183045f2dd15f7ce8a5ef53",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/GraveBehaviour.cs": "b8a6c02c131292e1e55eeb90072a9f1476b02137d14b60e1171ccb0c78123930",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/GameCard.cs": "ef9e4bdab88c1aa499f7ab5eaec95bf000fc548dffcfcdcd4fd5772126d89ce7",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/Message/DuelMessage.cs": "aad2fb10c431f6476eefc6d31dae88517ebd505955020749ecc8420e586bff75",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/Message/VoiceMessage.cs": "65ea907fcd96ae58575a585ece18749aa0a8c43ee9844a3ab0b8539e4b758129",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Runtime/CameraManager.cs": "7d3bf75ef68854e8c3e3a31ca50abc63f5b1c12ac70a0f43f4f2d9597851f9e5",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightClient.DuelScenes.cs": "285f15beb143ae73b1ee1e084fc355bc74a9d613663d981ad822774b68044746",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelActionComposition.cs": "a442e02570bb055438ae3ea31bd8df4215f28781c4e09ca8783c38bbed835da1",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelAuxiliarySkin.cs": "a405af3976e9326707ea5a586a61f888ae66efcc2c5fb0692fa39f78585bd7db",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelCardDetailSkin.cs": "0730ace3e1266d66993b41fa0b965f3f1dedeea724c17c31bcc8dfa270d01d78",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelHudComposition.cs": "b5a57ae21e09821a457d03efb8ff3a1640f0aaa31bf70845819c1e058bafc22f",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelHudSkin.cs": "e17b354214ee939b57344018f1bda438d98149945276773008967b5325245448",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelLaunch.cs": "8d1f5e45238816b92ccccf41a527f3bdb2065ecdd15b500ad195f3346850cfe6",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelLogSkin.cs": "389f3868d171222fe6b60f2cfd7d9009107c0e68343eb988a2a37c14b527b262",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelMenu.Appearance.cs": "cede764fa999289dbe713c6cd81df446eb1f62824a7288c608d588c4cbb98fa4",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelMenu.Cards.cs": "6eee6b3620087ef7622e99c0e027f003a217c568f078d0b3db19565581893129",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelMenu.Navigation.cs": "e78b7a3643d2420afd0f78c915bd86a44a95f10e41a03722cc7edcb74aa23b73",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelMenu.cs": "c855645fe73f521b147af7dd4d386a59108590ed4bf636b26b30d39d891f9c07",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelMessageSkin.cs": "b3e9534936b8fec5fa5809b4d553cbec13a1a0f32f5d5cdea7b91a58a09a6cb3",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelPopupLayout.cs": "51144413a500f61d18b1843267abbe6b6d3ade2f9a9ffc1d10eb802990ee417b",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightDuelPopupSkin.cs": "c13f09e34d12f555b3cfe097a107d66243349e5ae9d17f7584be9dfdecd8f573",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightOpeningCoin.cs": "559e7c2249b22aa624e5172e243730831bffb514672527fff530b39bedc8d61d",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSceneAnnouncement.cs": "1f1da9ae89d9db4474383ef7f2cc24dd7bc678ea5443cf57c795694ee0dc8476",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSceneCinematic.cs": "c31f8b19a90bd66af6bc63147cd04317825b682ba4aa4d2a9c4fa0646978cd68",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSceneCombatFeedback.cs": "6072232941e89897a2c56d5efbb1a84adf6c2ce93b74055c43fea28e0fb2e01d",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSceneOpeningOrder.cs": "9ca0b6f766feeaa533024f685c7f188efd6f930d3e39caeb9e4faab30355ba17",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSceneOpeningRig.cs": "c0fbc51e5244e9a7d73b9103e0e4226a85ee01b7072bff792799582c9675c4d9",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/Client/FightSkin.cs": "1dff2eb08326824607c27063a8fe1d41bfcc805b0a28bce3dfe8db19cda22ae0",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/UIComponents/PhaseButtonHandler.cs": "d8ae006db794e147dc552919f1b1565b777074b023a7879e38d73492181cdbd3",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/UIComponents/PlaceSelector.cs": "1876f38bddde79fba207a236d25cb561372555a2348fd3f3791b27094a08b4b8",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/UI/UIComponents/TimerHandler.cs": "7715c629e39fa3e2d92a79d47f5443ba9e22815318521edf6ac01b8b66796f81",
+    "scripts/client_ui_assets.py": "c3737d59d3b991f689af207534c6285cf116faf4d10c0b3ba91b9cc4495b06da",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneAcademyInstruments.cs": "d7fd7bd1a122bede0360c5f3ca170b2627e978b6d3de467bcf083e85fdd3063a",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Duel/BG/DuelSceneEgyptInstruments.cs": "982cbddcdd0421a9583858776f3901d0c9109cbcece5e7e6f7c1cd05a12f1dd2",
+    "clients/unity/Assets/Scripts/YuGiOhFight/Client/Presentation/Effects/ScreenEffect.cs": "dc65a486b4d6cab73ea51255632862570a67c1e75367c716ac1188ce4641fc10",
+    "tools/duel-city/reframe-battle.py": "cad6a6d0212e746e8d883645268bdff4a4b563d7d64e56e98a7ad261d87f04d4"
   },
   "generation": {
     "battle-academy": {
       "conversation_id": "3510932568836",
       "prompt": "Use case: precise-object-edit. Production game environment clean plate for a top-down 3D Yu-Gi-Oh duel. Edit the supplied image, preserving the exact camera angle, perspective, outer architecture, entrances and entire floor footprint. The play area must stay EMPTY: no cards, no trays, no graves, no portals, no clocks, no consoles, no people, no floating props, no lettering or interface. Refinish the floor as described. All decoration must be restrained and built into the material, no glowing grid, no card slot rectangles. Leave the broad central 65% of the frame very calm, evenly lit and readable for gameplay. Retain realistic physically based materials, cinematic crafted architecture and detailed soft shadows at the outer walls. Generate one landscape image, 16:9, at 2048x1152 or higher. No collage. Turn the plain blank beige arena floor into a sophisticated military academy dueling court: softly weathered cool ivory composite slabs with subtle large radial panel seams, a thin dark navy and brushed silver inlaid ring just inside the outer oval boundary, and a very understated geometric academy compass medallion engraved at the exact center (under 12% of frame width). A muted blue gray inner field, not white glare. Keep the existing stadium architecture, navy seating and polished silver railing; reduce overbright specular reflections. Soft cool daylight with discreet cyan lights only on outer walls. Make this a premium strategic training arena, clean and disciplined.",
       "model": "gpt-image-2",
-      "output": "content/client-ui/duel-scenes/battle-academy-court-v3.png"
+      "output": "shared/content/client-ui/duel-scenes/battle-academy-court-v3.png"
     },
     "ancient-egypt": {
       "conversation_id": "3508224494852",
       "prompt": "Use case: precise-object-edit. Production game environment clean plate for a top-down 3D Yu-Gi-Oh duel. Edit the supplied image, preserving the exact camera angle, perspective, outer architecture, entrances and entire floor footprint. The play area must stay EMPTY: no cards, no trays, no graves, no portals, no clocks, no consoles, no people, no floating props, no lettering or interface. Refinish the floor as described. All decoration must be restrained and built into the material, no glowing grid, no card slot rectangles. Leave the broad central 65% of the frame very calm, evenly lit and readable for gameplay. Retain realistic physically based materials, cinematic crafted architecture and detailed soft shadows at the outer walls. Generate one landscape image, 16:9, at 2048x1152 or higher. No collage. Refine this ancient Egyptian temple dueling courtyard: smooth worn limestone and golden sandstone large flagstones in the central play court, quiet low-contrast texture so cards read clearly. Add a narrow dark lapis lazuli and aged gold inlaid border around the courtyard inside existing architecture. At the exact center engrave a subtle circular winged sun seal in sandstone (under 12% of frame width), no giant glyphs or glowing symbols. Retain elaborate ancient columns, fire bowls, palms and entrance. Balance warm illumination across the floor, preserve dramatic warm torchlight at edges with a few tasteful turquoise stone insets on the architecture. Reduce dense gritty pebbles and noisy central cracks. A noble ceremonial temple, elegant and believable.",
       "model": "gpt-image-2",
-      "output": "content/client-ui/duel-scenes/ancient-egypt-court-v3.png"
+      "output": "shared/content/client-ui/duel-scenes/ancient-egypt-court-v3.png"
     },
     "skyscraper": {
       "conversation_id": "3506813334788",
       "prompt": "Use case: precise-object-edit.\nAsset type: production 3D game rooftop duel background clean plate, wide 16:9, preferably 1672 by 941 pixels.\nInput image: edit target, existing Skyscraper court backdrop with a temporary bright magenta trapezoid guide drawn on it. The bright magenta line is a placement guide ONLY; it must be completely gone in the finished picture. Replace that exact magenta path with the new subtle warm brass perimeter, in precisely the same position. Remove every previous inner narrow gold boundary line; the old narrow inner frame must disappear and be replaced with quiet matching paving. There must be ONLY ONE expanded outer brass perimeter following the MAGENTA GUIDE. The EXPANSION of the court is mandatory, keep the new perimeter much wider than the old narrow inner frame. Follow the guide exactly, do not put an extra gold frame inside it.\nPreserve the exact elevated top-down camera angle, the ornate Art Deco outer rooftop architecture, carved balustrades, detailed masonry, midnight blue-gray stone paving, aged warm brass accents, amber lanterns, urban nighttime skyline at the edges, right-hand wooden water tower, left-hand rooftop entrance, pipes and drains. Preserve the rich photorealistic game-material finish and restrained warm lighting. Do not flatten or simplify the architecture.\nPrimary edit: expand, recenter and straighten the thin brass boundary of the playing court. The court must be horizontally symmetrical about the exact image centerline x=50%. Use a wide, clean trapezoid whose corners are approximately top-left (22.5%,14.5%), top-right (77.5%,14.5%), bottom-right (88%,86%), bottom-left (12%,86%). Both side rails must be mirror-symmetrical and precisely straight. Top and bottom rails must be level, parallel and neatly integrated into the paving. This larger court must include wide quiet side lanes so live game fixtures fit completely INSIDE the brass perimeter; keep all architectural clutter outside this boundary. The empty side lanes run at x=27.5% and x=72.5%, from y=25% to y=75%; give them comfortable clear space.\nRecenter the existing subtle engraved compass emblem at exactly (50%,50%) of the full frame. Keep it understated, integrated in the blue-gray floor, no glow, no large protrusion. Keep the broad playing area very calm, evenly textured and readable with orderly symmetrical paving and fine brass edge details. The larger court footprint is the main edit; preserve the atmosphere and architectural identity.\nImportant: this is a CLEAN BACKGROUND ONLY. No baked game controls or fixtures: no circles or wells in the side lanes, no graves, portals, dials, clocks, consoles, trays, cards, card-slot rectangles, characters, people, text, numbers, lettering, HUD, interface, highlights or colored frames. Only the subtle center compass and the thin outer brass court boundary may appear on the playing floor.",
-      "output": "content/client-ui/duel-scenes/skyscraper-court-v3.png",
+      "output": "shared/content/client-ui/duel-scenes/skyscraper-court-v3.png",
       "postprocess": "Exact perspective relocation of the AI-authored brass perimeter to TL(392,137), TR(1280,137), BR(1410,809), BL(262,809), using adjacent stone samples to clear its former position. Central floor and outer architecture are preserved."
+    },
+    "duel-city": {
+      "model": "gpt-image-2",
+      "prompt": "EDIT AND RECOMPOSE THE THIRD ATTACHED IMAGE into ONE finished 16:9 high-resolution anime city-plaza battle CLEAN PLATE. Keep its excellent fine architectural painting, clear blue sky, sunny lighting, luminous pale-yellow/gray-white palette, delicate glass reflections, refined stone edges and dense green leaf clusters. Correct its camera, usable plaza geometry and duplicate clock. This is a structural perspective revision of the same location, not a change of visual style. Render the actual image at the highest resolution supported by this service.\n\nREFERENCE ROLES AND PRIORITIES:\nThe THIRD attachment is the detailed city painting to edit and the authority for the final premium anime-film art and material quality. The FIRST is the original anime structure reference. The SECOND is a deliberately simple composition guide: use ONLY its screen-space building boundaries, higher camera, distant single-clock garden and wide continuous paved ground arrangement. Its crude blocks and thick strokes are NOT a visual style reference. Repaint those shapes as exquisite detailed anime architecture, retain the THIRD image's rich materials and glass reflections, and do not copy any guide line thickness or simplified shading. The guide's large open ground must exist physically in the illustrated scene.\n\nPROBLEM TO FIX IN THE THIRD IMAGE:\nThe current picture still behaves too much like a low camera looking along a narrow street: the side building footprints converge near the center at the rear, leaving too little open paving for the far battle cards. The circular pool/hedges are also too close and too low. There are two clock faces stacked on the same axis. All three defects must be corrected in the actual environment and perspective.\n\nREBUILD THE COMPOSITION WITH A HIGHER CAMERA AND A WIDER, MORE DISTANT BUILDING ARRANGEMENT:\nRaise the viewpoint substantially above the current picture and look diagonally DOWN across the open plaza, an elevated high three-quarter angle with approximately 45–55 degrees downward pitch. The viewer should clearly understand that they are above the paving and looking down into a broad urban square. Do not revert to a street-level establishing shot; do not use a straight vertical top-down map. Preserve believable perspective, some refined side facades, and slight roof/coping visibility appropriate to the elevated camera.\n\nMove BOTH curved side buildings farther BACK into the upper/peripheral scene and farther OUT to the left and right. Broaden the actual plaza between them. The building arrangement is no longer a tight corridor wrapping around the central play space. Keep the pale buttery-yellow ribbon-window building recognizable at the upper left and far left edge; keep the warm gray-white curved ribbon-window building at the upper right and far right edge. Their elegant complex facades remain beautifully painted and can be cropped by the outer image boundaries. In the upper backdrop, the central white-gray office building and secondary gray-blue towers remain recognizable and detailed. The increased distance and higher viewpoint make the rear landmark cluster smaller and higher in the picture, without reducing the richness of its painted materials.\n\nEXACT EMPTY-GROUND GEOMETRY — PRIORITY OVER THE OLD COMPOSITION:\nCoordinates are percentages of the FINAL IMAGE, with x from left to right and y from TOP to bottom.\nFor EVERY horizontal scan line between y=35% and y=95%, the span x=15% through x=88% must consist ONLY of continuous light gray-blue plaza paving. The left building's innermost visible edge, columns, footprint, roof projection, curb and any side landscaping must remain at x≤15% throughout that vertical range. The right building's innermost visible edge, columns, footprint, roof projection, curb and any side landscaping must remain at x≥88% throughout that vertical range. At y=35%, the space from x15% to x88% is already fully open ground; do not let the far building corners pinch it closed. By y=50%, y=70% and y=95%, the same span remains completely unobstructed paving. Any side building fragment extending downward must be confined to those narrow OUTER image margins.\n\nPlace the entire central office building above y=30%. Place the clock, pool, low white stone ring and hedges in the far upper-center scene, entirely contained above y=33%, with a small clear strip of paving separating them from the y35% play-space boundary. No pole, foliage, planter edge, building entrance, vertical wall or pool shadow may cross into x15–88%/y35–95%. Roughly 70% of the whole canvas is open paving. The final image must genuinely depict one enlarged, physically connected empty plaza. Re-project the perspective grid consistently into this new camera. Do not hide the existing scene under a white rectangle, paint an artificial empty box, produce a composited panel, crop away the finished architecture, or simply stretch/scale down the old image. Correct the buildings' placement and camera so this naturally open ground truly exists in the illustrated city.\n\nSINGLE CLOCK — STRICT OBJECT COUNT AND TIME:\nThere must be EXACTLY ONE circular analog clock face in the ENTIRE image, mounted on ONE slim gold pole. Remove the extra floating/stacked clock face completely; do not leave its rim, duplicate hands, detached disk, second dial or faint ghost. Repaint whatever building or sky lies behind the deleted face so it disappears naturally. The one remaining clock face is small, ivory-white, delicately gold-rimmed and placed on the far central axis, within the upper third of the picture. Show exactly 09:00 using ONLY TWO dark hands: a SHORT hour hand extending horizontally LEFT from the center toward nine, and a LONG minute hand extending vertically UP from the center toward twelve. It is a clear L-shaped hand arrangement, not two hands nearly aligned near twelve. Simple small tick marks, no written numerals, letters, branding or decorative second hand. The golden shaft is thin, continuous and grounded in the distant circular pool cluster. No other round clocks, clock reflections, clocks on buildings, rooftop disks or circular signs anywhere.\n\nRETAIN AND REFINE THE PAINTED ARCHITECTURAL FINISH:\nPremium modern 2D anime feature-film background art, precisely drafted and carefully painted architectural matte painting. Preserve the glass layers, subtle varied sky reflections, clean fine mullions, curved horizontal band construction, recessed panel seams, roof guardrails, elegant trim, nuanced edge lighting, believable soffits and naturally shaded ground-floor glass. The far low off-white pool ring has polished stone edges and delicate material variation; still water has contained restrained reflections; clipped deep-green hedges have rich small leaf clusters. Fine complex detail is concentrated in these upper and peripheral structures, keeping the central paved play space quiet. Maintain sunny blue sky with soft white clouds in the upper gaps, bright animation colors, warm light, cool reflected shadows and physically convincing depth. Everything remains sharp; no depth-of-field blur, grain, fog, excessive bloom or noisy sharpening.\n\nGROUND QUALITY:\nClean square gray-blue paving with one consistent receding perspective grid, restrained fine low-contrast tile seams and calm subtle stone tonal variation. The broad lower ground must remain legible for real card art composited later. No heavy shadow bands crossing the play space, scratch noise, glitter, speckled texture, clutter, debris, puddles or high-contrast ornament. Shadows may be delicate and contained along peripheral buildings and the far landscaping cluster.\n\nABSOLUTE EXCLUSIONS:\nNo people, characters, creatures, cars, bicycles, birds or movement. No trading cards, floating cards, card hands, card backs, decks, stacks, circular game facilities, pedestal devices, card-slot markings, duel board, magic circles, glowing symbols, emblems, HUD, interface panels, avatar portraits, LP counters, buttons, subtitles, annotations, readable signs, logos or watermarks. Do not add any markers for the future 22 card positions or six facilities. Do not show a low-poly city, voxel scene, flat game mesh, toy diorama, rough sketch or photographic replacement. Deliver only the refined full-frame empty anime city plaza: visibly higher battle camera, wide connected open ground, beautifully detailed peripheral architecture, and exactly one 09:00 clock.",
+      "source": "docs/design/duel-city/battle-source-v2.png",
+      "source_sha256": "a8e2c7e1256fb2e35fea664b1d7c0fc004fee2c5192608f5c1115cce0e8eb28e",
+      "output": "shared/content/client-ui/duel-scenes/duel-city-ai-battle-v3.png",
+      "postprocess": "Uniform 1.18x reframing, centered horizontally, source crop begins at y=125 of 941 pixels; bicubic RGB PNG. Existing reviewed clock face remains at nine. Opening artwork stays separate. City field-materials-v4 atlas remapped to pale stone and silver blue without changing cell layout."
     }
   }
 }

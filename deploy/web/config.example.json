@@ -1,0 +1,60 @@
+{
+  "host": "0.0.0.0",
+  "port": 8080,
+  "data_dir": "web/data",
+  "client_dir": "vendor/MDPro3-mac",
+  "locale": "zh-CN",
+  "native_library": "",
+  "card_database": "",
+  "secure_cookies": false,
+  "match_timeout": 90,
+  "match_time_limit_seconds": 300,
+  "max_online_users": 128,
+  "max_duels": 32,
+  "duel_timeout_seconds": 7200,
+  "enforce_regulation": true,
+  "ai_autoplay": true,
+  "ai_tick_seconds": 0.25,
+  "recovery": {
+    "enabled": true
+  },
+  "database": {
+    "driver": "mysql",
+    "host": "127.0.0.1",
+    "port": 3306,
+    "name": "ygo_fight",
+    "user": "ygo_fight",
+    "password": "",
+    "password_file": "",
+    "connect_timeout": 10,
+    "read_timeout": 30,
+    "write_timeout": 30,
+    "charset": "utf8mb4",
+    "sqlite_path": "",
+    "tls": {
+      "enabled": false,
+      "ca": "",
+      "cert": "",
+      "key": "",
+      "verify_identity": true
+    }
+  },
+  "ai": {
+    "base_url": "",
+    "sk": "",
+    "model": "gpt-6.1-sol",
+    "api": "responses",
+    "http_headers": {},
+    "timeout": 90,
+    "reasoning_effort": "low",
+    "prompt_budget_tokens": 200000,
+    "max_output_tokens": 4096
+  },
+  "ai_quota": {
+    "daily_limit_tokens": 50000000,
+    "timezone": "Asia/Shanghai",
+    "reservation_seconds": 600,
+    "admin_usernames": [],
+    "admin_accounts": []
+  }
+}

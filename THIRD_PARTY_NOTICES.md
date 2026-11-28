@@ -25,15 +25,20 @@ and non-commercial purpose of original project contributions.
   and the [official MDPro3 README](https://code.moenext.com/sherry_chaos/MDPro3/-/blob/e177cd8d53092ae9249e37b38d3cef0040e41095/README.md)
   document Unity development requirements and external resource sources.
 - Matching source archives and their file hashes are retained in
-  `vendor/MDPro3-release-source/`. Editable derived code is under `game/`.
+  `vendor/MDPro3-release-source/`. Editable derived code is under `clients/unity/`.
 - The client UI behavior is maintained in the project module
-  `game/Assets/Scripts/YuGiOhFight/Client/`, migrated from that matching
+  `clients/unity/Assets/Scripts/YuGiOhFight/Client/`, migrated from that matching
   implementation to preserve existing behavior. Imported scenes and prefab
   layouts bind directly to project components; the importer records the
   resource changes. See [client UI](docs/CLIENT_UI.md). The presentation module
   includes the required Ygom and Willow UI, timeline, rendering and scene
   interaction sources. Their existing notices and provenance are retained.
 - Publisher resource checksums are under `vendor/MDPro3-mac-metadata/`.
+- Web summon material ports under `clients/web/native-summon-*.js` derive
+  from the publisher's original Metal shader programs in the matching
+  AssetBundles. Each module records program hashes; exported material,
+  particle and texture provenance is in
+  `clients/web/assets/mac-duel-effects/summon-landing-manifest.json`.
 
 The matching upstream repositories do not provide a root license for all
 current sources and resources, and the READMEs cited above do not state a
@@ -58,7 +63,7 @@ of the exact publisher files.
 
 ## Libraries retained in source and runtime
 
-The retained `game/Assets/Tools/` sources include StandaloneFileBrowser and
+The retained `clients/unity/Assets/Tools/` sources include StandaloneFileBrowser and
 7-Zip/LZMA decoding support.
 Their source-level notices and restrictions remain intact. Unity runtime
 libraries, Mono, Newtonsoft.Json, UniTask, DOTween and other publisher-managed
@@ -67,7 +72,7 @@ publisher hashes and does not replace their licensing information.
 
 The retained Mono license collection is `vendor/Mono-LICENSE.txt`. The
 Mersenne Twister implementation in
-`game/Assets/Scripts/Tools/mt19937ar.cs` retains the original copyright and
+`clients/unity/Assets/Scripts/Tools/mt19937ar.cs` retains the original copyright and
 conditions of Makoto Matsumoto, Takuji Nishimura, Mutsuo Saito and Mitil.
 For binary distributions, its notice is reproduced below.
 
@@ -114,8 +119,8 @@ Original [MIT notice](https://github.com/gkngkc/UnityStandaloneFileBrowser/blob/
 Copyright (c) 2017 Gökhan Gökçe.
 
 The upstream library portions retained under
-`game/Assets/Tools/StandaloneFileBrowser/` use the MIT permission text below.
-The macOS native selector under `native/StandaloneFileBrowser/` derives from
+`clients/unity/Assets/Tools/StandaloneFileBrowser/` use the MIT permission text below.
+The macOS native selector under `platforms/macos/native/StandaloneFileBrowser/` derives from
 upstream commit `04a5d49ed2545556da8a7192e86c69bd47641f10`; its original file
 hashes and local changes are recorded in `provenance.json`. Modifications
 Copyright (c) 2026 keriae, under the same MIT terms. The original license is
@@ -127,9 +132,9 @@ Source: [openai/tiktoken](https://github.com/openai/tiktoken), reference version
 `0.12.0`. Copyright (c) 2022 OpenAI, Shantanu Jain.
 
 The `o200k_base` merge-rank data and original notice are retained in
-`content/ai/tokenizers/`. The source-built assembly embeds the rank table for
+`shared/content/ai/tokenizers/`. The source-built assembly embeds the rank table for
 local prompt budgeting. Its original MIT notice is also retained as
-`content/ai/tokenizers/LICENSE.tiktoken`.
+`shared/content/ai/tokenizers/LICENSE.tiktoken`.
 
 ### MIT permission text
 
@@ -157,7 +162,7 @@ The build uses a pinned .NET SDK, Mono.Cecil, Microsoft reference assemblies
 and UnityCsReference declarations. Their package licenses remain applicable.
 Reference supplements are used for compilation and reference validation and
 are not shipped as replacement runtime libraries. Package identities and
-download sources are recorded in `tools/source-toolchain.json` and
+download sources are recorded in `platforms/macos/toolchain.json` and
 `vendor/MDPro3-release-source/manifest.json`.
 
 The resource importer uses [UnityPy](https://github.com/K0lb3/UnityPy),
@@ -202,3 +207,80 @@ Yu-Gi-Oh! Fight 由 keriae 维护，是面向个人学习、研究与社区交�
 README 说明了开发与资源来源，但没有非商用条款。本项目的非商业定位属于
 Yu-Gi-Oh! Fight，不能套用旧镜像或其他上游项目的许可证。发布安装包或传播
 视频时，应遵守所使用内容的相关条款。
+
+## Web runtime additions
+
+The Web light theme's regular body font is a renamed subset of Adobe's
+[Source Han Sans SC 2.005](https://github.com/adobe-fonts/source-han-sans/tree/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37),
+distributed under the SIL Open Font License 1.1. The modified family is
+Fight Web Sans. Its original copyright and license are retained in
+`clients/web/assets/OFL.WebSans.txt`; the source revision, hashes and subset
+details are recorded in `clients/web/assets/ui-font.provenance.json`.
+`tools/web/export_ui_font.py` reproduces this font from the pinned source.
+
+The light homepage uses a renamed subset of
+[Resource Han Rounded CN 0.990](https://github.com/CyanoHao/Resource-Han-Rounded/releases/tag/v0.990),
+a rounded derivative of Source Han Sans distributed under SIL OFL 1.1.
+The modified family is Fight Home Rounded. Copyright and license are retained
+in `clients/web/assets/OFL.HomeRounded.txt`; pinned sources, hashes and subset
+details are recorded in `clients/web/assets/ui-home-font.provenance.json`.
+
+The Web deployment builder uses the legacy MIT-licensed
+[Fluorohydride/ygopro-core](https://github.com/Fluorohydride/ygopro-core/tree/1f7769cd40dbb13fc6ec33de7ac99757425e1f22)
+at commit `1f7769cd40dbb13fc6ec33de7ac99757425e1f22` and
+[Lua 5.4.8](https://www.lua.org/versions.html), under Lua's MIT license.
+The builder verifies the source archive hashes and retains their license
+notices beside the generated shared library. These licenses apply to those
+components and do not license the card data, artwork or publisher resources.
+
+The legacy Web light-theme hall and duel backgrounds are AI-assisted original
+fantasy scenery, generated using Tika `gpt-image-2`; their prompts and original
+output hashes remain in `clients/web/assets/*.provenance.json`.
+
+The Web light theme uses original AI-generated anime-fantasy hall and menu
+illustrations, generated through the project's local `.text2image.md` Tika
+workflow using `gpt-image-2`. The hall assets `genshin-world-v1`, `genshin-world-v2` and
+`genshin-journey-v1` are 1672 × 941 pixels; the six light-theme menu illustrations
+are 1586 × 992 pixels. The art direction combines open-world anime fantasy
+with monster-card dueling. These are not official Genshin Impact or Yu-Gi-Oh
+assets, characters, logos or reproduced landmarks. Deployed WebPs, full
+prompts, original PNG SHA-256 hashes and deployment records remain in
+[hall sources](docs/design/genshin-light-theme/README.md),
+[current hall refinement](docs/design/light-ui-refinement/README.md) and
+[menu and court sources](docs/design/light-duel-court/README.md), with matching
+`clients/web/assets/*.provenance.json` files. Duplicate source PNGs and private
+generation-session identifiers are not retained in the repository.
+
+The current Starshine Duel Court background is `light-duel-cloudsea-v2`, an
+original 1672 × 941 cloud-sea and aurora illustration generated through the
+same workflow. Its original-output hash, deployed WebP hash, dimensions and
+file size are recorded in the [asset manifest](docs/design/light-duel-court/assets.json).
+The live scene uses transparent cloud wisps, hollow star trails, a line sigil
+and floating crystals in `clients/web/light-duel-court.js`, with floating-cloud
+instruments in `clients/web/light-duel-instruments.js`. These decorations are
+code geometry; they contain no official Genshin Impact resources.
+
+These static illustrations require no model credentials at runtime and do
+not establish rights in game trademarks or third-party card artwork. The
+classic theme and exported publisher resources retain their own provenance.
+
+The Web 3D field uses Three.js 0.180.0 under its MIT license; the original
+license and pinned source hashes are retained in `clients/web/lib/three/`.
+Its official FXAA, SMAA, TAA and composition/output addons are bundled locally
+in `clients/web/lib/three/addons/`, with their MIT license and source/deployed
+SHA-256 manifest. Only bare imports are redirected to the pinned local runtime.
+The animation viewer uses `@esotericsoftware/spine-player` 4.2.119; its original
+Spine Runtimes License is retained in `clients/web/lib/spine/LICENSE`. Integration
+and redistribution remain subject to that license, including its Spine Editor
+license conditions. Exported publisher textures, fonts and animation data retain
+their original owners' rights; see `tools/web/ASSET_EXPORT.md` for their sources.
+
+Web attack impacts under `clients/web/assets/mac-duel-effects/attack-impact-*`
+and `hit-*` derive from the matching publisher's seven attribute S1/S2 Hit
+prefabs, guard hit and near/far direct hits. Their primary mesh geometry,
+hierarchy, particle curves, textures and channel masks are recorded in
+`attack-impact-manifest.json`; the divine trail retains its publisher texture.
+Attack and hit AudioClips exported as `mac-duel-attack-a-*`, `mac-duel-attack-guard`,
+`mac-duel-direct-attack-*` and `mac-duel-da-text` retain source names and payload
+hashes in both duel audio manifests. These game assets retain their original
+owners' rights and are not covered by Three.js's MIT license.

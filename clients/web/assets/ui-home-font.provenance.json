@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "family": "Fight Home Rounded",
+  "weight": 400,
+  "source_family": "Resource Han Rounded CN",
+  "source_version": "0.990",
+  "source_url": "https://github.com/CyanoHao/Resource-Han-Rounded/releases/download/v0.990/RHR-CN-0.990.7z",
+  "source_revision": "e2aa86c72809c2c42a54ac810b82aeb3236ba267",
+  "source_file": "ResourceHanRoundedCN-Regular.ttf",
+  "source_sha256": "1c5c623f008eabef10c45135a48b01b46311f9369c28857355872cfe05f48dc0",
+  "archive_sha256": "e7005f7b4a7a0b8352d32c4a1358ff47564eb73be7fdb2db00d9f792755e9dc7",
+  "path": "assets/ui-home-rounded.woff2",
+  "sha256": "0c8ea09a49ecfefcc8c134da5401b5e28511c08c8338ebffd43a932b203a3667",
+  "license": "assets/OFL.HomeRounded.txt",
+  "license_url": "https://raw.githubusercontent.com/CyanoHao/Resource-Han-Rounded/e2aa86c72809c2c42a54ac810b82aeb3236ba267/LICENSE.txt",
+  "license_sha256": "7abe5f490780cd2fd5a67502b993e244ef87d631fb7b98244e9819ff590da4af",
+  "fonttools": "4.62.1",
+  "modifications": "WOFF2 subset matching ui-body-regular.woff2 cmap (native UI/game text + GB2312 + Latin); renamed family to Fight Home Rounded",
+  "requested_characters": 9094,
+  "characters": 9090,
+  "missing_codepoints": [
+    "U+AD6D",
+    "U+C5B4",
+    "U+D55C",
+    "U+FFA0"
+  ],
+  "bytes": 1417148
+}

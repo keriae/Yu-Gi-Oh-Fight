@@ -1,0 +1,62 @@
+{
+  "package": "three",
+  "version": "0.180.0",
+  "source": "https://registry.npmjs.org/three/-/three-0.180.0.tgz",
+  "archive_sha256": "ad66d724565ee29a2467277fa84daa5ed0211d6b8d446e9ef29f6bae0cd14144",
+  "modification": "Only bare three imports rewritten to the pinned local module; shader and pass algorithms unchanged.",
+  "files": {
+    "shaders/CopyShader.js": {
+      "source_sha256": "a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718",
+      "deployed_sha256": "a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718"
+    },
+    "postprocessing/Pass.js": {
+      "source_sha256": "444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5",
+      "deployed_sha256": "33f4441e3c97a5ae9187522f788d1f997af90cfc8d30f1b0f75ce64b5fb72d70"
+    },
+    "postprocessing/ShaderPass.js": {
+      "source_sha256": "e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d",
+      "deployed_sha256": "a8e799eaba84d85b13f38395b9eafc372dd0767922badcf0992bce63728fc891"
+    },
+    "postprocessing/MaskPass.js": {
+      "source_sha256": "7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3",
+      "deployed_sha256": "7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3"
+    },
+    "postprocessing/EffectComposer.js": {
+      "source_sha256": "4b8c855f28eed2570bed898adc0ab89c585a8a281ecb6d905c09d00697f9f50a",
+      "deployed_sha256": "b519c37656727c4b6c29cb8f9bfc69367a0691964d1d51d3e18e0e76a57efda0"
+    },
+    "shaders/FXAAShader.js": {
+      "source_sha256": "b8303d179f9d5d40a052483e8cfb49c29afb6e60396080e472a6950b51700dac",
+      "deployed_sha256": "19e8d1993c775bc947517f8143bc165d308ae9d1e17c13cb60e63b87a71240cf"
+    },
+    "postprocessing/FXAAPass.js": {
+      "source_sha256": "aa4e87a28f57e5508405730ee6bc09775b33acd3e87b3b24ef0d722b71e9d33a",
+      "deployed_sha256": "aa4e87a28f57e5508405730ee6bc09775b33acd3e87b3b24ef0d722b71e9d33a"
+    },
+    "shaders/SMAAShader.js": {
+      "source_sha256": "48ce320a6bf5c33806c4fa13ade7e3ab199f7856838d36b05ae82204db8a1c15",
+      "deployed_sha256": "2d632ac00ebcaf99d392eeaa4af7e4174f84d12bb3b183244b233460598f7073"
+    },
+    "postprocessing/SMAAPass.js": {
+      "source_sha256": "1a96804b8cb33ba76a67f9a8e77f2d5e2bf47b1a5c9a8476901aa75e24acb85c",
+      "deployed_sha256": "cd2952568c038c84029ba2b47635c124af6ac1144675120be86f315a5306ceba"
+    },
+    "postprocessing/SSAARenderPass.js": {
+      "source_sha256": "cd2b8e83b32e806091117dfbeff1f8f4e78df0175a4a3acd865b9989df1c420b",
+      "deployed_sha256": "7dd5f013e7dfe6f00f5c1d7340418d85e253346e42648b06728edafe2d57e988"
+    },
+    "postprocessing/TAARenderPass.js": {
+      "source_sha256": "9382601b054937b1e55459302a2f6031e576eb090de5aab7521b2e7bc39c8ba2",
+      "deployed_sha256": "d7cec334d8afb2b27a048b051d7e860fcac3b81d5ca349133e5e5ba212c12063"
+    },
+    "shaders/OutputShader.js": {
+      "source_sha256": "353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2",
+      "deployed_sha256": "353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2"
+    },
+    "postprocessing/OutputPass.js": {
+      "source_sha256": "f5b81c96e76b6b28b4b3ba8c41c4aeb982b1e03f3d82883242d951b2ab082fa2",
+      "deployed_sha256": "04cc231283363cedf03ab76a7c2d8c92125992db373e3f8f7e91f497c3465b29"
+    }
+  },
+  "license_sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+}

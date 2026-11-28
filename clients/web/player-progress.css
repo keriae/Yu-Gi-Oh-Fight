@@ -1,0 +1,84 @@
+/* Compact account indicators inherit each theme's native sidebar geometry. */
+.client-stage .player-stat-chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 9px;
+  white-space: nowrap;
+  color: var(--gold, #cbb685);
+  font-variant-numeric: tabular-nums;
+}
+.client-stage .player-stat-chips > span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.client-stage .player-stat-chips small {
+  font-size: 14px;
+  letter-spacing: 0;
+  color: var(--muted, #9fabb9);
+}
+.client-stage .player-stat-chips strong {
+  font-size: 18px;
+  font-weight: 500;
+}
+.client-stage .profile-summary-copy {
+  min-width: 0;
+  padding-top: 20px;
+}
+.client-stage .profile-summary .profile-summary-copy h3 {
+  margin: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.client-stage .player-challenge-progress {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 14px 0;
+  padding: 9px 0;
+  border-top: 1px solid var(--border, #293541);
+  border-bottom: 1px solid var(--border, #293541);
+  color: var(--muted, #9fabb9);
+  font-size: 15px;
+  line-height: 1.4;
+}
+.client-stage .player-progress-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.client-stage .player-challenge-progress small { font-size: 13px; }
+.client-stage .player-challenge-progress.is-complete .player-progress-status { color: var(--gold, #cbb685); }
+.client-stage .academy-preview-reader > .player-challenge-progress { margin-left: 12px; margin-right: 12px; }
+.client-stage[data-density="compact"] .profile-summary-copy { padding-top: 2px; }
+.client-stage[data-density="compact"] .profile-summary .profile-summary-copy h3 { line-height: 30px; }
+.client-stage[data-density="compact"] .player-stat-chips { gap: 9px; margin-top: 5px; }
+.client-stage[data-density="compact"] .player-stat-chips > span { gap: 4px; }
+.client-stage[data-density="compact"] .player-stat-chips small { font-size: 11px; }
+.client-stage[data-density="compact"] .player-stat-chips strong { font-size: 14px; }
+:root[data-theme="light"] .client-stage .light-home-profile .player-stat-chips {
+  gap: 15px;
+  margin-top: 6px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(156, 132, 91, 0.24);
+  color: #736044;
+}
+:root[data-theme="light"] .client-stage .light-home-profile .player-stat-chips small {
+  font-size: 14px;
+  letter-spacing: 0;
+  color: #717266;
+}
+:root[data-theme="light"] .client-stage .light-home-profile .player-stat-chips strong { font-size: 18px; }
+:root[data-theme="light"] .client-stage .player-challenge-progress {
+  border-color: rgba(177, 154, 112, 0.35);
+  color: #777666;
+}
+:root[data-theme="light"] .client-stage .player-challenge-progress.is-complete .player-progress-status { color: #826b3d; }
+:root[data-theme="light"] .client-stage[data-density="compact"] .light-home-profile .player-stat-chips { gap: 10px; }
+:root[data-theme="light"] .client-stage[data-density="compact"] .light-home-profile .player-stat-chips small { font-size: 11px; }
+:root[data-theme="light"] .client-stage[data-density="compact"] .light-home-profile .player-stat-chips strong { font-size: 14px; }

@@ -1,0 +1,27 @@
+{
+  "id": "macos",
+  "minimum_os_version": "13.0",
+  "architectures": [
+    "arm64",
+    "x86_64"
+  ],
+  "compiler_defines": [
+    "MDPRO3_OFFLINE",
+    "UNITY_STANDALONE_OSX",
+    "UNITY_STANDALONE",
+    "UNITY_64",
+    "UNITY_6000_0",
+    "UNITY_6000_0_OR_NEWER",
+    "UNITY_5_3_OR_NEWER",
+    "UNITY_5_4_OR_NEWER",
+    "UNITY_2017_1_OR_NEWER",
+    "UNITY_2018_1_OR_NEWER",
+    "UNITY_2019_1_OR_NEWER",
+    "UNITY_2020_1_OR_NEWER",
+    "UNITY_2021_1_OR_NEWER",
+    "UNITY_2022_1_OR_NEWER",
+    "NET_STANDARD_2_0",
+    "ENABLE_INPUT_SYSTEM",
+    "ENABLE_LEGACY_INPUT_MANAGER"
+  ]
+}

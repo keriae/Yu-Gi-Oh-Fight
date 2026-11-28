@@ -4,13 +4,13 @@ Yu-Gi-Oh! Fight is an unofficial, non-commercial fan project for learning,
 research and community exchange. Original project content and third-party
 assets have distinct rights scopes, described in [COPYRIGHT.md](../COPYRIGHT.md).
 
-`content/client-ui/` contains the project's decorative interface artwork,
+`shared/content/client-ui/` contains the project's decorative interface artwork,
 brand treatment and opening-coin illustrations. These were created with an
 AI-assisted image workflow using `gpt-image-2`, then cropped, resized and
 processed for transparency. UI text, buttons, focus states and interaction are
 drawn by native client controls rather than baked into screenshots.
 
-`content/client-ui/duel-scenes/` holds the extensible duel environment catalog,
+`shared/content/client-ui/duel-scenes/` holds the extensible duel environment catalog,
 two AI-assisted surface textures and actual runtime scene previews. The new
 environments use project-owned 3D meshes; generated images supply their stone
 surfaces rather than replacing the environment with a backdrop. Material prompts,
@@ -23,14 +23,14 @@ card text or rule data. Card art displayed in the library and duels comes from
 the separately installed publisher resources. The illustrations do not grant
 rights in third-party characters or trademarks.
 
-`content/deck-academy/` contains curated deck templates, fixed opening-hand
+`shared/content/deck-academy/` contains curated deck templates, fixed opening-hand
 puzzles, lesson steps and native replay recordings. The content manifest binds
 their file hashes and card identities. Retained replay provenance records are
 used to verify initial decks, final board state, tutorial frame positions and
 the matching publisher inputs. Recording provenance also retains the identities
 of the authoring tools.
 
-`content/ai/tokenizers/` retains the OpenAI tiktoken rank table and MIT notice.
+`shared/content/ai/tokenizers/` retains the OpenAI tiktoken rank table and MIT notice.
 It is embedded during compilation for local prompt-budget estimation.
 
 See [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) and

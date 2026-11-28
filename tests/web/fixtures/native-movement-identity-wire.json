@@ -1,0 +1,2994 @@
+{
+  "source": {
+    "description": "Captured from the installed shipping OCG core in isolated Lua scenarios; before/after are the effect actor public snapshots. Card metadata is trimmed to scene display fields. The independent Python regression regenerates these wire packets from the embedded Lua and fixed seed.",
+    "mdpro3_revision": "72fb92ad02d173aeb5a5bb06f23603d892aec9c1",
+    "mac_source": [
+      "DuelMessage.cs:2093-2120",
+      "DuelMessage.cs:2157-2167",
+      "OcgCore.cs:1138-1163"
+    ],
+    "core_revision": "1f7769cd40dbb13fc6ec33de7ac99757425e1f22",
+    "core_source": [
+      "field.cpp:947-986"
+    ]
+  },
+  "scenarios": {
+    "overlay-confirm": {
+      "seed": 42,
+      "lua": "local c=Debug.AddCard(84013237,0,0,LOCATION_MZONE,0,POS_FACEUP_ATTACK)\nlocal m=Debug.AddCard(74677422,0,0,LOCATION_MZONE,0,POS_FACEUP_ATTACK)\nlocal e=Effect.CreateEffect(c)\ne:SetType(EFFECT_TYPE_IGNITION)\ne:SetRange(LOCATION_MZONE)\ne:SetOperation(function(e,tp)\n Duel.ChangePosition(c,POS_FACEUP_DEFENSE)\n local g=c:GetOverlayGroup()\n Duel.SendtoGrave(g,REASON_EFFECT)\n Duel.ConfirmCards(tp,g)\n Duel.SelectOption(tp,1,2)\nend)\nc:RegisterEffect(e)",
+      "deck_codes": [
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139
+      ],
+      "wire": [
+        {
+          "kind": 53,
+          "payload": "b5f001050004000104"
+        },
+        {
+          "kind": 50,
+          "payload": "ae7c7304008400000010000540000000"
+        },
+        {
+          "kind": 31,
+          "payload": "000001ae7c7304001000"
+        }
+      ],
+      "before": {
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "status": "playing",
+        "events": [
+          {
+            "id": 1,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 1
+          },
+          {
+            "id": 2,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 2
+          },
+          {
+            "id": 3,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 4
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "id": "native-movement-identity",
+        "revision": 1,
+        "animations_enabled": true,
+        "settings": {
+          "master_rule": 5
+        },
+        "players": [
+          {
+            "id": "player",
+            "name": "玩家",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 84013237,
+                  "type": 8388641,
+                  "level": 0,
+                  "rank": 4,
+                  "attribute": 16,
+                  "atk": 2500,
+                  "def": 2000,
+                  "materials": [
+                    74677422
+                  ],
+                  "link": 0,
+                  "link_marker": 0,
+                  "position": 1,
+                  "name": "No.39 希望皇 霍普"
+                }
+              ],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": []
+            }
+          },
+          {
+            "id": "puzzle-ai:db236a08f361404faea00d4c8270789f",
+            "name": "残局对手",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": []
+            }
+          }
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "status": "playing",
+        "events": [
+          {
+            "id": 1,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 1
+          },
+          {
+            "id": 2,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 2
+          },
+          {
+            "id": 3,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 4
+          },
+          {
+            "id": 4,
+            "type": "chain",
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "chained": false,
+            "card": {
+              "code": 84013237,
+              "name": "No.39 希望皇 霍普",
+              "type": 8388641,
+              "atk": 2500,
+              "def": 2000,
+              "level": 4,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "controller": 0,
+            "chain_count": 1
+          },
+          {
+            "id": 5,
+            "type": "chain_chained",
+            "native_message": 71,
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "card": {
+              "code": 84013237,
+              "name": "No.39 希望皇 霍普",
+              "type": 8388641,
+              "atk": 2500,
+              "def": 2000,
+              "level": 4,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "controller": 0
+          },
+          {
+            "id": 6,
+            "type": "chain_resolving",
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "native_message": 72,
+            "card": {
+              "code": 84013237,
+              "name": "No.39 希望皇 霍普",
+              "type": 8388641,
+              "atk": 2500,
+              "def": 2000,
+              "level": 4,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "chain_count": 1,
+            "links": [
+              {
+                "number": 1,
+                "controller": 0,
+                "at": {
+                  "player": 0,
+                  "location": 4,
+                  "sequence": 0
+                },
+                "card": {
+                  "code": 84013237,
+                  "name": "No.39 希望皇 霍普",
+                  "type": 8388641,
+                  "atk": 2500,
+                  "def": 2000,
+                  "level": 4,
+                  "attribute": 16,
+                  "player": 0,
+                  "location": 4,
+                  "sequence": 0
+                }
+              }
+            ],
+            "activation_negated": false,
+            "disabled_in_chain": false,
+            "card_changed": false,
+            "effect_disabled": false,
+            "resolving_negation": false,
+            "negated": false
+          },
+          {
+            "id": 7,
+            "type": "position",
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "from_position": 1,
+            "position": 4,
+            "card": {
+              "code": 84013237,
+              "name": "No.39 希望皇 霍普",
+              "type": 8388641,
+              "atk": 2500,
+              "def": 2000,
+              "level": 4,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0,
+              "position": 4
+            }
+          },
+          {
+            "id": 8,
+            "type": "move",
+            "from": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "to": {
+              "player": 0,
+              "location": 16,
+              "sequence": 0
+            },
+            "from_position": 0,
+            "to_position": 5,
+            "from_overlay": true,
+            "to_overlay": false,
+            "reason": 64,
+            "card": {
+              "code": 74677422,
+              "name": "真红眼黑龙",
+              "type": 17,
+              "atk": 2400,
+              "def": 2000,
+              "level": 7,
+              "attribute": 32,
+              "player": 0,
+              "location": 16,
+              "sequence": 0,
+              "position": 5
+            }
+          },
+          {
+            "id": 9,
+            "type": "confirm",
+            "native_message": 31,
+            "player": 0,
+            "count": 1,
+            "cards": [
+              {
+                "index": 0,
+                "at": {
+                  "player": 0,
+                  "location": 16,
+                  "sequence": 0
+                },
+                "card": {
+                  "code": 74677422,
+                  "name": "真红眼黑龙",
+                  "type": 17,
+                  "atk": 2400,
+                  "def": 2000,
+                  "level": 7,
+                  "attribute": 32,
+                  "player": 0,
+                  "location": 16,
+                  "sequence": 0
+                }
+              }
+            ],
+            "list_only": false,
+            "title": "确认卡片：1张。"
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "id": "native-movement-identity",
+        "revision": 2,
+        "animations_enabled": true,
+        "settings": {
+          "master_rule": 5
+        },
+        "players": [
+          {
+            "id": "player",
+            "name": "玩家",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 84013237,
+                  "type": 8388641,
+                  "level": 0,
+                  "rank": 4,
+                  "attribute": 16,
+                  "atk": 2500,
+                  "def": 2000,
+                  "materials": [],
+                  "link": 0,
+                  "link_marker": 0,
+                  "position": 4,
+                  "name": "No.39 希望皇 霍普"
+                }
+              ],
+              "spell": [],
+              "grave": [
+                {
+                  "sequence": 0,
+                  "location": 16,
+                  "player": 0,
+                  "code": 74677422,
+                  "type": 17,
+                  "level": 7,
+                  "rank": 0,
+                  "attribute": 32,
+                  "atk": 2400,
+                  "def": 2000,
+                  "materials": [],
+                  "link": 0,
+                  "link_marker": 0,
+                  "position": 5,
+                  "name": "真红眼黑龙"
+                }
+              ],
+              "banished": [],
+              "extra": []
+            }
+          },
+          {
+            "id": "puzzle-ai:db236a08f361404faea00d4c8270789f",
+            "name": "残局对手",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": []
+            }
+          }
+        ]
+      }
+    },
+    "deck-shuffle-confirm": {
+      "seed": 12345,
+      "lua": "local c=Debug.AddCard(84013237,0,0,LOCATION_MZONE,0,POS_FACEUP_ATTACK)\nlocal m=Debug.AddCard(74677422,0,0,LOCATION_GRAVE,0,POS_FACEUP_ATTACK)\nlocal e=Effect.CreateEffect(c)\ne:SetType(EFFECT_TYPE_IGNITION)\ne:SetRange(LOCATION_MZONE)\ne:SetOperation(function(e,tp)\n Duel.SendtoDeck(m,tp,SEQ_DECKTOP,REASON_EFFECT)\n Duel.ShuffleDeck(tp)\n Duel.ConfirmDecktop(tp,1)\n Duel.SelectOption(tp,1,2)\nend)\nc:RegisterEffect(e)",
+      "deck_codes": [
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139
+      ],
+      "wire": [
+        {
+          "kind": 50,
+          "payload": "ae7c73040010000100011e0a40000000"
+        },
+        {
+          "kind": 32,
+          "payload": "00"
+        },
+        {
+          "kind": 30,
+          "payload": "0001a3a9570500011e"
+        }
+      ],
+      "before": {
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "status": "playing",
+        "events": [
+          {
+            "id": 1,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 1
+          },
+          {
+            "id": 2,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 2
+          },
+          {
+            "id": 3,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 4
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "id": "native-movement-identity",
+        "revision": 1,
+        "animations_enabled": true,
+        "settings": {
+          "master_rule": 5
+        },
+        "players": [
+          {
+            "id": "player",
+            "name": "玩家",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 10,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 11,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 12,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 13,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 14,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 15,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 16,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 17,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 18,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 19,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 20,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 21,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 22,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 23,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 24,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 25,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 26,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 27,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 28,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 29,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 84013237,
+                  "type": 8388641,
+                  "level": 0,
+                  "rank": 4,
+                  "attribute": 16,
+                  "atk": 2500,
+                  "def": 2000,
+                  "materials": [],
+                  "link": 0,
+                  "link_marker": 0,
+                  "position": 1,
+                  "name": "No.39 希望皇 霍普"
+                }
+              ],
+              "spell": [],
+              "grave": [
+                {
+                  "sequence": 0,
+                  "location": 16,
+                  "player": 0,
+                  "code": 74677422,
+                  "type": 17,
+                  "level": 7,
+                  "rank": 0,
+                  "attribute": 32,
+                  "atk": 2400,
+                  "def": 2000,
+                  "materials": [],
+                  "link": 0,
+                  "link_marker": 0,
+                  "position": 1,
+                  "name": "真红眼黑龙"
+                }
+              ],
+              "banished": [],
+              "extra": []
+            }
+          },
+          {
+            "id": "puzzle-ai:98652199f63940a996324b30b6ed7bda",
+            "name": "残局对手",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 10,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 11,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 12,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 13,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 14,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 15,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 16,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 17,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 18,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 19,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 20,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 21,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 22,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 23,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 24,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 25,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 26,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 27,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 28,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 29,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": []
+            }
+          }
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "status": "playing",
+        "events": [
+          {
+            "id": 1,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 1
+          },
+          {
+            "id": 2,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 2
+          },
+          {
+            "id": 3,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 4
+          },
+          {
+            "id": 4,
+            "type": "chain",
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "chained": false,
+            "card": {
+              "code": 84013237,
+              "name": "No.39 希望皇 霍普",
+              "type": 8388641,
+              "atk": 2500,
+              "def": 2000,
+              "level": 4,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "controller": 0,
+            "chain_count": 1
+          },
+          {
+            "id": 5,
+            "type": "chain_chained",
+            "native_message": 71,
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "card": {
+              "code": 84013237,
+              "name": "No.39 希望皇 霍普",
+              "type": 8388641,
+              "atk": 2500,
+              "def": 2000,
+              "level": 4,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "controller": 0
+          },
+          {
+            "id": 6,
+            "type": "chain_resolving",
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "native_message": 72,
+            "card": {
+              "code": 84013237,
+              "name": "No.39 希望皇 霍普",
+              "type": 8388641,
+              "atk": 2500,
+              "def": 2000,
+              "level": 4,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "chain_count": 1,
+            "links": [
+              {
+                "number": 1,
+                "controller": 0,
+                "at": {
+                  "player": 0,
+                  "location": 4,
+                  "sequence": 0
+                },
+                "card": {
+                  "code": 84013237,
+                  "name": "No.39 希望皇 霍普",
+                  "type": 8388641,
+                  "atk": 2500,
+                  "def": 2000,
+                  "level": 4,
+                  "attribute": 16,
+                  "player": 0,
+                  "location": 4,
+                  "sequence": 0
+                }
+              }
+            ],
+            "activation_negated": false,
+            "disabled_in_chain": false,
+            "card_changed": false,
+            "effect_disabled": false,
+            "resolving_negation": false,
+            "negated": false
+          },
+          {
+            "id": 7,
+            "type": "move",
+            "from": {
+              "player": 0,
+              "location": 16,
+              "sequence": 0
+            },
+            "to": {
+              "player": 0,
+              "location": 1,
+              "sequence": 30
+            },
+            "from_position": 1,
+            "to_position": 10,
+            "from_overlay": false,
+            "to_overlay": false,
+            "reason": 64,
+            "card": {
+              "code": 74677422,
+              "name": "真红眼黑龙",
+              "type": 17,
+              "atk": 2400,
+              "def": 2000,
+              "level": 7,
+              "attribute": 32,
+              "player": 0,
+              "location": 1,
+              "sequence": 30,
+              "position": 10
+            }
+          },
+          {
+            "id": 8,
+            "type": "shuffle_deck",
+            "native_message": 32,
+            "player": 0
+          },
+          {
+            "id": 9,
+            "type": "confirm",
+            "native_message": 30,
+            "player": 0,
+            "count": 1,
+            "cards": [
+              {
+                "index": 0,
+                "at": {
+                  "player": 0,
+                  "location": 1,
+                  "sequence": 30
+                },
+                "card": {
+                  "code": 89631139,
+                  "name": "青眼白龙",
+                  "type": 17,
+                  "atk": 3000,
+                  "def": 2500,
+                  "level": 8,
+                  "attribute": 16,
+                  "player": 0,
+                  "location": 1,
+                  "sequence": 30
+                }
+              }
+            ],
+            "list_only": false,
+            "title": "确认卡片：1张。"
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "id": "native-movement-identity",
+        "revision": 2,
+        "animations_enabled": true,
+        "settings": {
+          "master_rule": 5
+        },
+        "players": [
+          {
+            "id": "player",
+            "name": "玩家",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 10,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 11,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 12,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 13,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 14,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 15,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 16,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 17,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 18,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 19,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 20,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 21,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 22,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 23,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 24,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 25,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 26,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 27,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 28,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 29,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 30,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 84013237,
+                  "type": 8388641,
+                  "level": 0,
+                  "rank": 4,
+                  "attribute": 16,
+                  "atk": 2500,
+                  "def": 2000,
+                  "materials": [],
+                  "link": 0,
+                  "link_marker": 0,
+                  "position": 1,
+                  "name": "No.39 希望皇 霍普"
+                }
+              ],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": []
+            }
+          },
+          {
+            "id": "puzzle-ai:98652199f63940a996324b30b6ed7bda",
+            "name": "残局对手",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 10,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 11,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 12,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 13,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 14,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 15,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 16,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 17,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 18,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 19,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 20,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 21,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 22,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 23,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 24,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 25,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 26,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 27,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 28,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 29,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": []
+            }
+          }
+        ]
+      }
+    },
+    "extra-shuffle-confirm": {
+      "seed": 42,
+      "lua": "local c=Debug.AddCard(84013237,0,0,LOCATION_MZONE,0,POS_FACEUP_ATTACK)\nlocal m=Debug.AddCard(23995346,1,1,LOCATION_REMOVED,0,POS_FACEDOWN)\nfor i=0,9 do Debug.AddCard(56655675,1,1,LOCATION_EXTRA,i,POS_FACEDOWN) end\nDebug.AddCard(56655675,1,1,LOCATION_GRAVE,0,POS_FACEUP_ATTACK)\nlocal e=Effect.CreateEffect(c)\ne:SetType(EFFECT_TYPE_IGNITION)\ne:SetRange(LOCATION_MZONE)\ne:SetOperation(function(e,tp)\n Duel.SendtoDeck(m,nil,SEQ_DECKTOP,REASON_EFFECT)\n Duel.ShuffleExtra(1)\n\n local g=Duel.GetFieldGroup(1,LOCATION_EXTRA,0)\n Duel.ConfirmCards(tp,g)\n Duel.SelectOption(tp,1,2)\nend)\nc:RegisterEffect(e)",
+      "deck_codes": [
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139,
+        89631139
+      ],
+      "wire": [
+        {
+          "kind": 50,
+          "payload": "d2236e010120000a01400a0840000000"
+        },
+        {
+          "kind": 39,
+          "payload": "010b3b7f60033b7f60033b7f60033b7f60033b7f6003d2236e013b7f60033b7f60033b7f60033b7f60033b7f6003"
+        },
+        {
+          "kind": 31,
+          "payload": "00000bd2236e010140053b7f60030140063b7f60030140043b7f60030140033b7f60030140083b7f600301400a3b7f60030140093b7f60030140003b7f60030140073b7f60030140013b7f6003014002"
+        }
+      ],
+      "before": {
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "status": "playing",
+        "events": [
+          {
+            "id": 1,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 1
+          },
+          {
+            "id": 2,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 2
+          },
+          {
+            "id": 3,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 4
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "id": "native-movement-identity",
+        "revision": 1,
+        "animations_enabled": true,
+        "settings": {
+          "master_rule": 5
+        },
+        "players": [
+          {
+            "id": "player",
+            "name": "玩家",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 84013237,
+                  "type": 8388641,
+                  "level": 0,
+                  "rank": 4,
+                  "attribute": 16,
+                  "atk": 2500,
+                  "def": 2000,
+                  "materials": [],
+                  "link": 0,
+                  "link_marker": 0,
+                  "position": 1,
+                  "name": "No.39 希望皇 霍普"
+                }
+              ],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": []
+            }
+          },
+          {
+            "id": "puzzle-ai:49f004c1c0374b77b7756886f4c8cae9",
+            "name": "残局对手",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [
+                {
+                  "sequence": 0,
+                  "location": 16,
+                  "player": 1,
+                  "code": 56655675,
+                  "type": 97,
+                  "level": 10,
+                  "rank": 0,
+                  "attribute": 16,
+                  "atk": 3200,
+                  "def": 2100,
+                  "materials": [],
+                  "link": 0,
+                  "link_marker": 0,
+                  "position": 1,
+                  "name": "圣灵兽骑 地火狮"
+                }
+              ],
+              "banished": [
+                {
+                  "sequence": 0,
+                  "location": 32,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "extra": [
+                {
+                  "sequence": 0,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "after": {
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "status": "playing",
+        "events": [
+          {
+            "id": 1,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 1
+          },
+          {
+            "id": 2,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 2
+          },
+          {
+            "id": 3,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 4
+          },
+          {
+            "id": 4,
+            "type": "chain",
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "chained": false,
+            "card": {
+              "code": 84013237,
+              "name": "No.39 希望皇 霍普",
+              "type": 8388641,
+              "atk": 2500,
+              "def": 2000,
+              "level": 4,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "controller": 0,
+            "chain_count": 1
+          },
+          {
+            "id": 5,
+            "type": "chain_chained",
+            "native_message": 71,
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "card": {
+              "code": 84013237,
+              "name": "No.39 希望皇 霍普",
+              "type": 8388641,
+              "atk": 2500,
+              "def": 2000,
+              "level": 4,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "controller": 0
+          },
+          {
+            "id": 6,
+            "type": "chain_resolving",
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "native_message": 72,
+            "card": {
+              "code": 84013237,
+              "name": "No.39 希望皇 霍普",
+              "type": 8388641,
+              "atk": 2500,
+              "def": 2000,
+              "level": 4,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "chain_count": 1,
+            "links": [
+              {
+                "number": 1,
+                "controller": 0,
+                "at": {
+                  "player": 0,
+                  "location": 4,
+                  "sequence": 0
+                },
+                "card": {
+                  "code": 84013237,
+                  "name": "No.39 希望皇 霍普",
+                  "type": 8388641,
+                  "atk": 2500,
+                  "def": 2000,
+                  "level": 4,
+                  "attribute": 16,
+                  "player": 0,
+                  "location": 4,
+                  "sequence": 0
+                }
+              }
+            ],
+            "activation_negated": false,
+            "disabled_in_chain": false,
+            "card_changed": false,
+            "effect_disabled": false,
+            "resolving_negation": false,
+            "negated": false
+          },
+          {
+            "id": 7,
+            "type": "move",
+            "from": {
+              "player": 1,
+              "location": 32,
+              "sequence": 0
+            },
+            "to": {
+              "player": 1,
+              "location": 64,
+              "sequence": 10
+            },
+            "from_position": 10,
+            "to_position": 8,
+            "from_overlay": false,
+            "to_overlay": false,
+            "reason": 64
+          },
+          {
+            "id": 8,
+            "type": "shuffle_extra",
+            "native_message": 39,
+            "player": 1,
+            "count": 11
+          },
+          {
+            "id": 9,
+            "type": "confirm",
+            "native_message": 31,
+            "player": 0,
+            "count": 11,
+            "cards": [
+              {
+                "index": 0,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 5
+                },
+                "card": {
+                  "code": 23995346,
+                  "name": "青眼究极龙",
+                  "type": 65,
+                  "atk": 4500,
+                  "def": 3800,
+                  "level": 12,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 5
+                }
+              },
+              {
+                "index": 1,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 6
+                },
+                "card": {
+                  "code": 56655675,
+                  "name": "圣灵兽骑 地火狮",
+                  "type": 97,
+                  "atk": 3200,
+                  "def": 2100,
+                  "level": 10,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 6
+                }
+              },
+              {
+                "index": 2,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 4
+                },
+                "card": {
+                  "code": 56655675,
+                  "name": "圣灵兽骑 地火狮",
+                  "type": 97,
+                  "atk": 3200,
+                  "def": 2100,
+                  "level": 10,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 4
+                }
+              },
+              {
+                "index": 3,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 3
+                },
+                "card": {
+                  "code": 56655675,
+                  "name": "圣灵兽骑 地火狮",
+                  "type": 97,
+                  "atk": 3200,
+                  "def": 2100,
+                  "level": 10,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 3
+                }
+              },
+              {
+                "index": 4,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 8
+                },
+                "card": {
+                  "code": 56655675,
+                  "name": "圣灵兽骑 地火狮",
+                  "type": 97,
+                  "atk": 3200,
+                  "def": 2100,
+                  "level": 10,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 8
+                }
+              },
+              {
+                "index": 5,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 10
+                },
+                "card": {
+                  "code": 56655675,
+                  "name": "圣灵兽骑 地火狮",
+                  "type": 97,
+                  "atk": 3200,
+                  "def": 2100,
+                  "level": 10,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 10
+                }
+              },
+              {
+                "index": 6,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 9
+                },
+                "card": {
+                  "code": 56655675,
+                  "name": "圣灵兽骑 地火狮",
+                  "type": 97,
+                  "atk": 3200,
+                  "def": 2100,
+                  "level": 10,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 9
+                }
+              },
+              {
+                "index": 7,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 0
+                },
+                "card": {
+                  "code": 56655675,
+                  "name": "圣灵兽骑 地火狮",
+                  "type": 97,
+                  "atk": 3200,
+                  "def": 2100,
+                  "level": 10,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 0
+                }
+              },
+              {
+                "index": 8,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 7
+                },
+                "card": {
+                  "code": 56655675,
+                  "name": "圣灵兽骑 地火狮",
+                  "type": 97,
+                  "atk": 3200,
+                  "def": 2100,
+                  "level": 10,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 7
+                }
+              },
+              {
+                "index": 9,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 1
+                },
+                "card": {
+                  "code": 56655675,
+                  "name": "圣灵兽骑 地火狮",
+                  "type": 97,
+                  "atk": 3200,
+                  "def": 2100,
+                  "level": 10,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 1
+                }
+              },
+              {
+                "index": 10,
+                "at": {
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 2
+                },
+                "card": {
+                  "code": 56655675,
+                  "name": "圣灵兽骑 地火狮",
+                  "type": 97,
+                  "atk": 3200,
+                  "def": 2100,
+                  "level": 10,
+                  "attribute": 16,
+                  "player": 1,
+                  "location": 64,
+                  "sequence": 2
+                }
+              }
+            ],
+            "list_only": true,
+            "title": "确认卡片：11张。"
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "id": "native-movement-identity",
+        "revision": 2,
+        "animations_enabled": true,
+        "settings": {
+          "master_rule": 5
+        },
+        "players": [
+          {
+            "id": "player",
+            "name": "玩家",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 0,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 84013237,
+                  "type": 8388641,
+                  "level": 0,
+                  "rank": 4,
+                  "attribute": 16,
+                  "atk": 2500,
+                  "def": 2000,
+                  "materials": [],
+                  "link": 0,
+                  "link_marker": 0,
+                  "position": 1,
+                  "name": "No.39 希望皇 霍普"
+                }
+              ],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": []
+            }
+          },
+          {
+            "id": "puzzle-ai:49f004c1c0374b77b7756886f4c8cae9",
+            "name": "残局对手",
+            "lp": 8000,
+            "zones": {
+              "deck": [
+                {
+                  "sequence": 0,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 6,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 1,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                }
+              ],
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [
+                {
+                  "sequence": 0,
+                  "location": 16,
+                  "player": 1,
+                  "code": 56655675,
+                  "type": 97,
+                  "level": 10,
+                  "rank": 0,
+                  "attribute": 16,
+                  "atk": 3200,
+                  "def": 2100,
+                  "materials": [],
+                  "link": 0,
+                  "link_marker": 0,
+                  "position": 1,
+                  "name": "圣灵兽骑 地火狮"
+                }
+              ],
+              "banished": [],
+              "extra": [
+                {
+                  "sequence": 0,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 5,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 8
+                },
+                {
+                  "sequence": 6,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 7,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 8,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 9,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 10,
+                  "location": 64,
+                  "player": 1,
+                  "code": 0,
+                  "position": 10
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

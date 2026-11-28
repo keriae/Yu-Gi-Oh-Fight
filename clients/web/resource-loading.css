@@ -1,0 +1,16 @@
+.startup-cover { flex-direction: column; gap: 24px; }
+.resource-progress { width: min(440px, 80vw); text-align: center; color: var(--fg, #fff8e8); }
+.resource-progress p { margin: 0 0 12px; }
+.resource-progress progress { display: block; width: 100%; height: 12px; border: 0; border-radius: 12px; overflow: hidden; accent-color: #b69859; }
+.resource-progress progress::-webkit-progress-bar { background: #6b655544; border-radius: 12px; }
+.resource-progress progress::-webkit-progress-value { background: #b69859; border-radius: 12px; }
+.resource-progress small { display: block; margin-top: 12px; opacity: .85; }
+.resource-progress [hidden] { display: none !important; }
+.startup-cover:not(.ready) { pointer-events: auto; }
+.startup-cover .resource-progress { color: #fff8e8; text-shadow: 0 1px 4px #26334a; }
+.startup-cover button { margin-top: 16px; }
+.duel-resource-loading { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; min-height: 65vh; text-align: center; }
+.duel-resource-loading h2, .duel-resource-loading > p { margin: 0; }
+.duel-resource-loading .button-row { justify-content: center; }
+.duel-resource-overlay { position: absolute; inset: 0; z-index: 1100; display: flex; align-items: center; justify-content: center; background: #344158c9; backdrop-filter: blur(2px); pointer-events: auto; }
+.duel-resource-overlay .resource-progress { color: #fff8e8; }

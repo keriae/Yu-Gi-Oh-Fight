@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "name": "SourceHanSansSC-Medium",
+      "path": "assets/mac-body-medium.woff2",
+      "sha256": "2a7bb6b8e4a65ca6a889945af54886419ce974bc18d57ac763cc053aa44ca021",
+      "native_path": "assets/mac-fonts/SourceHanSansSC-Medium.otf",
+      "characters": 5289,
+      "bytes": 1935196,
+      "sources": "FightClient C# + browser UI + Chinese appearance IDS + zh-CN/zh-SC/zh-TW cards.cdb"
+    },
+    {
+      "name": "SourceHanSansSC-Bold",
+      "path": "assets/mac-body-bold.woff2",
+      "sha256": "882d4b7c95317e497c4113398315dcccd1eb60afdfb2dbb445d2c96ea341ca9a",
+      "native_path": "assets/mac-fonts/SourceHanSansSC-Bold.otf",
+      "characters": 5289,
+      "bytes": 1986504,
+      "sources": "FightClient C# + browser UI + Chinese appearance IDS + zh-CN/zh-SC/zh-TW cards.cdb"
+    }
+  ]
+}

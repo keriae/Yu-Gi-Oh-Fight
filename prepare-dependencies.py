@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """Restore fixed build dependencies, optionally cloning an existing masterduel checkout."""
 import argparse
-import fcntl
 from pathlib import Path
 import shutil
 import subprocess
 import sys
 
-ROOT = Path(__file__).resolve().parent
+from shared.paths import ROOT, CLIENT_TOOLS
+from shared.project import target_config
 
 def dependency_link(path: Path):
     try:
@@ -28,6 +28,7 @@ def link_recovery(link: Path):
               "Use --check for read-only verification")
 
 def clone_missing(source: Path, destination: Path):
+    import fcntl
     if destination.exists():
         return
     if not source.exists():
@@ -69,9 +70,19 @@ def clone_missing(source: Path, destination: Path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--target", choices=("macos", "web"), default="macos")
     parser.add_argument("--from", dest="source", type=Path, help="Read-only source checkout, e.g. ../masterduel")
     parser.add_argument("--check", action="store_true", help="Check toolchain and complete publisher resources without downloading")
     args = parser.parse_args()
+    if args.target == "web":
+        if args.source:
+            parser.error("--from is only supported by the macOS dependency adapter")
+        subprocess.run([sys.executable, "-m", "tools.prepare_web", *(["--check"] if args.check else [])], cwd=ROOT, check=True)
+        return
+    try:
+        target_config("macos")
+    except ValueError as error:
+        parser.error(str(error))
     if sys.version_info < (3, 12):
         parser.error("Dependency preparation requires Python 3.12 or later for safe publisher archive extraction")
     runtime = ROOT / "vendor/MDPro3-mac"
@@ -88,8 +99,8 @@ def main():
                          "build/dotnet8-sdk.tar.gz", "build/mono.cecil.0.11.6.nupkg"]:
             clone_missing(source / relative, ROOT / relative)
     (ROOT / "artifacts").mkdir(exist_ok=True)
-    subprocess.run([sys.executable, str(ROOT / "scripts/setup-source-toolchain.py"), *( ["--check"] if args.check else [] )], cwd=ROOT, check=True)
-    verification = [sys.executable, str(ROOT / "scripts/verify-native-client.py"),
+    subprocess.run([sys.executable, str((CLIENT_TOOLS / "setup-source-toolchain.py")), *( ["--check"] if args.check else [] )], cwd=ROOT, check=True)
+    verification = [sys.executable, str((CLIENT_TOOLS / "verify-native-client.py")),
                     "--output", str(ROOT / "artifacts/dependency-resources.json")]
     if args.check and not runtime.is_dir():
         raise SystemExit("Missing vendor/MDPro3-mac; run python3 prepare-dependencies.py")
@@ -99,7 +110,7 @@ def main():
             return
     # A partial download or imported checkout already has a runtime directory.
     # Verify its contents before deciding whether the resumable repair is needed.
-    subprocess.run([sys.executable, str(ROOT / "scripts/acquire-mdpro3-resources.py")], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, str((CLIENT_TOOLS / "acquire-mdpro3-resources.py"))], cwd=ROOT, check=True)
     subprocess.run(verification, cwd=ROOT, check=True)
 
 if __name__ == "__main__":
