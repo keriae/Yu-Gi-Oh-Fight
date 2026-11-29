@@ -1,0 +1,54 @@
+# Install in Nginx's http context, e.g. /etc/nginx/sites-enabled/ygo-fight.
+# Replace fight.example.com and the certificate paths before nginx -t.
+# The Python service already negotiates gzip and sets resource cache headers.
+# This proxy adds HTTPS/HTTP2 and compression for older upstream deployments.
+upstream ygo_fight {
+    server 127.0.0.1:8080;
+    keepalive 16;
+}
+
+server {
+    listen 80;
+    server_name fight.example.com;
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    server_name fight.example.com;
+    ssl_certificate /etc/letsencrypt/live/fight.example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/fight.example.com/privkey.pem;
+
+    gzip on;
+    gzip_vary on;
+    gzip_proxied any;
+    gzip_comp_level 5;
+    gzip_min_length 1024;
+    gzip_types text/css text/plain text/javascript application/javascript
+               application/json application/xml image/svg+xml
+               application/wasm application/octet-stream;
+
+    proxy_http_version 1.1;
+    proxy_set_header Connection "";
+    proxy_set_header Host $host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto $scheme;
+    proxy_connect_timeout 10s;
+    proxy_send_timeout 65s;
+    proxy_read_timeout 65s;
+
+    # Account and duel state is private. Preserve upstream cache/version rules;
+    # do not add expires, proxy_ignore_headers, or a blanket static max-age.
+    proxy_cache off;
+
+    location /api/duels/ {
+        # Long polls wait up to 25 seconds. Deliver their reply immediately.
+        proxy_buffering off;
+        proxy_pass http://ygo_fight;
+    }
+
+    location / {
+        proxy_pass http://ygo_fight;
+    }
+}

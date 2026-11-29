@@ -1,0 +1,77 @@
+/* All lengths use the client's authored logical viewport. */
+.native-deck-detail { position:relative; width:100%; height:100%; --detail-inspector:280px; --detail-summary:336px; }
+.client-stage[data-density="compact"] .native-deck-detail { --detail-inspector:218px; --detail-summary:254px; }
+.client-stage[data-density="large"] .native-deck-detail { --detail-inspector:352px; --detail-summary:408px; }
+.native-deck-detail > .page-heading { height:48px; margin:0; }
+.native-deck-detail > .page-heading h1 { font-size:38px; max-width:100%; }
+.native-deck-display-order {display:flex;align-items:center;gap:12px;margin:0;flex-shrink:0;min-height:36px;font-size:15px;color:var(--muted);}
+.native-deck-display-order > span {white-space:nowrap;}
+.native-deck-display-order select {width:auto;min-width:184px;min-height:36px;height:36px;padding:0 30px 0 12px;font:inherit;}
+.client-stage .editor-deck > .editor-deck-heading {display:flex;align-items:center;gap:16px;margin:0 0 16px;}
+.client-stage .editor-deck-heading #deck-name {flex:1;min-width:0;}
+.native-detail-workspace { position:absolute; inset:94px 0 70px; display:grid; grid-template-columns:var(--detail-inspector) minmax(0,1fr) var(--detail-summary); gap:var(--gap); }
+.native-detail-inspector { position:relative; overflow:hidden; min-height:0; }
+.native-inspector-empty { position:absolute; top:max(24px,calc((100% - 104px) / 2)); left:16px; right:16px; height:104px; display:grid; grid-template-rows:40px 40px; gap:24px; justify-items:center; text-align:center; font-size:20px; color:var(--fg); }
+.native-inspector-empty .icon { width:40px; height:40px; color:var(--gold-border); }
+.native-inspector-reader { position:absolute; inset:0 0 62px; overflow:auto; padding:14px 16px 16px; scrollbar-gutter:stable; }
+.native-inspector-reader h2 { font-size:25px; font-weight:400; line-height:1.5; margin:0 0 26px; padding:0 0 8px; border-bottom:1px solid var(--gold-border); overflow-wrap:anywhere; }
+.native-inspector-art { width:176px; margin:0 auto 18px; }
+.native-inspector-art img { width:100%; aspect-ratio:1 / 1.46; object-fit:contain; display:block; }
+.native-inspector-type { color:var(--muted); font-size:15px; line-height:1.5; margin:0 0 8px; }
+.native-inspector-parameters { color:var(--gold); font-size:16px; margin:0 0 18px; }
+.native-inspector-effect-heading { border-top:1px solid var(--border); padding:8px 0 12px; font-size:15px; color:var(--gold); }
+.native-inspector-effect { font-size:18px; line-height:1.7; white-space:pre-wrap; margin:0; overflow-wrap:anywhere; }
+.native-inspector-actions { position:absolute; bottom:8px; left:12px; right:12px; border-top:1px solid var(--gold-border); padding-top:12px; }
+.native-inspector-actions button { width:100%; height:40px; min-height:0; font-size:18px; padding:0; }
+.native-detail-cards { overflow:auto; min-height:0; scrollbar-gutter:stable; padding:16px; }
+.native-deck-part { margin:0 0 30px; }
+.native-deck-part > header { display:flex; align-items:center; justify-content:space-between; height:40px; border-bottom:1px solid var(--border); margin-bottom:16px; }
+.native-deck-part h2 { font-size:25px; line-height:34px; margin:0; font-weight:400; color:var(--fg); }
+.native-deck-part header span { color:var(--gold); font-size:17px; }
+.native-deck-part > p { margin:4px 0 26px; font-size:16px; }
+.native-deck-card-grid { display:grid; grid-template-columns:repeat(var(--detail-columns,6),minmax(0,1fr)); gap:14px 10px; }
+.native-deck-card { position:relative; display:block; padding:0; min-width:0; min-height:0; width:100%; aspect-ratio:1 / 1.46; border:0; border-radius:0; background:transparent; clip-path:none; border-image:none; box-shadow:none; transition:filter .16s; }
+.native-deck-card img { display:block; width:100%; height:100%; object-fit:contain; }
+.native-deck-card > span { position:absolute; right:4px; bottom:4px; width:30px; height:24px; line-height:24px; background:var(--bg); color:var(--active); font-size:14px; text-align:center; pointer-events:none; }
+.native-deck-card.selected { outline:2px solid var(--active); outline-offset:1px; }
+.native-deck-card:hover { filter:brightness(1.15); }
+.native-detail-summary { position:relative; padding:16px; min-height:0; overflow:hidden; display:flex; flex-direction:column; }
+.native-detail-cover { display:block; flex:0 0 168px; width:100%; height:168px; object-fit:cover; }
+.native-detail-summary > .deck-count-strip { margin:18px 0 14px; padding-bottom:18px; border-bottom:1px solid var(--gold-border); }
+.native-detail-summary-reader { flex:1; min-height:0; overflow:auto; scrollbar-gutter:stable; padding-bottom:16px; }
+.native-detail-summary-reader > p { font-size:18px; line-height:1.7; white-space:pre-wrap; margin:8px 0 24px; }
+.native-detail-summary-reader > .native-detail-source { font-size:15px; margin:8px 0 24px; }
+.native-detail-summary-reader .native-detail-tags { font-size:15px; }
+.native-detail-summary-reader .native-detail-tutorial-hint { font-size:16px; }
+.native-detail-summary-reader button { width:100%; height:44px; min-height:0; font-size:18px; }
+.native-detail-actions { position:absolute; left:0; right:0; bottom:0; height:58px; border-top:1px solid var(--border); display:flex; justify-content:flex-end; align-items:flex-end; gap:16px; padding-bottom:4px; }
+.native-detail-actions button { width:144px; height:44px; min-height:0; padding:0; font-size:19px; }
+.native-detail-actions .native-detail-more { width:74px; }
+.native-detail-actions .primary { width:196px; }
+.client-stage[data-density="compact"] .native-deck-detail > .page-heading h1 { font-size:30px; }
+.client-stage[data-density="compact"] .native-inspector-reader h2 { font-size:21px; }
+.client-stage[data-density="compact"] .native-inspector-art { width:108px; }
+.client-stage[data-density="compact"] .native-inspector-effect { font-size:16px; }
+.client-stage[data-density="compact"] .native-detail-cover { height:112px; flex-basis:112px; }
+.client-stage[data-density="compact"] .native-deck-part h2 { font-size:22px; }
+.modal:has(.native-card-dialog) { width:820px; height:700px; max-width:calc(100vw / var(--dialog-scale,1) - 48px); max-height:calc(100vh / var(--dialog-scale,1) - 48px); }
+.modal:has(.native-card-dialog) > .modal-content { height:calc(100% - 64px); padding:20px 28px 28px; overflow:hidden; }
+.native-card-dialog { height:100%; display:flex; flex-direction:column; }
+.native-card-dialog h3 { font-size:24px; font-weight:400; margin:0; padding-bottom:16px; border-bottom:1px solid var(--gold-border); }
+.native-card-dialog-columns { display:grid; grid-template-columns:228px minmax(0,1fr); gap:24px; flex:1; min-height:0; margin-top:16px; }
+.native-card-dialog-facts { overflow:auto; }
+.native-card-dialog-facts > img { display:block; width:212px; max-height:calc(100% - 146px); object-fit:contain; margin:auto; }
+body:has(.client-stage[data-density="compact"]) .native-card-dialog-columns { grid-template-columns:204px minmax(0,1fr); }
+body:has(.client-stage[data-density="compact"]) .native-card-dialog-facts > img { width:188px; }
+.native-card-dialog-facts p { font-size:17px; color:var(--gold); line-height:1.65; }
+.native-card-dialog-effect { display:flex; flex-direction:column; min-height:0; }
+.native-card-dialog-effect > div:first-child { color:var(--gold); font-size:17px; height:38px; flex:0 0 38px; }
+.native-card-dialog-reading { overflow:auto; min-height:0; flex:1; }
+.native-card-dialog-reading p { font-size:20px; line-height:1.8; margin:2px 22px 8px 0; white-space:pre-wrap; }
+
+#native-settings-host,#native-collection-host {width:100%;height:100%;position:relative;}
+.native-profile-persona {display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;margin:16px 0 24px;}
+.native-profile-persona label {display:flex;flex-direction:column;gap:8px;font-size:17px;}
+.native-profile-persona textarea {height:100px;min-height:100px;font-size:17px;}
+
+.deck-template-badge {position:absolute;left:12px;top:12px;width:62px;height:24px;line-height:24px;font-size:12px;background:var(--bg);color:var(--muted);text-align:center;}

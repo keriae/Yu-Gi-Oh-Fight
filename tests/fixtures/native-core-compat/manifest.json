@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "upstream": "https://github.com/Fluorohydride/ygopro-core",
+  "commit": "1f7769cd40dbb13fc6ec33de7ac99757425e1f22",
+  "archive_url": "https://codeload.github.com/Fluorohydride/ygopro-core/tar.gz/1f7769cd40dbb13fc6ec33de7ac99757425e1f22",
+  "archive_sha256": "8f2126c406f00ff7716dbf61bd15bc0b6fbb14dfee0ba558bdeb0f7d777292c3",
+  "source_file": "card.cpp",
+  "source_sha256": "a31fd8616e1e8ccfd892b4b9dd6bf8df410457d6306a101e318f253520ac81ed",
+  "fixture_file": "card.cpp.gz",
+  "fixture_sha256": "65615dd78bfd791048bc836219c80cf3bacb1650e7ba8014f3c976900b394715",
+  "license_file": "LICENSE",
+  "license_sha256": "a22c820abc793a3a6133a9436051bd39d9b06f88c4f170e5612fbdde09c70276",
+  "purpose": "Independent unmodified upstream source for validating the narrowly scoped MDPro3 native compatibility patch."
+}

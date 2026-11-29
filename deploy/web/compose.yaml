@@ -1,0 +1,56 @@
+name: yu-gi-oh-fight
+
+services:
+  database:
+    image: mariadb:11.4
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${YGO_DB_NAME:-ygo_fight}
+      MARIADB_USER: ${YGO_DB_USER:-ygo_fight}
+      MARIADB_PASSWORD: ${YGO_DB_PASSWORD:?Set YGO_DB_PASSWORD in web/.env.local}
+      MARIADB_ROOT_PASSWORD: ${YGO_DB_ROOT_PASSWORD:?Set YGO_DB_ROOT_PASSWORD in web/.env.local}
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci", "--max-allowed-packet=64M"]
+    ports:
+      - "127.0.0.1:${YGO_DB_BIND_PORT:-3306}:3306"
+    volumes:
+      - player-database:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  web:
+    profiles: ["app"]
+    build:
+      context: ../..
+      dockerfile: deploy/web/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      database:
+        condition: service_healthy
+    environment:
+      YGO_DB_DRIVER: mysql
+      YGO_DB_HOST: database
+      YGO_DB_PORT: "3306"
+      YGO_DB_NAME: ${YGO_DB_NAME:-ygo_fight}
+      YGO_DB_USER: ${YGO_DB_USER:-ygo_fight}
+      YGO_DB_PASSWORD: ${YGO_DB_PASSWORD:?Set YGO_DB_PASSWORD in web/.env.local}
+      YGO_SECURE_COOKIES: ${YGO_SECURE_COOKIES:-false}
+      YGO_MATCH_TIME_LIMIT_SECONDS: ${YGO_MATCH_TIME_LIMIT_SECONDS:-300}
+      YGO_MAX_ONLINE_USERS: ${YGO_MAX_ONLINE_USERS:-128}
+      YGO_MAX_DUELS: ${YGO_MAX_DUELS:-32}
+      YGO_AI_BASE_URL: ${YGO_AI_BASE_URL:-}
+      YGO_AI_SK: ${YGO_AI_SK:-}
+      YGO_AI_MODEL: ${YGO_AI_MODEL:-gpt-6.1-sol}
+      YGO_AI_API: ${YGO_AI_API:-responses}
+    ports:
+      - "${YGO_WEB_BIND_HOST:-127.0.0.1}:${YGO_WEB_PORT:-8080}:8080"
+    volumes:
+      - ${YGO_RESOURCES_DIR:-../../web/resources}:/resources:ro
+      - web-cache:/data
+
+volumes:
+  player-database:
+  web-cache:

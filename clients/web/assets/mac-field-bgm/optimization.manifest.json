@@ -1,0 +1,81 @@
+{
+  "settings": {
+    "codec": "libvorbis",
+    "quality": 2,
+    "schema": 1
+  },
+  "tracks": {
+    "BGM_DUEL_NORMAL_01": {
+      "source_url": "/assets/mac-field-bgm/bgm_duel_normal_01.wav",
+      "url": "/assets/mac-field-bgm/bgm_duel_normal_01.ogg",
+      "source_sha256": "49f5e80f80bc129aa181574fadb18bd82e3b6f72bba070340b099d94080cf98b",
+      "sha256": "80813fff9eaf9a8503794cf33555a77e22e0204359509b09a2d7f6851f96b2da",
+      "source_bytes": 30875948,
+      "bytes": 1882252
+    },
+    "BGM_DUEL_KEYCARD_01": {
+      "source_url": "/assets/mac-field-bgm/bgm_duel_keycard_01.wav",
+      "url": "/assets/mac-field-bgm/bgm_duel_keycard_01.ogg",
+      "source_sha256": "8c0143695cc59ef7b3037c01e279b177dbebc4621dcb073a8cddbfffee6758e4",
+      "sha256": "a4b4df9ef4d5b3f6393b291e377241ea30af12e599e4ccec00f2f0267d8de89a",
+      "source_bytes": 25923884,
+      "bytes": 1514463
+    },
+    "BGM_DUEL_CLIMAX_01": {
+      "source_url": "/assets/mac-field-bgm/bgm_duel_climax_01.wav",
+      "url": "/assets/mac-field-bgm/bgm_duel_climax_01.ogg",
+      "source_sha256": "085cec65f88931fb03255558a68235687ed601a0d610233b80f0a72c30593e0c",
+      "sha256": "0142917715bb42cee4eea8654e4c20fc858d6832d63e486232ab4e56cf8e864a",
+      "source_bytes": 24817964,
+      "bytes": 1497941
+    },
+    "BGM_DUEL_NORMAL_02": {
+      "source_url": "/assets/mac-field-bgm/bgm_duel_normal_02.wav",
+      "url": "/assets/mac-field-bgm/bgm_duel_normal_02.ogg",
+      "source_sha256": "61677d76220f42bcd3e0c0b9b0543b790f91ee1916d2715d52987c49e19ae5b0",
+      "sha256": "90a4db5ba424822ff54a2b9e1fca7eaf694083e6ae503c1e2546f152559101b0",
+      "source_bytes": 25382188,
+      "bytes": 1385768
+    },
+    "BGM_DUEL_KEYCARD_02": {
+      "source_url": "/assets/mac-field-bgm/bgm_duel_keycard_02.wav",
+      "url": "/assets/mac-field-bgm/bgm_duel_keycard_02.ogg",
+      "source_sha256": "fbdc7bbcf83b4d91e91201211c131c9b87f60a2be11c0596c6ff5750c486a821",
+      "sha256": "8be1ec93f3aba530debe83e19839883c4cc7b9cfe66a8f216cf4838675d79297",
+      "source_bytes": 26062124,
+      "bytes": 1431482
+    },
+    "BGM_DUEL_CLIMAX_02": {
+      "source_url": "/assets/mac-field-bgm/bgm_duel_climax_02.wav",
+      "url": "/assets/mac-field-bgm/bgm_duel_climax_02.ogg",
+      "source_sha256": "3d8b6248ba9627b86c8df0cde56e2c55228f31d64c98c0e46ae3b25df516d46a",
+      "sha256": "6ec51f82c2a70394e3d8df23955647d84c522db52c1247289265ddc34f360843",
+      "source_bytes": 27772204,
+      "bytes": 1520515
+    },
+    "BGM_DUEL_NORMAL_03": {
+      "source_url": "/assets/mac-field-bgm/bgm_duel_normal_03.wav",
+      "url": "/assets/mac-field-bgm/bgm_duel_normal_03.ogg",
+      "source_sha256": "c62fc42c9343967064f60a3030eacf5fc36d903fef05cabd4f0dcc59b7044a0d",
+      "sha256": "5a946fb5396c33e7b40a19d93e440e774aad8cf8cdcbdcbe05ab0b452dee5fba",
+      "source_bytes": 35663660,
+      "bytes": 1930182
+    },
+    "BGM_DUEL_KEYCARD_03": {
+      "source_url": "/assets/mac-field-bgm/bgm_duel_keycard_03.wav",
+      "url": "/assets/mac-field-bgm/bgm_duel_keycard_03.ogg",
+      "source_sha256": "25bc3bf09f7b96fb4c334d02d8bad564a355cd54e91fff8cc447a8f411899ed5",
+      "sha256": "d550c8e12e899c1ec1189846823106e9ea05c7a44851accc158670f26ef9b79d",
+      "source_bytes": 25343788,
+      "bytes": 1423320
+    },
+    "BGM_DUEL_CLIMAX_03": {
+      "source_url": "/assets/mac-field-bgm/bgm_duel_climax_03.wav",
+      "url": "/assets/mac-field-bgm/bgm_duel_climax_03.ogg",
+      "source_sha256": "8927b97868cbb0587d66ed7ea0b4a6eb5d7abc71fe792bafb5d46b9e795bda77",
+      "sha256": "e793eb78b28abd851803b2992c1c92ec84c8c130db54d3ffecc11142141ccd2a",
+      "source_bytes": 28741420,
+      "bytes": 1640699
+    }
+  }
+}

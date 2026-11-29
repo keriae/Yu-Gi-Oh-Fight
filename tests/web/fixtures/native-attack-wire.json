@@ -1,0 +1,85 @@
+{
+  "source": {
+    "core_revision": "1f7769cd40dbb13fc6ec33de7ac99757425e1f22",
+    "description": "Public packets captured from the shipping legacy OCG core running the actual Rush Recklessly and Negate Attack card scripts. Wire list filters to combat/chain/LP messages; do not infer immediate raw successors from its adjacency.",
+    "mac_source": "DuelMessage.cs:1292-1640; DuelBGManager.cs:3712-3762"
+  },
+  "scenarios": {
+    "qa-attack-chain": {
+      "wire": [
+        {
+          "kind": 110,
+          "payload": "0004020100000000"
+        },
+        {
+          "kind": 70,
+          "payload": "dcd12c04000800050008000000000001"
+        },
+        {
+          "kind": 71,
+          "payload": "01"
+        },
+        {
+          "kind": 72,
+          "payload": "01"
+        },
+        {
+          "kind": 73,
+          "payload": "01"
+        },
+        {
+          "kind": 74,
+          "payload": ""
+        },
+        {
+          "kind": 111,
+          "payload": "00040201740e0000c40900000000000000000000000000000000"
+        },
+        {
+          "kind": 91,
+          "payload": "01740e0000"
+        }
+      ],
+      "lp": [
+        8000,
+        4300
+      ]
+    },
+    "qa-attack-negated": {
+      "wire": [
+        {
+          "kind": 110,
+          "payload": "0004020100000000"
+        },
+        {
+          "kind": 70,
+          "payload": "3570da00010802050108020000000001"
+        },
+        {
+          "kind": 71,
+          "payload": "01"
+        },
+        {
+          "kind": 72,
+          "payload": "01"
+        },
+        {
+          "kind": 73,
+          "payload": "01"
+        },
+        {
+          "kind": 74,
+          "payload": ""
+        },
+        {
+          "kind": 112,
+          "payload": ""
+        }
+      ],
+      "lp": [
+        8000,
+        8000
+      ]
+    }
+  }
+}

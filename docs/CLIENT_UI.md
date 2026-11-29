@@ -2,7 +2,7 @@
 
 The client implements its controllers, controls, popups, input, deck editor,
 duel HUD, rule-response prompts, card information, logs and field interaction
-under `game/Assets/Scripts/YuGiOhFight/Client/`. The existing layout and
+under `clients/unity/Assets/Scripts/YuGiOhFight/Client/`. The existing layout and
 interaction behavior are preserved. The presentation module contains the
 required element lookup, scrolling, tweens, effects, timelines, rendering
 and scene interaction.
@@ -14,9 +14,9 @@ in [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md).
 ## Layout resource import
 
 Scenes and prefab layouts are imported as view data. During a build,
-`scripts/client_ui_resources.py` binds their MonoScripts and persistent type
+`tools/client/client_ui_resources.py` binds their MonoScripts and persistent type
 references directly to project components using the explicit table in
-`content/client-ui/serialized-bindings.json`. Text components with no custom
+`shared/content/client-ui/serialized-bindings.json`. Text components with no custom
 behavior bind directly to TextMesh Pro. The importer removes the identified
 empty component slot, inert callback, and fingerprinted components whose script
 types have no implementation in the publisher. It preserves native state-machine
@@ -41,7 +41,7 @@ types and external members, checks required native declarations, and rejects
 references to retired UI identities. It does not require unused publisher types
 to remain in the project.
 
-`scripts/client_ui_runtime_metadata.py` imports the player's startup callback
+`tools/client/client_ui_runtime_metadata.py` imports the player's startup callback
 table with the same explicit bindings. This preserves initializer timing,
 including card materials and Unity Jobs. Shipping Mono and native smoke checks
 exercise the compiled code and matching rule core.

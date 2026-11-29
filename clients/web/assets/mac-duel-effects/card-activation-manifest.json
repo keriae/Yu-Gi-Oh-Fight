@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Effects/Buff/fxp_bff_active_001",
+  "source_sha256": "a9e2ed936816466c060487bf64b52bcaa423cb6846846715d6e230b6655a659d",
+  "layers": [
+    "card_invction"
+  ],
+  "deckTop": {
+    "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Effects/Other/fxp_card_decide_deck_001",
+    "source_sha256": "969f224ad5e6e0002c79afd55a11f3867ee036a8010eca9e72a7a7b297c60095",
+    "layers": [
+      "flash"
+    ]
+  },
+  "items": [
+    {
+      "path": "/assets/mac-duel-effects/card-activation-eff-flrcmn-03b-tex-cbd036c5e288.png",
+      "name": "EFF_flrcmn_03b_TEX",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Effects/Buff/fxp_bff_active_001",
+      "object_id": "7799080476641510917",
+      "width": 128,
+      "height": 128,
+      "sha256": "a1e218052833d96ab2f0452e15a5245741d358d0004c199f985c2234ca49be49"
+    },
+    {
+      "path": "/assets/mac-duel-effects/deck-confirm-effcardeffect-decide00-01-a633e67d2dbf.png",
+      "name": "EFFCardEffect_DECIDE00_01",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Effects/Other/fxp_card_decide_deck_001",
+      "object_id": "-1801734319113986589",
+      "width": 512,
+      "height": 512,
+      "sha256": "f7d41dc5b53984d92bf872ef430d93221c455a6d74a0909e57cf17f6737d151d"
+    }
+  ],
+  "subset": "Original unit Quad, local transforms, scale/colour/rotation curves and emissive texture. Random background particle bursts are omitted."
+}

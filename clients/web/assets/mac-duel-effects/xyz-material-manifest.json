@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "source": "MDPro3 publisher XYZTrailFieldCard01",
+  "implementation_source": "GameCard.UpdateMove Xyz Material, MonsterZone to Extra|Overlay",
+  "subset": "Original card meshes and activation track, CardHL burst and two fixed single-particle ribbons. Card fake lighting uses unlit materials; trail shaders retain the original Metal fragment equations.",
+  "variant": {
+    "name": "XYZTrailFieldCard01",
+    "duration": 1133.333333,
+    "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Built-in/duel",
+    "source_sha256": "e07d95b11c09ce1bf52b54841785d1d7b96c76af7800e3a7fa5182b04d690766"
+  },
+  "items": [
+    {
+      "path": "/assets/mac-duel-effects/xyz-material-cardtrail02-c72361bd81d1.png",
+      "name": "CardTrail02",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Built-in/duel",
+      "object_id": "-8284858446111624561",
+      "width": 256,
+      "height": 256,
+      "native_color_space": 1,
+      "sha256": "5763bdb1a2d35f412d4b50ced996875e5b82fe938d0cef15b9bb356025e2493d"
+    },
+    {
+      "path": "/assets/mac-duel-effects/xyz-material-xyztrail01-d031124c9d95.png",
+      "name": "xyzTrail01",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Built-in/duel",
+      "object_id": "1988019876061951948",
+      "width": 128,
+      "height": 128,
+      "native_color_space": 1,
+      "sha256": "46c2e2d56e45c4bc42ca9d991925f6ec66805e856e04b930933b1173a355fe29"
+    },
+    {
+      "path": "/assets/mac-duel-effects/xyz-material-images-img-chara-bglow-e0cae0f58c7e.png",
+      "name": "_images_img_chara_bgLow",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Built-in/duel",
+      "object_id": "4021134493941384116",
+      "width": 8,
+      "height": 512,
+      "native_color_space": 1,
+      "sha256": "6b36ed9163e43730d92eeb0e9da9e7091b1255140e577105d5bd681a680a08bd"
+    },
+    {
+      "path": "/assets/mac-duel-effects/xyz-material-cardhighlight04-38525abcde01.png",
+      "name": "CardHighlight04",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Built-in/duel",
+      "object_id": "3577677666837092124",
+      "width": 256,
+      "height": 256,
+      "native_color_space": 1,
+      "sha256": "9611141bd657cf49fe28c45e0333f8504536a4410608c5d0d02bfdd91da67cad"
+    }
+  ],
+  "audio": {
+    "path": "/assets/mac-duel-effects/xyz-material-se-summon-xyz-material.ogg",
+    "object_name": "SE_SUMMON_XYZ_MATERIAL",
+    "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/sound_assets_se_summon_xyz_material.bundle",
+    "duration": 1996.000051,
+    "frequency": 48000,
+    "channels": 2,
+    "native_sample_sha256": "9edd0421091c51caa6e76a0b723216439c5aba11b47e5ac5a01f3536cc31014a",
+    "sha256": "af9fc9eb2aede3164368e0519bfae202daa2b66c17c56bb5ed16288029e7192b",
+    "conversion": "native-audio-vorbis"
+  }
+}

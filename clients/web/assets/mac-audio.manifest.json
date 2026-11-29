@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "name": "BGM_MENU_01",
+      "path": "assets/mac-menu.ogg",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/sound_assets_bgm_menu_01.bundle",
+      "sha256": "983e48fb410747857c06bf102b05d166ca04f64a1d6ee37824a6ef901da2f460",
+      "loop_start": 12.433,
+      "loop_end": 151.1
+    },
+    {
+      "name": "SE_MENU_DECIDE",
+      "path": "assets/mac-decide.ogg",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/sound_assets_se_menu_decide.bundle",
+      "sha256": "6cc7593f94ac48a079aad8b63dd3ca66ecda547936989cff388528deea7182ec"
+    },
+    {
+      "name": "SE_MENU_CANCEL",
+      "path": "assets/mac-cancel.ogg",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/sound_assets_se_menu_cancel.bundle",
+      "sha256": "d7a1bf0ad5f326fb12347a66fcc57a7f2b93f74f892ad35161aa09823405f619"
+    }
+  ]
+}

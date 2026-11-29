@@ -39,3 +39,7 @@ Unofficial, noncommercial fan project, unaffiliated with Konami. Game names, car
 非官方、非商业爱好者项目，与科乐美无关联。游戏名称、卡片及素材归各自权利人所有，第三方内容遵循各自许可。
 
 </div>
+
+## Web 版
+
+[Web 版 README：功能、运行步骤与 Windows 说明](docs/web/README.md)

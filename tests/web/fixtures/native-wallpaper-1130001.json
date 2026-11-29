@@ -1,0 +1,650 @@
+{
+  "id": "1130001",
+  "name": "青眼亚白龙",
+  "description": "与“青眼白龙”一同创造新的传说的白龙。\n在战斗之路上不断突进，决斗便能日益精进。",
+  "image": "/appearance/wallpaper/1130001.png",
+  "rendering_kind": "native-ui-sprite-layers",
+  "background_supported": true,
+  "native_ui_layers": [
+    {
+      "game_object": "Front0001_2",
+      "enabled": true,
+      "active": true,
+      "active_in_hierarchy": true,
+      "hierarchy_order": [
+        0,
+        0
+      ],
+      "transform_chain": [
+        {
+          "game_object": "Front0001",
+          "active": true,
+          "transform_path_id": -4921918638263237285,
+          "source_asset_file": "CAB-81a0df47ddd5513cbcbaaed8e7bce974",
+          "sibling_index": 0,
+          "rect_transform": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -4077308033424846895
+            },
+            "m_LocalRotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 1.0
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [
+              {
+                "m_FileID": 0,
+                "m_PathID": 5536694297339105899
+              },
+              {
+                "m_FileID": 0,
+                "m_PathID": 8311977051342450042
+              }
+            ],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_AnchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "m_AnchorMax": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "m_AnchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "m_SizeDelta": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "m_Pivot": {
+              "x": 0.5,
+              "y": 0.5
+            }
+          }
+        },
+        {
+          "game_object": "Front0001_2",
+          "active": true,
+          "transform_path_id": 5536694297339105899,
+          "source_asset_file": "CAB-81a0df47ddd5513cbcbaaed8e7bce974",
+          "sibling_index": 0,
+          "rect_transform": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 6997727200167728787
+            },
+            "m_LocalRotation": {
+              "x": -0.0,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 1.0
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.5,
+              "y": 1.5,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": -4921918638263237285
+            },
+            "m_AnchorMin": {
+              "x": 1.0,
+              "y": 0.5
+            },
+            "m_AnchorMax": {
+              "x": 1.0,
+              "y": 0.5
+            },
+            "m_AnchoredPosition": {
+              "x": -630.0,
+              "y": 50.0
+            },
+            "m_SizeDelta": {
+              "x": 951.9998779296875,
+              "y": 1023.9999389648438
+            },
+            "m_Pivot": {
+              "x": 0.5,
+              "y": 0.5
+            }
+          }
+        }
+      ],
+      "native_sprite": {
+        "rect": [
+          952.0,
+          1024.0
+        ],
+        "texture_rect_offset": [
+          1.0761204957962036,
+          8.076120376586914
+        ],
+        "texture_rect": {
+          "x": 1.0761204957962036,
+          "y": 8.076120376586914,
+          "width": 950.9238891601562,
+          "height": 1004.8477783203125
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "packing_settings": 64,
+        "raw_size": [
+          951,
+          1005
+        ]
+      },
+      "native_image_type": 0,
+      "native_preserve_aspect": 0,
+      "native_show_alpha": {
+        "to": 1.0,
+        "source_path_id": -5909360580205146882,
+        "label": "Show",
+        "class_name": "TweenAlpha"
+      },
+      "image": "/appearance/wallpaper/1130001-layer-0.png",
+      "color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    },
+    {
+      "game_object": "Front0001_1",
+      "enabled": true,
+      "active": true,
+      "active_in_hierarchy": true,
+      "hierarchy_order": [
+        0,
+        1
+      ],
+      "transform_chain": [
+        {
+          "game_object": "Front0001",
+          "active": true,
+          "transform_path_id": -4921918638263237285,
+          "source_asset_file": "CAB-81a0df47ddd5513cbcbaaed8e7bce974",
+          "sibling_index": 0,
+          "rect_transform": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": -4077308033424846895
+            },
+            "m_LocalRotation": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 1.0
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [
+              {
+                "m_FileID": 0,
+                "m_PathID": 5536694297339105899
+              },
+              {
+                "m_FileID": 0,
+                "m_PathID": 8311977051342450042
+              }
+            ],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_AnchorMin": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "m_AnchorMax": {
+              "x": 1.0,
+              "y": 1.0
+            },
+            "m_AnchoredPosition": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "m_SizeDelta": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "m_Pivot": {
+              "x": 0.5,
+              "y": 0.5
+            }
+          }
+        },
+        {
+          "game_object": "Front0001_1",
+          "active": true,
+          "transform_path_id": 8311977051342450042,
+          "source_asset_file": "CAB-81a0df47ddd5513cbcbaaed8e7bce974",
+          "sibling_index": 1,
+          "rect_transform": {
+            "m_GameObject": {
+              "m_FileID": 0,
+              "m_PathID": 4684270831851458150
+            },
+            "m_LocalRotation": {
+              "x": -0.0,
+              "y": -0.0,
+              "z": -0.0,
+              "w": 1.0
+            },
+            "m_LocalPosition": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "m_LocalScale": {
+              "x": 1.0,
+              "y": 1.0,
+              "z": 1.0
+            },
+            "m_Children": [],
+            "m_Father": {
+              "m_FileID": 0,
+              "m_PathID": -4921918638263237285
+            },
+            "m_AnchorMin": {
+              "x": 1.0,
+              "y": 0.5
+            },
+            "m_AnchorMax": {
+              "x": 1.0,
+              "y": 0.5
+            },
+            "m_AnchoredPosition": {
+              "x": -170.0,
+              "y": 80.0
+            },
+            "m_SizeDelta": {
+              "x": 2047.9998779296875,
+              "y": 1304.0
+            },
+            "m_Pivot": {
+              "x": 0.5,
+              "y": 0.5
+            }
+          }
+        }
+      ],
+      "native_sprite": {
+        "rect": [
+          2048.0,
+          1304.0
+        ],
+        "texture_rect_offset": [
+          0.0,
+          2.0267510414123535
+        ],
+        "texture_rect": {
+          "x": 0.0,
+          "y": 2.0267510414123535,
+          "width": 2017.9732666015625,
+          "height": 1301.9732666015625
+        },
+        "pivot": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "packing_settings": 64,
+        "raw_size": [
+          2018,
+          1302
+        ]
+      },
+      "native_image_type": 0,
+      "native_preserve_aspect": 0,
+      "native_show_alpha": {
+        "to": 1.0,
+        "source_path_id": 8167505135435514085,
+        "label": "Show",
+        "class_name": "TweenAlpha"
+      },
+      "image": "/appearance/wallpaper/1130001-layer-1.png",
+      "color": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      }
+    }
+  ],
+  "native_reference_canvas": {
+    "reference_resolution": [
+      1920.0,
+      1080.0
+    ],
+    "match_width_or_height": 1.0,
+    "scale_mode": "scale-with-screen-size",
+    "screen_match_mode": "match-width-or-height",
+    "native_container_transform": {
+      "m_GameObject": {
+        "m_FileID": 0,
+        "m_PathID": 52
+      },
+      "m_LocalRotation": {
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 1.0
+      },
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      },
+      "m_Children": [],
+      "m_Father": {
+        "m_FileID": 0,
+        "m_PathID": 196
+      },
+      "m_AnchorMin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchorMax": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "m_AnchoredPosition": {
+        "x": 0.0,
+        "y": 0.0
+      },
+      "m_SizeDelta": {
+        "x": 1920.0,
+        "y": 1080.0
+      },
+      "m_Pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    "native_container_parent_chain": [
+      {
+        "game_object": "UI",
+        "active": true,
+        "transform": {
+          "m_GameObject": {
+            "m_FileID": 0,
+            "m_PathID": 18
+          },
+          "m_LocalRotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          },
+          "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "m_LocalScale": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "m_Children": [
+            {
+              "m_FileID": 0,
+              "m_PathID": 115
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 233
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 212
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 221
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 249
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 101
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 193
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 216
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 206
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 201
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 202
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 205
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 107
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 245
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 198
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 214
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 129
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 209
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 117
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 185
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 102
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 187
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 131
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 191
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 243
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 218
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 244
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 215
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 234
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 222
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 213
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 228
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 197
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 230
+            },
+            {
+              "m_FileID": 0,
+              "m_PathID": 192
+            }
+          ],
+          "m_Father": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_AnchorMin": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "m_AnchorMax": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "m_AnchoredPosition": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "m_SizeDelta": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "m_Pivot": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      },
+      {
+        "game_object": "Wallpaper",
+        "active": true,
+        "transform": {
+          "m_GameObject": {
+            "m_FileID": 0,
+            "m_PathID": 52
+          },
+          "m_LocalRotation": {
+            "x": -0.0,
+            "y": -0.0,
+            "z": -0.0,
+            "w": 1.0
+          },
+          "m_LocalPosition": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "m_LocalScale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "m_Children": [],
+          "m_Father": {
+            "m_FileID": 0,
+            "m_PathID": 196
+          },
+          "m_AnchorMin": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "m_AnchorMax": {
+            "x": 0.5,
+            "y": 0.5
+          },
+          "m_AnchoredPosition": {
+            "x": 0.0,
+            "y": 0.0
+          },
+          "m_SizeDelta": {
+            "x": 1920.0,
+            "y": 1080.0
+          },
+          "m_Pivot": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        }
+      }
+    ],
+    "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/scene_scenes_scenemain.bundle"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "encoding": "o200k_base",
+  "source": "clients/unity/Assets/Scripts/MDPro3/AI/PromptTokenCounter.cs",
+  "cases": [
+    {
+      "name": "empty",
+      "text": "",
+      "tokens": 0
+    },
+    {
+      "name": "english",
+      "text": "You are a strong Yu-Gi-Oh! duelist. Choose a legal action.",
+      "tokens": 18
+    },
+    {
+      "name": "contractions",
+      "text": "We're drawing cards; I'll activate it, but I won't summon. DON'T negate it's already resolving.",
+      "tokens": 19
+    },
+    {
+      "name": "chinese_effect",
+      "text": "①：自己场上有怪兽存在的场合才能发动。从自己的牌组把1只「青眼白龙」加入手卡。这个卡名的①②效果1回合各能使用1次。",
+      "tokens": 47
+    },
+    {
+      "name": "chinese_chain",
+      "text": "连锁2：对方发动「灰流丽」的效果；连锁1：我方支付代价，除外墓地的1张卡。",
+      "tokens": 34
+    },
+    {
+      "name": "mixed_json",
+      "text": "{\"state\":{\"turn\":2,\"phase\":\"Main1\",\"you\":0},\"choices\":[{\"index\":0,\"action\":\"发动\",\"effect_id\":1920001,\"card_id\":89631139}]}",
+      "tokens": 42
+    },
+    {
+      "name": "escaped_json",
+      "text": "{\"question\":\"请选择\\n卡片\",\"path\":\"a\\\\b\",\"name\":\"「青眼」\"}",
+      "tokens": 21
+    },
+    {
+      "name": "emoji",
+      "text": "🙂⚔️🃏👨‍👩‍👧‍👦🏳️‍🌈",
+      "tokens": 24
+    },
+    {
+      "name": "newlines",
+      "text": " \t\r\n\n  \r\n/ \t end   ",
+      "tokens": 7
+    },
+    {
+      "name": "symbols",
+      "text": "!!??/// <>[]{}() +=-- _ @#$%^&*\n",
+      "tokens": 15
+    },
+    {
+      "name": "numeric",
+      "text": "01234567890123456789 １２３４５６ Ⅳ 2.5 -8000",
+      "tokens": 23
+    },
+    {
+      "name": "unicode_scripts",
+      "text": "日本語のカード 효과를 발동합니다 Ελληνικά العربية עברית",
+      "tokens": 14
+    },
+    {
+      "name": "accent_combining",
+      "text": "café café NAÏVE naïve Ångström ä",
+      "tokens": 14
+    },
+    {
+      "name": "letter_case",
+      "text": "ABC Abc abc A Aaa BBB ccc 's 't 'RE 'VE 'll 'm 'd",
+      "tokens": 24
+    },
+    {
+      "name": "repeated_chinese",
+      "text": "从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。从牌组加入手卡并特殊召唤。",
+      "tokens": 1101
+    },
+    {
+      "name": "repeated_ascii",
+      "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "tokens": 600
+    },
+    {
+      "name": "unicode_space",
+      "text": "     word　",
+      "tokens": 8
+    },
+    {
+      "name": "nel",
+      "text": "ab",
+      "tokens": 4
+    },
+    {
+      "name": "bom",
+      "text": "a﻿b",
+      "tokens": 3
+    },
+    {
+      "name": "casefold_contractions",
+      "text": "I'M WE'RE Don't it'ſ",
+      "tokens": 9
+    },
+    {
+      "name": "deseret",
+      "text": "𐐀𐐨",
+      "tokens": 8
+    },
+    {
+      "name": "cjk_extension",
+      "text": "𠀀𠀁",
+      "tokens": 6
+    }
+  ],
+  "source_sha256": "d40af566b401077a9f2dfdc6be24ea8a617b9d153cc78cb9d2e8a4ecc87a8f49",
+  "ranks_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d"
+}

@@ -1,0 +1,1749 @@
+{
+  "source": "Captured with NativeBoardStateTests.record_native() from shipping ocgcore. Stages store only newly received events and compress concealed piles to their counts; card descriptions and prompt UI metadata are omitted.",
+  "scenario_lua": "Debug.AddCard(14558127,0,0,LOCATION_HAND,0,POS_FACEDOWN)\nDebug.AddCard(48800175,0,0,LOCATION_HAND,1,POS_FACEDOWN)\nDebug.AddCard(46986414,0,0,LOCATION_HAND,2,POS_FACEDOWN)\nDebug.AddCard(48800175,0,0,LOCATION_HAND,3,POS_FACEDOWN)\nDebug.AddCard(8240199,0,0,LOCATION_HAND,4,POS_FACEDOWN)\nfor i=0,2 do Debug.AddCard(38517737,0,0,LOCATION_DECK,i,POS_FACEDOWN) end\n",
+  "scenario": "Summon Sage, activate the right Melody copy, discard Dark Magician, search Blue-Eyes and Alternative, reveal Blue-Eyes, then special summon Alternative to monster slot 1.",
+  "wire": [
+    {
+      "kind": 50,
+      "payload": "47bc7d000002040a0004000100000000"
+    },
+    {
+      "kind": 50,
+      "payload": "afa1e8020002030a0008000500000000"
+    },
+    {
+      "kind": 70,
+      "payload": "afa1e802000800050008000000000001"
+    },
+    {
+      "kind": 50,
+      "payload": "aef4cc020002020a0010000580400000"
+    },
+    {
+      "kind": 71,
+      "payload": "01"
+    },
+    {
+      "kind": 72,
+      "payload": "01"
+    },
+    {
+      "kind": 50,
+      "payload": "a3a9570500010c0a0002020a40000000"
+    },
+    {
+      "kind": 50,
+      "payload": "e9bb4b0200010b0a0002030a40000000"
+    },
+    {
+      "kind": 33,
+      "payload": "0004a3a95705e9bb4b02af23de00afa1e802"
+    },
+    {
+      "kind": 73,
+      "payload": "01"
+    },
+    {
+      "kind": 50,
+      "payload": "afa1e802000800050010010500040000"
+    },
+    {
+      "kind": 74,
+      "payload": ""
+    },
+    {
+      "kind": 33,
+      "payload": "0004af23de00e9bb4b02a3a95705afa1e802"
+    },
+    {
+      "kind": 50,
+      "payload": "e9bb4b020002010a0004010100080000"
+    }
+  ],
+  "stages": [
+    {
+      "label": "initial",
+      "state": {
+        "id": "native-melody-summon",
+        "revision": 1,
+        "status": "playing",
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "initial_lp": [
+          8000,
+          8000
+        ],
+        "turn_player": "player",
+        "players": [
+          {
+            "id": "A",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 13
+              },
+              "hand": [
+                {
+                  "sequence": 0,
+                  "location": 2,
+                  "player": 0,
+                  "code": 14558127,
+                  "type": 4129,
+                  "level": 3,
+                  "attribute": 4,
+                  "race": 16,
+                  "atk": 0,
+                  "def": 1800,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 2,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 2,
+                  "player": 0,
+                  "code": 46986414,
+                  "type": 17,
+                  "level": 7,
+                  "attribute": 32,
+                  "race": 2,
+                  "atk": 2500,
+                  "def": 2100,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 2,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 4,
+                  "location": 2,
+                  "player": 0,
+                  "code": 8240199,
+                  "type": 4129,
+                  "level": 1,
+                  "attribute": 16,
+                  "race": 2,
+                  "atk": 0,
+                  "def": 1500,
+                  "position": 10
+                }
+              ],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          },
+          {
+            "id": "B",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 10
+              },
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "events": [
+          {
+            "id": 1,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 1
+          },
+          {
+            "id": 2,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 2
+          },
+          {
+            "id": 3,
+            "type": "phase",
+            "player": 0,
+            "phase_code": 4
+          }
+        ],
+        "chains": [],
+        "target_refs": [],
+        "attached_effects": []
+      }
+    },
+    {
+      "label": "sage-zone",
+      "state": {
+        "id": "native-melody-summon",
+        "revision": 3,
+        "status": "playing",
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "initial_lp": [
+          8000,
+          8000
+        ],
+        "turn_player": "player",
+        "players": [
+          {
+            "id": "A",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 13
+              },
+              "hand": [
+                {
+                  "sequence": 0,
+                  "location": 2,
+                  "player": 0,
+                  "code": 14558127,
+                  "type": 4129,
+                  "level": 3,
+                  "attribute": 4,
+                  "race": 16,
+                  "atk": 0,
+                  "def": 1800,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 2,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 2,
+                  "player": 0,
+                  "code": 46986414,
+                  "type": 17,
+                  "level": 7,
+                  "attribute": 32,
+                  "race": 2,
+                  "atk": 2500,
+                  "def": 2100,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 2,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 10
+                }
+              ],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 8240199,
+                  "type": 4129,
+                  "level": 1,
+                  "attribute": 16,
+                  "race": 2,
+                  "atk": 0,
+                  "def": 1500,
+                  "position": 1
+                }
+              ],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          },
+          {
+            "id": "B",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 10
+              },
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "events": [
+          {
+            "id": 4,
+            "type": "move",
+            "from": {
+              "player": 0,
+              "location": 2,
+              "sequence": 4
+            },
+            "to": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "from_position": 10,
+            "to_position": 1,
+            "from_overlay": false,
+            "to_overlay": false,
+            "reason": 0,
+            "card": {
+              "code": 8240199,
+              "type": 4129,
+              "atk": 0,
+              "def": 1500,
+              "level": 1,
+              "race": 2,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 0,
+              "position": 1
+            }
+          },
+          {
+            "id": 5,
+            "type": "summon",
+            "player": 0,
+            "position": 1,
+            "kind": "normal",
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            },
+            "card": {
+              "code": 8240199,
+              "type": 4129,
+              "atk": 0,
+              "def": 1500,
+              "level": 1,
+              "race": 2,
+              "attribute": 16,
+              "position": 1,
+              "player": 0,
+              "location": 4,
+              "sequence": 0
+            }
+          }
+        ],
+        "chains": [],
+        "target_refs": [],
+        "attached_effects": []
+      }
+    },
+    {
+      "label": "select-spell-zone",
+      "state": {
+        "id": "native-melody-summon",
+        "revision": 5,
+        "status": "playing",
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "initial_lp": [
+          8000,
+          8000
+        ],
+        "turn_player": "player",
+        "players": [
+          {
+            "id": "A",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 13
+              },
+              "hand": [
+                {
+                  "sequence": 0,
+                  "location": 2,
+                  "player": 0,
+                  "code": 14558127,
+                  "type": 4129,
+                  "level": 3,
+                  "attribute": 4,
+                  "race": 16,
+                  "atk": 0,
+                  "def": 1800,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 2,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 2,
+                  "player": 0,
+                  "code": 46986414,
+                  "type": 17,
+                  "level": 7,
+                  "attribute": 32,
+                  "race": 2,
+                  "atk": 2500,
+                  "def": 2100,
+                  "position": 10
+                }
+              ],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 8240199,
+                  "type": 4129,
+                  "level": 1,
+                  "attribute": 16,
+                  "race": 2,
+                  "atk": 0,
+                  "def": 1500,
+                  "position": 1
+                }
+              ],
+              "spell": [
+                {
+                  "sequence": 0,
+                  "location": 8,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 5
+                }
+              ],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          },
+          {
+            "id": "B",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 10
+              },
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "events": [
+          {
+            "id": 6,
+            "type": "move",
+            "from": {
+              "player": 0,
+              "location": 2,
+              "sequence": 3
+            },
+            "to": {
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "from_position": 10,
+            "to_position": 5,
+            "from_overlay": false,
+            "to_overlay": false,
+            "reason": 0,
+            "card": {
+              "code": 48800175,
+              "type": 2,
+              "atk": 0,
+              "def": 0,
+              "level": 0,
+              "race": 0,
+              "attribute": 0,
+              "player": 0,
+              "location": 8,
+              "sequence": 0,
+              "position": 5
+            }
+          },
+          {
+            "id": 7,
+            "type": "chain",
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "chained": false,
+            "card": {
+              "code": 48800175,
+              "type": 2,
+              "atk": 0,
+              "def": 0,
+              "level": 0,
+              "race": 0,
+              "attribute": 0,
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "controller": 0,
+            "chain_count": 1
+          }
+        ],
+        "chains": [
+          {
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "chained": false,
+            "card": {
+              "code": 48800175,
+              "type": 2,
+              "atk": 0,
+              "def": 0,
+              "level": 0,
+              "race": 0,
+              "attribute": 0,
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "controller": 0,
+            "chain_count": 1
+          }
+        ],
+        "target_refs": [],
+        "attached_effects": []
+      }
+    },
+    {
+      "label": "discard-cost",
+      "state": {
+        "id": "native-melody-summon",
+        "revision": 6,
+        "status": "playing",
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "initial_lp": [
+          8000,
+          8000
+        ],
+        "turn_player": "player",
+        "players": [
+          {
+            "id": "A",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 13
+              },
+              "hand": [
+                {
+                  "sequence": 0,
+                  "location": 2,
+                  "player": 0,
+                  "code": 14558127,
+                  "type": 4129,
+                  "level": 3,
+                  "attribute": 4,
+                  "race": 16,
+                  "atk": 0,
+                  "def": 1800,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 2,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 10
+                }
+              ],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 8240199,
+                  "type": 4129,
+                  "level": 1,
+                  "attribute": 16,
+                  "race": 2,
+                  "atk": 0,
+                  "def": 1500,
+                  "position": 1
+                }
+              ],
+              "spell": [
+                {
+                  "sequence": 0,
+                  "location": 8,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 5
+                }
+              ],
+              "grave": [
+                {
+                  "sequence": 0,
+                  "location": 16,
+                  "player": 0,
+                  "code": 46986414,
+                  "type": 17,
+                  "level": 7,
+                  "attribute": 32,
+                  "race": 2,
+                  "atk": 2500,
+                  "def": 2100,
+                  "position": 5
+                }
+              ],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          },
+          {
+            "id": "B",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 10
+              },
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "events": [
+          {
+            "id": 8,
+            "type": "move",
+            "from": {
+              "player": 0,
+              "location": 2,
+              "sequence": 2
+            },
+            "to": {
+              "player": 0,
+              "location": 16,
+              "sequence": 0
+            },
+            "from_position": 10,
+            "to_position": 5,
+            "from_overlay": false,
+            "to_overlay": false,
+            "reason": 16512,
+            "card": {
+              "code": 46986414,
+              "type": 17,
+              "atk": 2500,
+              "def": 2100,
+              "level": 7,
+              "race": 2,
+              "attribute": 32,
+              "player": 0,
+              "location": 16,
+              "sequence": 0,
+              "position": 5
+            }
+          },
+          {
+            "id": 9,
+            "type": "chain_chained",
+            "native_message": 71,
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "card": {
+              "code": 48800175,
+              "type": 2,
+              "atk": 0,
+              "def": 0,
+              "level": 0,
+              "race": 0,
+              "attribute": 0,
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "controller": 0
+          }
+        ],
+        "chains": [
+          {
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "chained": true,
+            "card": {
+              "code": 48800175,
+              "type": 2,
+              "atk": 0,
+              "def": 0,
+              "level": 0,
+              "race": 0,
+              "attribute": 0,
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "controller": 0,
+            "chain_count": 1
+          }
+        ],
+        "target_refs": [],
+        "attached_effects": []
+      }
+    },
+    {
+      "label": "pass-chain",
+      "state": {
+        "id": "native-melody-summon",
+        "revision": 7,
+        "status": "playing",
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "initial_lp": [
+          8000,
+          8000
+        ],
+        "turn_player": "player",
+        "players": [
+          {
+            "id": "A",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 13
+              },
+              "hand": [
+                {
+                  "sequence": 0,
+                  "location": 2,
+                  "player": 0,
+                  "code": 14558127,
+                  "type": 4129,
+                  "level": 3,
+                  "attribute": 4,
+                  "race": 16,
+                  "atk": 0,
+                  "def": 1800,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 2,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 10
+                }
+              ],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 8240199,
+                  "type": 4129,
+                  "level": 1,
+                  "attribute": 16,
+                  "race": 2,
+                  "atk": 0,
+                  "def": 1500,
+                  "position": 1
+                }
+              ],
+              "spell": [
+                {
+                  "sequence": 0,
+                  "location": 8,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 5
+                }
+              ],
+              "grave": [
+                {
+                  "sequence": 0,
+                  "location": 16,
+                  "player": 0,
+                  "code": 46986414,
+                  "type": 17,
+                  "level": 7,
+                  "attribute": 32,
+                  "race": 2,
+                  "atk": 2500,
+                  "def": 2100,
+                  "position": 5
+                }
+              ],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          },
+          {
+            "id": "B",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 10
+              },
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "events": [
+          {
+            "id": 10,
+            "type": "chain_resolving",
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "native_message": 72,
+            "card": {
+              "code": 48800175,
+              "type": 2,
+              "atk": 0,
+              "def": 0,
+              "level": 0,
+              "race": 0,
+              "attribute": 0,
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "chain_count": 1,
+            "links": [
+              {
+                "number": 1,
+                "controller": 0,
+                "at": {
+                  "player": 0,
+                  "location": 8,
+                  "sequence": 0
+                },
+                "card": {
+                  "code": 48800175,
+                  "type": 2,
+                  "atk": 0,
+                  "def": 0,
+                  "level": 0,
+                  "race": 0,
+                  "attribute": 0,
+                  "player": 0,
+                  "location": 8,
+                  "sequence": 0
+                }
+              }
+            ],
+            "activation_negated": false,
+            "disabled_in_chain": false,
+            "card_changed": false,
+            "effect_disabled": false,
+            "resolving_negation": false,
+            "negated": false
+          }
+        ],
+        "chains": [
+          {
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "chained": true,
+            "card": {
+              "code": 48800175,
+              "type": 2,
+              "atk": 0,
+              "def": 0,
+              "level": 0,
+              "race": 0,
+              "attribute": 0,
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "controller": 0,
+            "chain_count": 1,
+            "resolving": true
+          }
+        ],
+        "target_refs": [],
+        "attached_effects": []
+      }
+    },
+    {
+      "label": "search-shuffle",
+      "state": {
+        "id": "native-melody-summon",
+        "revision": 8,
+        "status": "playing",
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "initial_lp": [
+          8000,
+          8000
+        ],
+        "turn_player": "player",
+        "players": [
+          {
+            "id": "A",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 11
+              },
+              "hand": [
+                {
+                  "sequence": 0,
+                  "location": 2,
+                  "player": 0,
+                  "code": 89631139,
+                  "type": 17,
+                  "level": 8,
+                  "attribute": 16,
+                  "race": 8192,
+                  "atk": 3000,
+                  "def": 2500,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 2,
+                  "player": 0,
+                  "code": 38517737,
+                  "type": 33554465,
+                  "level": 8,
+                  "attribute": 16,
+                  "race": 8192,
+                  "atk": 3000,
+                  "def": 2500,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 2,
+                  "player": 0,
+                  "code": 14558127,
+                  "type": 4129,
+                  "level": 3,
+                  "attribute": 4,
+                  "race": 16,
+                  "atk": 0,
+                  "def": 1800,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 2,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 10
+                }
+              ],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 8240199,
+                  "type": 4129,
+                  "level": 1,
+                  "attribute": 16,
+                  "race": 2,
+                  "atk": 0,
+                  "def": 1500,
+                  "position": 1
+                }
+              ],
+              "spell": [],
+              "grave": [
+                {
+                  "sequence": 0,
+                  "location": 16,
+                  "player": 0,
+                  "code": 46986414,
+                  "type": 17,
+                  "level": 7,
+                  "attribute": 32,
+                  "race": 2,
+                  "atk": 2500,
+                  "def": 2100,
+                  "position": 5
+                },
+                {
+                  "sequence": 1,
+                  "location": 16,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 5
+                }
+              ],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          },
+          {
+            "id": "B",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 10
+              },
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "events": [
+          {
+            "id": 11,
+            "type": "move",
+            "from": {
+              "player": 0,
+              "location": 1,
+              "sequence": 12
+            },
+            "to": {
+              "player": 0,
+              "location": 2,
+              "sequence": 2
+            },
+            "from_position": 10,
+            "to_position": 10,
+            "from_overlay": false,
+            "to_overlay": false,
+            "reason": 64,
+            "card": {
+              "code": 89631139,
+              "player": 0,
+              "location": 2,
+              "sequence": 2,
+              "position": 10
+            }
+          },
+          {
+            "id": 12,
+            "type": "move",
+            "from": {
+              "player": 0,
+              "location": 1,
+              "sequence": 11
+            },
+            "to": {
+              "player": 0,
+              "location": 2,
+              "sequence": 3
+            },
+            "from_position": 10,
+            "to_position": 10,
+            "from_overlay": false,
+            "to_overlay": false,
+            "reason": 64,
+            "card": {
+              "code": 38517737,
+              "player": 0,
+              "location": 2,
+              "sequence": 3,
+              "position": 10
+            }
+          },
+          {
+            "id": 13,
+            "type": "confirm",
+            "native_message": 31,
+            "player": 1,
+            "count": 2,
+            "cards": [],
+            "list_only": false,
+            "title": "确认卡片：2张。"
+          },
+          {
+            "id": 14,
+            "type": "shuffle_hand",
+            "native_message": 33,
+            "player": 0,
+            "count": 4,
+            "cards": [
+              {
+                "code": 89631139,
+                "player": 0,
+                "location": 2,
+                "sequence": 0,
+                "position": 1
+              },
+              {
+                "code": 38517737,
+                "player": 0,
+                "location": 2,
+                "sequence": 1,
+                "position": 1
+              },
+              {
+                "code": 14558127,
+                "player": 0,
+                "location": 2,
+                "sequence": 2,
+                "position": 1
+              },
+              {
+                "code": 48800175,
+                "player": 0,
+                "location": 2,
+                "sequence": 3,
+                "position": 1
+              }
+            ]
+          },
+          {
+            "id": 15,
+            "type": "shuffle_deck",
+            "native_message": 32,
+            "player": 0
+          },
+          {
+            "id": 16,
+            "type": "chain_solved",
+            "number": 1,
+            "at": {
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "native_message": 73,
+            "card": {
+              "code": 48800175,
+              "type": 2,
+              "atk": 0,
+              "def": 0,
+              "level": 0,
+              "race": 0,
+              "attribute": 0,
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "chain_count": 1
+          },
+          {
+            "id": 17,
+            "type": "move",
+            "from": {
+              "player": 0,
+              "location": 8,
+              "sequence": 0
+            },
+            "to": {
+              "player": 0,
+              "location": 16,
+              "sequence": 1
+            },
+            "from_position": 5,
+            "to_position": 5,
+            "from_overlay": false,
+            "to_overlay": false,
+            "reason": 1024,
+            "card": {
+              "code": 48800175,
+              "type": 2,
+              "atk": 0,
+              "def": 0,
+              "level": 0,
+              "race": 0,
+              "attribute": 0,
+              "player": 0,
+              "location": 16,
+              "sequence": 1,
+              "position": 5
+            }
+          },
+          {
+            "id": 18,
+            "type": "chain_end"
+          }
+        ],
+        "chains": [],
+        "target_refs": [],
+        "attached_effects": []
+      }
+    },
+    {
+      "label": "reveal-blue-eyes",
+      "state": {
+        "id": "native-melody-summon",
+        "revision": 10,
+        "status": "playing",
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "initial_lp": [
+          8000,
+          8000
+        ],
+        "turn_player": "player",
+        "players": [
+          {
+            "id": "A",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 11
+              },
+              "hand": [
+                {
+                  "sequence": 0,
+                  "location": 2,
+                  "player": 0,
+                  "code": 14558127,
+                  "type": 4129,
+                  "level": 3,
+                  "attribute": 4,
+                  "race": 16,
+                  "atk": 0,
+                  "def": 1800,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 2,
+                  "player": 0,
+                  "code": 38517737,
+                  "type": 33554465,
+                  "level": 8,
+                  "attribute": 16,
+                  "race": 8192,
+                  "atk": 3000,
+                  "def": 2500,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 2,
+                  "player": 0,
+                  "code": 89631139,
+                  "type": 17,
+                  "level": 8,
+                  "attribute": 16,
+                  "race": 8192,
+                  "atk": 3000,
+                  "def": 2500,
+                  "position": 10
+                },
+                {
+                  "sequence": 3,
+                  "location": 2,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 10
+                }
+              ],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 8240199,
+                  "type": 4129,
+                  "level": 1,
+                  "attribute": 16,
+                  "race": 2,
+                  "atk": 0,
+                  "def": 1500,
+                  "position": 1
+                }
+              ],
+              "spell": [],
+              "grave": [
+                {
+                  "sequence": 0,
+                  "location": 16,
+                  "player": 0,
+                  "code": 46986414,
+                  "type": 17,
+                  "level": 7,
+                  "attribute": 32,
+                  "race": 2,
+                  "atk": 2500,
+                  "def": 2100,
+                  "position": 5
+                },
+                {
+                  "sequence": 1,
+                  "location": 16,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 5
+                }
+              ],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          },
+          {
+            "id": "B",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 10
+              },
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "events": [
+          {
+            "id": 19,
+            "type": "confirm",
+            "native_message": 31,
+            "player": 1,
+            "count": 1,
+            "cards": [],
+            "list_only": false,
+            "title": "确认卡片：1张。"
+          },
+          {
+            "id": 20,
+            "type": "shuffle_hand",
+            "native_message": 33,
+            "player": 0,
+            "count": 4,
+            "cards": [
+              {
+                "code": 14558127,
+                "player": 0,
+                "location": 2,
+                "sequence": 0,
+                "position": 1
+              },
+              {
+                "code": 38517737,
+                "player": 0,
+                "location": 2,
+                "sequence": 1,
+                "position": 1
+              },
+              {
+                "code": 89631139,
+                "player": 0,
+                "location": 2,
+                "sequence": 2,
+                "position": 1
+              },
+              {
+                "code": 48800175,
+                "player": 0,
+                "location": 2,
+                "sequence": 3,
+                "position": 1
+              }
+            ]
+          }
+        ],
+        "chains": [],
+        "target_refs": [],
+        "attached_effects": []
+      }
+    },
+    {
+      "label": "summon-position",
+      "state": {
+        "id": "native-melody-summon",
+        "revision": 12,
+        "status": "playing",
+        "turn": 1,
+        "phase": "主要阶段 1",
+        "phase_code": 4,
+        "initial_lp": [
+          8000,
+          8000
+        ],
+        "turn_player": "player",
+        "players": [
+          {
+            "id": "A",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 11
+              },
+              "hand": [
+                {
+                  "sequence": 0,
+                  "location": 2,
+                  "player": 0,
+                  "code": 14558127,
+                  "type": 4129,
+                  "level": 3,
+                  "attribute": 4,
+                  "race": 16,
+                  "atk": 0,
+                  "def": 1800,
+                  "position": 10
+                },
+                {
+                  "sequence": 1,
+                  "location": 2,
+                  "player": 0,
+                  "code": 89631139,
+                  "type": 17,
+                  "level": 8,
+                  "attribute": 16,
+                  "race": 8192,
+                  "atk": 3000,
+                  "def": 2500,
+                  "position": 10
+                },
+                {
+                  "sequence": 2,
+                  "location": 2,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 10
+                }
+              ],
+              "monster": [
+                {
+                  "sequence": 0,
+                  "location": 4,
+                  "player": 0,
+                  "code": 8240199,
+                  "type": 4129,
+                  "level": 1,
+                  "attribute": 16,
+                  "race": 2,
+                  "atk": 0,
+                  "def": 1500,
+                  "position": 1
+                },
+                {
+                  "sequence": 1,
+                  "location": 4,
+                  "player": 0,
+                  "code": 38517737,
+                  "type": 33554465,
+                  "level": 8,
+                  "attribute": 16,
+                  "race": 8192,
+                  "atk": 3000,
+                  "def": 2500,
+                  "position": 1
+                }
+              ],
+              "spell": [],
+              "grave": [
+                {
+                  "sequence": 0,
+                  "location": 16,
+                  "player": 0,
+                  "code": 46986414,
+                  "type": 17,
+                  "level": 7,
+                  "attribute": 32,
+                  "race": 2,
+                  "atk": 2500,
+                  "def": 2100,
+                  "position": 5
+                },
+                {
+                  "sequence": 1,
+                  "location": 16,
+                  "player": 0,
+                  "code": 48800175,
+                  "type": 2,
+                  "level": 0,
+                  "attribute": 0,
+                  "race": 0,
+                  "atk": 0,
+                  "def": 0,
+                  "position": 5
+                }
+              ],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          },
+          {
+            "id": "B",
+            "lp": 8000,
+            "zones": {
+              "deck": {
+                "count": 10
+              },
+              "hand": [],
+              "monster": [],
+              "spell": [],
+              "grave": [],
+              "banished": [],
+              "extra": {
+                "count": 0
+              }
+            }
+          }
+        ],
+        "board": {
+          "viewer_side": 0
+        },
+        "events": [
+          {
+            "id": 21,
+            "type": "move",
+            "from": {
+              "player": 0,
+              "location": 2,
+              "sequence": 1
+            },
+            "to": {
+              "player": 0,
+              "location": 4,
+              "sequence": 1
+            },
+            "from_position": 10,
+            "to_position": 1,
+            "from_overlay": false,
+            "to_overlay": false,
+            "reason": 2048,
+            "card": {
+              "code": 38517737,
+              "type": 33554465,
+              "atk": 3000,
+              "def": 2500,
+              "level": 8,
+              "race": 8192,
+              "attribute": 16,
+              "player": 0,
+              "location": 4,
+              "sequence": 1,
+              "position": 1
+            }
+          },
+          {
+            "id": 22,
+            "type": "summon",
+            "player": 0,
+            "position": 1,
+            "kind": "special",
+            "at": {
+              "player": 0,
+              "location": 4,
+              "sequence": 1
+            },
+            "card": {
+              "code": 38517737,
+              "type": 33554465,
+              "atk": 3000,
+              "def": 2500,
+              "level": 8,
+              "race": 8192,
+              "attribute": 16,
+              "position": 1,
+              "player": 0,
+              "location": 4,
+              "sequence": 1
+            }
+          }
+        ],
+        "chains": [],
+        "target_refs": [],
+        "attached_effects": []
+      }
+    }
+  ]
+}

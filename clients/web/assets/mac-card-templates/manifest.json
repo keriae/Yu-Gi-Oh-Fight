@@ -1,0 +1,995 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "name": "unknownCard",
+      "object_name": "UnknownCard",
+      "path": "assets/mac-card-templates/unknownCard.png",
+      "width": 128,
+      "height": 256,
+      "sha256": "a2629e9427d4655f83b0b78dd85cdfb687163dcd6c61afadb9c10a809a49c488",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardBackDefault",
+      "object_name": "DefaultProtector",
+      "path": "assets/mac-card-templates/cardBackDefault.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "5b535fb7966f09d67b8ad327eefeb3a6e260209ac41cb946cd09883521b1dde8",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameNormal",
+      "object_name": "card_frame00",
+      "path": "assets/mac-card-templates/cardFrameNormal.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "184b04b03fa5d6ceaab15efea0663033eeafbaf648eccbcdfb3172f1036e3d23",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameEffect",
+      "object_name": "card_frame01",
+      "path": "assets/mac-card-templates/cardFrameEffect.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "2ae25c8df27d92e738f7d7e3535f84a7d3e75bcec6daed0d7874157141a822c6",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameRitual",
+      "object_name": "card_frame02",
+      "path": "assets/mac-card-templates/cardFrameRitual.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "bea53a40cbaaba2701f2ebfe76708b3b973b35fa3338c5f58e8b4fb29290cfc5",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameFusion",
+      "object_name": "card_frame03",
+      "path": "assets/mac-card-templates/cardFrameFusion.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "d0bc686b41f83234190c8274b701c92af1dbd09e48297961ee3d46082cd12d4c",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameObelisk",
+      "object_name": "card_frame04",
+      "path": "assets/mac-card-templates/cardFrameObelisk.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "e401b360a81262965678cdfc6cdef6a1d209fcc29e8b399cc4476874bb79f364",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameOsiris",
+      "object_name": "card_frame05",
+      "path": "assets/mac-card-templates/cardFrameOsiris.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "6eb151d52e8ac01be1f48a2f0bfdb72bd8e2f6e565d511708021fca9176652a5",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameRa",
+      "object_name": "card_frame06",
+      "path": "assets/mac-card-templates/cardFrameRa.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "9a0399c0385ead2880261baaf6f12d841aaaacfe12aa92355eb0a9ed4630acd8",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameRaviel",
+      "object_name": "card_frame20",
+      "path": "assets/mac-card-templates/cardFrameRaviel.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "b63da38929a0763ab5c546d10fb3281400be9241a76118cb018b522e97a94132",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameUria",
+      "object_name": "card_frame21",
+      "path": "assets/mac-card-templates/cardFrameUria.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "5e21e78e08c257353c3f42343c71144c8e059cb5567e6dd33f7a752cc64837e5",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameHamon",
+      "object_name": "card_frame22",
+      "path": "assets/mac-card-templates/cardFrameHamon.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "ebdf4b1b3973e15c23cb6b7157a3c567ca87a624f3b066438057b44d4ecd69c9",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameSpell",
+      "object_name": "card_frame07",
+      "path": "assets/mac-card-templates/cardFrameSpell.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "3c7546f232346aca7cfc348da5ba7cfffb9ff201c28eae81cd3ed28d5f1a8adb",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameTrap",
+      "object_name": "card_frame08",
+      "path": "assets/mac-card-templates/cardFrameTrap.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "20995838c0b30c9fa6b2912234ac56145c02b766844a345d9937be1bd535e8ec",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameToken",
+      "object_name": "card_frame09",
+      "path": "assets/mac-card-templates/cardFrameToken.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "f3e5987f482b5e5f587cc92305b856655290d493fbf0c107ac65ecbf6ad838a9",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameSynchro",
+      "object_name": "card_frame10",
+      "path": "assets/mac-card-templates/cardFrameSynchro.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "601b76ec7df1e81a9c1d0ebde7f0acd48c0e01fcbad4e9d54d2015bbd9b86925",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameDarkSynchro",
+      "object_name": "card_frame11",
+      "path": "assets/mac-card-templates/cardFrameDarkSynchro.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "a14d4637a203850dd2a62278e72e1710005f806f2c15211443debe4ab68bc3ea",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameXyz",
+      "object_name": "card_frame12",
+      "path": "assets/mac-card-templates/cardFrameXyz.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "b80c45835ac59d3e5f26afb05e4eb8c1ae96973e140c270a7477b96d2896c840",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumNormal",
+      "object_name": "card_frame13",
+      "path": "assets/mac-card-templates/cardFramePendulumNormal.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "f7f05c6a1ffbaca69ccc5f19a0057c79d88afade238fdb3855db33376bc0f124",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumEffect",
+      "object_name": "card_frame14",
+      "path": "assets/mac-card-templates/cardFramePendulumEffect.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "6f0890bfea2384082770473dd8c2ebfa106bf6807c416bc83c6a9b099479d77b",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumXyz",
+      "object_name": "card_frame15",
+      "path": "assets/mac-card-templates/cardFramePendulumXyz.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "bbf2e1a00f4e0c98cf596b2d92e816f84f31b193bd885ef61bd677097c21d0f2",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumSynchro",
+      "object_name": "card_frame16",
+      "path": "assets/mac-card-templates/cardFramePendulumSynchro.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "47012d743a8f185e55433583c803ba7d8846a5aa8190a831630cf4b4f70a8899",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumFusion",
+      "object_name": "card_frame17",
+      "path": "assets/mac-card-templates/cardFramePendulumFusion.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "69b3a67e5d4680da52946478c13cc60d4a9bfc9a8c5cc9b7edaa8ed85bcd38d4",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameLink",
+      "object_name": "card_frame18",
+      "path": "assets/mac-card-templates/cardFrameLink.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "f1ea2e2494fb818e7f611a70157c2996e36af98f84c27335ca92012960872e1e",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumRitual",
+      "object_name": "card_frame19",
+      "path": "assets/mac-card-templates/cardFramePendulumRitual.png",
+      "width": 480,
+      "height": 700,
+      "sha256": "c8f8cf1c5b7568f4b1daf2507a3da54ed405b2f92c3ea4aea14e57678a6eb2fb",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameNormalOF",
+      "object_name": "card_frame00",
+      "path": "assets/mac-card-templates/cardFrameNormalOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "78088153ed01e416f6e3b61c20a04cfeea1c93071cfac3b5d8ec1d9759fe15bc",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameEffectOF",
+      "object_name": "card_frame01",
+      "path": "assets/mac-card-templates/cardFrameEffectOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "c5f5bdc37a9561b6e12c0f8f3e4a7689203b12c1a900e33323fd0acaadf43bd5",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameRitualOF",
+      "object_name": "card_frame02",
+      "path": "assets/mac-card-templates/cardFrameRitualOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "9a743178e1a2a511221b8510139877f47bc550577fd872b4c2dbd56c0d80f18d",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameFusionOF",
+      "object_name": "card_frame03",
+      "path": "assets/mac-card-templates/cardFrameFusionOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "188a7b000e32e1655b2f4a36a3415aee24b13df100143e6041a566b5887b7ac7",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameObeliskOF",
+      "object_name": "card_frame04",
+      "path": "assets/mac-card-templates/cardFrameObeliskOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "7216b2e6d879a428645c959d62cf22c73747004bdf1fe19c5b7744997b5363de",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameOsirisOF",
+      "object_name": "card_frame05",
+      "path": "assets/mac-card-templates/cardFrameOsirisOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "25fdd020c9c1b3e46f01fcad64a36f8e80e9f1ba54db850e5066c86ce481230c",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameRaOF",
+      "object_name": "card_frame06",
+      "path": "assets/mac-card-templates/cardFrameRaOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "8a6513565baa0bc7581c94aeb2f8196dbbd60512e8a1cd2815f5b19660365306",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameRavielOF",
+      "object_name": "card_frame20",
+      "path": "assets/mac-card-templates/cardFrameRavielOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "adb50196cfa4af0c9d7ff5d34c4c722db897f9079831a995c525f7f525ff3159",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameUriaOF",
+      "object_name": "card_frame21",
+      "path": "assets/mac-card-templates/cardFrameUriaOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "4a197f7c2a629bc0080d23e76ca89974da5f6f4a8ec5ad72e883f617fc6e67aa",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameHamonOF",
+      "object_name": "card_frame22",
+      "path": "assets/mac-card-templates/cardFrameHamonOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "841d6f3afa17fb18cf6be17461a81076f156cbbdc423468505cc23d7eeb1066c",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameSpellOF",
+      "object_name": "card_frame07",
+      "path": "assets/mac-card-templates/cardFrameSpellOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "4c5d9440973a23dc20f393e7adac0bc184882593d267a50669cc8ecb3aafe5cb",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameTrapOF",
+      "object_name": "card_frame08",
+      "path": "assets/mac-card-templates/cardFrameTrapOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "0197d5c3c63551e65d0f2203a500b8035fde80b41ad8566937f9f9bf88a6d545",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameTokenOF",
+      "object_name": "card_frame09",
+      "path": "assets/mac-card-templates/cardFrameTokenOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "3c1c4e4a9cff1c0a581efa7c0e78920a8970c591b389658e032e8b90098e0790",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameSynchroOF",
+      "object_name": "card_frame10",
+      "path": "assets/mac-card-templates/cardFrameSynchroOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "babef8d42851beb11e30dec01086dd0564f3a897500e27d31e3668b78341c823",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameDarkSynchroOF",
+      "object_name": "card_frame11",
+      "path": "assets/mac-card-templates/cardFrameDarkSynchroOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "deb3f00814eedf6c1219558cf1e1fb5739225321c21667e98256365803582f8e",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameXyzOF",
+      "object_name": "card_frame12",
+      "path": "assets/mac-card-templates/cardFrameXyzOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "555fd1f65752a54f4c37b35296e4d898b080437c545abd7fd9913a22f86f95c1",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumNormalOF",
+      "object_name": "card_frame13",
+      "path": "assets/mac-card-templates/cardFramePendulumNormalOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "5f1e6eed926208e3ef109367d0a1d5da8635f04891ef0c28e5764a34f6afc36c",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumEffectOF",
+      "object_name": "card_frame14",
+      "path": "assets/mac-card-templates/cardFramePendulumEffectOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "e25404d5b570440d91703a6cf495cd9408dc2948d2648055f45b4a47323b0ce7",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumXyzOF",
+      "object_name": "card_frame15",
+      "path": "assets/mac-card-templates/cardFramePendulumXyzOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "92d8913f68b7ca59cf57375b44488193663f23ea69ae14546c073c14eb6b177f",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumSynchroOF",
+      "object_name": "card_frame16",
+      "path": "assets/mac-card-templates/cardFramePendulumSynchroOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "91415aeff5f51a5d558e366e591a68ea58ef916052a43aad728e6c3c7a4ba9dc",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumFusionOF",
+      "object_name": "card_frame17",
+      "path": "assets/mac-card-templates/cardFramePendulumFusionOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "79ff391995e7101ace9caae1f587537c3884fcb3f7ba0ea77b09c8fd6936276f",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameLinkOF",
+      "object_name": "card_frame18",
+      "path": "assets/mac-card-templates/cardFrameLinkOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "e285f1f86bf8fbf009b37194cd0cfeb80a74fab4c524265d80cd1dc87fbb5da8",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFramePendulumRitualOF",
+      "object_name": "card_frame19",
+      "path": "assets/mac-card-templates/cardFramePendulumRitualOF.png",
+      "width": 704,
+      "height": 1024,
+      "sha256": "9a6894e078315b85c7b5f5ac2125d49133a2a09ab5f9a8dbcecd71e1d3ab68c9",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameMask",
+      "object_name": "CardMask_N",
+      "path": "assets/mac-card-templates/cardFrameMask.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "42b7b1cdbd2a6d22702b350ac31c141a012df551744f8b0f14cb7d5fb0309b71",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameMaskLink",
+      "object_name": "CardMask_L",
+      "path": "assets/mac-card-templates/cardFrameMaskLink.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "7c2d29348988c047ab815fabb9ac1aabe765166ba35a2c0374ecd91b134e6c46",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameMaskPendulum",
+      "object_name": "CardMask_P",
+      "path": "assets/mac-card-templates/cardFrameMaskPendulum.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "03078e2d17127d28db8ef6e2f4204f6483e420960e58a59d881e3e4c356510cd",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "cardFrameMaskW",
+      "object_name": "CardMask_W",
+      "path": "assets/mac-card-templates/cardFrameMaskW.png",
+      "width": 512,
+      "height": 512,
+      "sha256": "0cacacce8110c6bdd3eacbe7540aa194280ddf846357b7369db00e94514c5e83",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeLight",
+      "object_name": "GUI_T_Icon1_Attr01",
+      "path": "assets/mac-card-templates/attributeLight.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "e4ddeb2156b7f3054ba3a9d75725896df2a32453ec1d1ed7c978185719162b85",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeDark",
+      "object_name": "GUI_T_Icon1_Attr02",
+      "path": "assets/mac-card-templates/attributeDark.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "8d5413ec36d36f951417482b3bc09d74d683cafa852c3efae316687d4d2a9309",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeWater",
+      "object_name": "GUI_T_Icon1_Attr03",
+      "path": "assets/mac-card-templates/attributeWater.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "0764a06209f6a4316c58643c6ff57efc83b316ed432810b31572356ccddc4c02",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeFire",
+      "object_name": "GUI_T_Icon1_Attr04",
+      "path": "assets/mac-card-templates/attributeFire.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "6c3eec175e6e10f8d42413b930beb0fbd73b7c798fb0442174981bed755d8140",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeEarth",
+      "object_name": "GUI_T_Icon1_Attr05",
+      "path": "assets/mac-card-templates/attributeEarth.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "28cfa287b6e01c71d001bfc28c8edeff46cc28a05153da1c29ae3c793f3246e8",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeWind",
+      "object_name": "GUI_T_Icon1_Attr06",
+      "path": "assets/mac-card-templates/attributeWind.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "48903c407cd14a3f1a0c133803cfacafa30d822ec175360a08c22eb9dc67022f",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeDivine",
+      "object_name": "GUI_T_Icon1_Attr07",
+      "path": "assets/mac-card-templates/attributeDivine.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "d317a94d83f2dfb3c5a109df0d478cba9717768395d700a7b439ab0553f089fd",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeSpell",
+      "object_name": "GUI_T_Icon1_Attr08",
+      "path": "assets/mac-card-templates/attributeSpell.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "841f4dceaba536d8db91e0510368d493c7e938a73939987dcc0518bffbd20f78",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeTrap",
+      "object_name": "GUI_T_Icon1_Attr09",
+      "path": "assets/mac-card-templates/attributeTrap.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "98ca50b7b952e8396d9bc839d2820e81d08679c0b9486dee84556cccb7f5263c",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeLight_Ruby",
+      "object_name": "GUI_T_Icon1_Attr01_Ruby",
+      "path": "assets/mac-card-templates/attributeLight_Ruby.png",
+      "width": 76,
+      "height": 76,
+      "sha256": "b9bff18be24d6fe896bc9c96823b1b91fd5f9ffbcbe1bff93f1238c43839ea88",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeDark_Ruby",
+      "object_name": "GUI_T_Icon1_Attr02_Ruby",
+      "path": "assets/mac-card-templates/attributeDark_Ruby.png",
+      "width": 76,
+      "height": 76,
+      "sha256": "320303b6e75e59bfb6942719141129a8f46f2712aae2dd41b5175f81b5b4c9c3",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeWater_Ruby",
+      "object_name": "GUI_T_Icon1_Attr03_Ruby",
+      "path": "assets/mac-card-templates/attributeWater_Ruby.png",
+      "width": 76,
+      "height": 76,
+      "sha256": "80abd5bbcd5558e6079d06a96c324c41af105c5c70f9dea59ddf76c6cd81e66f",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeFire_Ruby",
+      "object_name": "GUI_T_Icon1_Attr04_Ruby",
+      "path": "assets/mac-card-templates/attributeFire_Ruby.png",
+      "width": 76,
+      "height": 76,
+      "sha256": "a620841341536dc7166563ccf789504306539cf5c068e8ab816db66858ea4f28",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeEarth_Ruby",
+      "object_name": "GUI_T_Icon1_Attr05_Ruby",
+      "path": "assets/mac-card-templates/attributeEarth_Ruby.png",
+      "width": 76,
+      "height": 76,
+      "sha256": "e3dc6d670100302f0b558f7bd8318110545e618f1828742cbaf74ab4d80997c8",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeWind_Ruby",
+      "object_name": "GUI_T_Icon1_Attr06_Ruby",
+      "path": "assets/mac-card-templates/attributeWind_Ruby.png",
+      "width": 76,
+      "height": 76,
+      "sha256": "3eaeb25517fc0805340a27f948f5e75c15d786b7d1ffffc532db1f1e1a3c0847",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeDivine_Ruby",
+      "object_name": "GUI_T_Icon1_Attr07_Ruby",
+      "path": "assets/mac-card-templates/attributeDivine_Ruby.png",
+      "width": 76,
+      "height": 76,
+      "sha256": "64eeee89c1c09c4f69c0fd7ef3b8245978552cacc83ed9180380d4194c7b4185",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeSpell_Ruby",
+      "object_name": "GUI_T_Icon1_Attr08_Ruby",
+      "path": "assets/mac-card-templates/attributeSpell_Ruby.png",
+      "width": 76,
+      "height": 76,
+      "sha256": "b45e36f02248f766ca39ab4dfdb51827efdfaa466553bd05f9e46735a0ac7b74",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "attributeTrap_Ruby",
+      "object_name": "GUI_T_Icon1_Attr09_Ruby",
+      "path": "assets/mac-card-templates/attributeTrap_Ruby.png",
+      "width": 76,
+      "height": 76,
+      "sha256": "e48bd8d00599716ddaad7d3184ba0f2be74ba009a57cb4042491c54ea6b89551",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeNone",
+      "object_name": "GUI_T_Icon1_Icon00",
+      "path": "assets/mac-card-templates/typeNone.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "45e07e0e29fc59278fa0b927e4452637c3e61f6cd09009582f66e9fa78641666",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeCounter",
+      "object_name": "GUI_T_Icon1_Icon01",
+      "path": "assets/mac-card-templates/typeCounter.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "fdb7b7edc20a9d4f978eb57c99014a75aefcbcfea7e9a6c281d8126aa16903e6",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeField",
+      "object_name": "GUI_T_Icon1_Icon02",
+      "path": "assets/mac-card-templates/typeField.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "eee2db49d1c27d819c6e7a631488db2c5d5d412d3dd3fd112a0a57dbce5fe49a",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeEquip",
+      "object_name": "GUI_T_Icon1_Icon03",
+      "path": "assets/mac-card-templates/typeEquip.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "1f78f44c845d57ad89c014181418e6491f23b28995f0a2586bce67a81e27aa6c",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeContinuous",
+      "object_name": "GUI_T_Icon1_Icon04",
+      "path": "assets/mac-card-templates/typeContinuous.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "5702e2f33f9c18a0dbedaceec5cf7d6a9061e4c869c5698440b6abc4ccb7e9b0",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeQuickPlay",
+      "object_name": "GUI_T_Icon1_Icon05",
+      "path": "assets/mac-card-templates/typeQuickPlay.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "a1e9dcca2d22bfa2a78559b2ec2752456cfc5ef6e8c4430f737622daf1d8b9c6",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeRitual",
+      "object_name": "GUI_T_Icon1_Icon06",
+      "path": "assets/mac-card-templates/typeRitual.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "dd0cc9662f62d463fd1e216831223001398e0ba3e84c8816e987ae8857b52717",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeLevel",
+      "object_name": "GUI_T_Icon1_Other_Level",
+      "path": "assets/mac-card-templates/typeLevel.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "854baac0aeb4edd557d0eed418001ac574678e97afa13562051ec9b9bf9e836c",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeRank",
+      "object_name": "GUI_T_Icon1_Other_Rank",
+      "path": "assets/mac-card-templates/typeRank.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "5855d74332531019cf94f4b810a899414074a7d57ec5045d3b79e35cbc23c0ee",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typePendulum",
+      "object_name": "GUI_T_Icon1_Other_Pendulum",
+      "path": "assets/mac-card-templates/typePendulum.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "cb58511d17fcfdd3e8792777948f2b4f12f50c0355f866b4c2c7959aabcf8a58",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeLink",
+      "object_name": "GUI_T_Icon1_Other_Link",
+      "path": "assets/mac-card-templates/typeLink.png",
+      "width": 64,
+      "height": 62,
+      "sha256": "9de70113eae88419bc4e6432a86d83514a3e0ad6d5e458fe6b1b698513c5f2c2",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeLevelOff",
+      "object_name": "GUI_T_Icon1_Other_Level_Off",
+      "path": "assets/mac-card-templates/typeLevelOff.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "601955f095b477f45a8ce73e9a2666574b7828754d9bfb5b219324eab50ec5f0",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeLinkOff",
+      "object_name": "GUI_T_Icon1_Other_Link_Off",
+      "path": "assets/mac-card-templates/typeLinkOff.png",
+      "width": 64,
+      "height": 62,
+      "sha256": "4e6897200c8d2658fde22f044df531a15c35dd404f3726c5e99fba93f1caa97b",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeLevelNone",
+      "object_name": "GUI_T_Icon1_Other_Null",
+      "path": "assets/mac-card-templates/typeLevelNone.png",
+      "width": 62,
+      "height": 62,
+      "sha256": "6462eecb88ab30f2c16555ce967d7b7fadab5ff437e4306e9b1829f1a55c3ba3",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "typeLevelRank",
+      "object_name": "GUI_T_Icon1_Other_LvRank",
+      "path": "assets/mac-card-templates/typeLevelRank.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "0f72e88162e69c46773c6c965205569e97e11ee175ac0a02f719cd543e82dd64",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "banned",
+      "object_name": "GUI_T_Icon1_Limit00",
+      "path": "assets/mac-card-templates/banned.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "8e0756c29e256a3492de89fb6e74403a51acd097234e8179ddaddfea9eb4552f",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "limit1",
+      "object_name": "GUI_T_Icon1_Limit01",
+      "path": "assets/mac-card-templates/limit1.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "973e3dde6da229509a7613c6489b59e6b56b8bd0516344f8a958ed47b28067f9",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "limit2",
+      "object_name": "GUI_T_Icon1_Limit02",
+      "path": "assets/mac-card-templates/limit2.png",
+      "width": 64,
+      "height": 64,
+      "sha256": "6cda93a552127bbb940424364d1449592a4de457c7a309e9764279879a08fc32",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link1",
+      "object_name": "tex_IconLink1",
+      "path": "assets/mac-card-templates/link1.png",
+      "width": 149,
+      "height": 32,
+      "sha256": "2afeed6b5b34ebbccae045931a212da9fac9fd55cb767db092d1c3410aae08ea",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link2",
+      "object_name": "tex_IconLink2",
+      "path": "assets/mac-card-templates/link2.png",
+      "width": 157,
+      "height": 32,
+      "sha256": "0a568900e1e7e41fb1ff1d7ee61d832a4089e150b3b8c75f305b20fa764d2e10",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link3",
+      "object_name": "tex_IconLink3",
+      "path": "assets/mac-card-templates/link3.png",
+      "width": 157,
+      "height": 32,
+      "sha256": "b16cbc6da590f7767cd39f24a9863be6e7aa45ea192c859b84633d3322ec8e05",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link4",
+      "object_name": "tex_IconLink4",
+      "path": "assets/mac-card-templates/link4.png",
+      "width": 155,
+      "height": 32,
+      "sha256": "e41c5cdad45e6b7a25aba5346ecf2d34c785cea4c94731823378e54277e82eee",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link5",
+      "object_name": "tex_IconLink5",
+      "path": "assets/mac-card-templates/link5.png",
+      "width": 157,
+      "height": 32,
+      "sha256": "3b49bff89ae2a8e6971204ab5126d7f736d7dc963bc4866c2396f4032841dc11",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link6",
+      "object_name": "tex_IconLink6",
+      "path": "assets/mac-card-templates/link6.png",
+      "width": 157,
+      "height": 32,
+      "sha256": "47247cb2a2389a116ac7619c8cd66dd55c2bf934a776725ba6723bfa8129c852",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link1R",
+      "object_name": "GUI_T_Icon1_Link_Num_1",
+      "path": "assets/mac-card-templates/link1R.png",
+      "width": 145,
+      "height": 24,
+      "sha256": "1ec2e12c22c3619fef6c7792d5d9f4ddacd870e5c4c80582d4dcf4688725bb9e",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link2R",
+      "object_name": "GUI_T_Icon1_Link_Num_2",
+      "path": "assets/mac-card-templates/link2R.png",
+      "width": 145,
+      "height": 24,
+      "sha256": "d8c771cfee8eccae0720614e7f04a8e27baf0ce8bcdc11b00963a1152b5459ad",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link3R",
+      "object_name": "GUI_T_Icon1_Link_Num_3",
+      "path": "assets/mac-card-templates/link3R.png",
+      "width": 145,
+      "height": 24,
+      "sha256": "b59e7186360acb7eca9f5c4c8293216888e73f5765a7972a68af9d9446086b94",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link4R",
+      "object_name": "GUI_T_Icon1_Link_Num_4",
+      "path": "assets/mac-card-templates/link4R.png",
+      "width": 145,
+      "height": 24,
+      "sha256": "fd4d88b1fd9f746588ef11a3a2c802ef56939803414e154abe43bbe7a03e1251",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link5R",
+      "object_name": "GUI_T_Icon1_Link_Num_5",
+      "path": "assets/mac-card-templates/link5R.png",
+      "width": 145,
+      "height": 24,
+      "sha256": "be6f744431330e991f883baeb048de55c54c369302dc466c0ff25449f3985a24",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link6R",
+      "object_name": "GUI_T_Icon1_Link_Num_6",
+      "path": "assets/mac-card-templates/link6R.png",
+      "width": 145,
+      "height": 24,
+      "sha256": "a001f3700dfca6efdac613822b4df4c935c61d39510810e498b522417184d5a9",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link7R",
+      "object_name": "GUI_T_Icon1_Link_Num_7",
+      "path": "assets/mac-card-templates/link7R.png",
+      "width": 145,
+      "height": 24,
+      "sha256": "4c725f52f5681e77b0d8971b0bb01600ed0adf745445018fe7c9fadc2bda7d81",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "link8R",
+      "object_name": "GUI_T_Icon1_Link_Num_8",
+      "path": "assets/mac-card-templates/link8R.png",
+      "width": 145,
+      "height": 24,
+      "sha256": "9900fec9c0b9f945ff118458a974e7b10f5c6fa8ee49281d0b24109f872c3665",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/prefab_assets_scriptableobjects.bundle"
+    },
+    {
+      "name": "arrow-left-up-on",
+      "object_name": "arrow-left-up-on",
+      "path": "assets/mac-card-templates/arrow-left-up-on.png",
+      "width": 168,
+      "height": 168,
+      "sha256": "be874c279d8b546b330523f8a91ebf3f5f2dfb303cef22d585a3f7ac3df276fc",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle"
+    },
+    {
+      "name": "arrow-left-on",
+      "object_name": "arrow-left-on",
+      "path": "assets/mac-card-templates/arrow-left-on.png",
+      "width": 100,
+      "height": 287,
+      "sha256": "52dce2ba812b33e2e1250e8f1a5f80d666e7dc2d6690fa683d8a0d75267a6869",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle"
+    },
+    {
+      "name": "arrow-right-down-on",
+      "object_name": "arrow-right-down-on",
+      "path": "assets/mac-card-templates/arrow-right-down-on.png",
+      "width": 168,
+      "height": 168,
+      "sha256": "f370f003ee8050026f63c139c47e5a1ecd306b4198a375249188919e6fd44a27",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle"
+    },
+    {
+      "name": "arrow-left-down-on",
+      "object_name": "arrow-left-down-on",
+      "path": "assets/mac-card-templates/arrow-left-down-on.png",
+      "width": 168,
+      "height": 168,
+      "sha256": "079717fdf5375234be5b651ae9dfdd3f2cfb1f3e675eba69bbee6c7f477a3714",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle"
+    },
+    {
+      "name": "arrow-right-on",
+      "object_name": "arrow-right-on",
+      "path": "assets/mac-card-templates/arrow-right-on.png",
+      "width": 98,
+      "height": 281,
+      "sha256": "fc1b0ca32ad91727700550dddccf8ae08ae60270b12101cba18bdf9a3878064e",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle"
+    },
+    {
+      "name": "arrow-up-on",
+      "object_name": "arrow-up-on",
+      "path": "assets/mac-card-templates/arrow-up-on.png",
+      "width": 281,
+      "height": 98,
+      "sha256": "b3f4914a5aefbb845e136b2867e8e01b6c5e687edb3dff7c28e6c4068281d1dc",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle"
+    },
+    {
+      "name": "arrow-right-up-on",
+      "object_name": "arrow-right-up-on",
+      "path": "assets/mac-card-templates/arrow-right-up-on.png",
+      "width": 168,
+      "height": 168,
+      "sha256": "ecefa765cfb7c0d3beb6fa002169b746589e1925b3d08462bf224b984e117c33",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle"
+    },
+    {
+      "name": "arrow-down-on",
+      "object_name": "arrow-down-on",
+      "path": "assets/mac-card-templates/arrow-down-on.png",
+      "width": 281,
+      "height": 98,
+      "sha256": "657c66a64c866d0f3d9afca34f020248655e04c756145926901e3344e01f7533",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MDPro3/texture_assets_all.bundle"
+    }
+  ]
+}

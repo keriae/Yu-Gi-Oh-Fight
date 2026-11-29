@@ -7,8 +7,12 @@ launcher (`arm64` and `x86_64`) and the verified upstream MDPro3 macOS runtime.
 A Unity Editor installation is not required. The first build installs the
 pinned resource importer dependencies into `.tools/client-ui-resources/`;
 subsequent builds verify and reuse that environment. To install from local
-wheels, run `python3 scripts/setup-client-ui-resources.py --wheelhouse /path/to/wheels`.
+wheels, run `python3 tools/client/setup-client-ui-resources.py --wheelhouse /path/to/wheels`.
 Use `--verify` to check the installed package versions and file hashes.
+The desktop importer environment uses the pinned packages in
+`tools/assets/client/requirements.txt`. Keep Web asset export dependencies in
+a separate environment; installing extra packages into this pinned desktop
+environment changes its dependency verification record.
 
 Check `python3 --version` and `xcrun swiftc --version` before starting. Install
 zstd through your package manager (`brew install zstd` for Homebrew). Downloads
@@ -25,9 +29,31 @@ Silicon Mac, build directly from the checkout; dependencies are reused in place:
 python3 build.py --open
 ```
 
+For a complete validation build while the normal app is running, use a new
+artifact destination:
+
+```sh
+python3 build.py --target macos --output artifacts/platform-regression/Yu-Gi-Oh-Fight.app
+```
+
+The output must be a previously absent `.app` below the repository's
+`artifacts/` directory, with no symbolic links in its parent path. A separate
+output-directory lock serializes these builds; publication refuses an existing
+application, including one created while the build is waiting. It does not
+access the user's game lock. The normal `dist/` build still requires the game
+to be closed before replacing its application. Both routes run the same source,
+resource, native bridge, Mono, rule-core and signature checks.
+
+Package that validated app by passing its path explicitly:
+
+```sh
+python3 tools/client/package_macos_zip.py --app artifacts/platform-regression/Yu-Gi-Oh-Fight.app
+python3 tools/client/package_macos_dmg.py --app artifacts/platform-regression/Yu-Gi-Oh-Fight.app
+```
+
 `python3 prepare-dependencies.py` is a recovery command for missing dependencies.
 The checked-in .NET SDK targets Apple Silicon; an Intel build host requires the
-pinned `osx-x64` SDK described in `tools/source-toolchain.json`.
+pinned `osx-x64` SDK described in `platforms/macos/toolchain.json`.
 
 Dependency preparation downloads the pinned toolchain and publisher resource
 inventory. Rerun the same preparation command after an interruption to resume.
@@ -66,7 +92,7 @@ Git. The game keeps user data separately in
 ## Source and resource verification
 
 Client UI implementations are maintained under
-`game/Assets/Scripts/YuGiOhFight/Client/`. Source builds also enforce the
+`clients/unity/Assets/Scripts/YuGiOhFight/Client/`. Source builds also enforce the
 [UI boundary](CLIENT_UI.md): imported scenes and prefab layouts bind directly
 to project components. The build checks resource hashes and rejects retired UI
 type definitions and references. Unity source registrations are generated from
@@ -75,7 +101,8 @@ the current source snapshot.
 `python3 build.py --code-only` compiles C# sources and verifies their external
 members against the matching publisher assemblies. The compiler embeds the
 pinned tiktoken rank table and binds client artwork and academy files to their
-SHA-256 hashes. `tools/source-toolchain.json` records the .NET and Mono.Cecil
+SHA-256 hashes. `platforms/macos/client.json` records the macOS target, architectures and
+compiler symbols; `platforms/macos/toolchain.json` records the .NET and Mono.Cecil
 versions; `vendor/MDPro3-release-source/manifest.json` records source provenance.
 
 A complete build validates publisher checksums, academy cards and replays,
@@ -92,11 +119,11 @@ changes detected before application publication keep the prior application
 rather than installing a stale build.
 
 After a code-only change, an existing application can be updated with
-`python3 scripts/update-mdpro3-code.py`. It refuses stale source inputs,
+`python3 tools/client/update_macos.py`. It refuses stale source inputs,
 changed resources, native bridges or launcher changes; these require a complete build.
 
 Academy authoring provenance can additionally be checked with
-`python3 scripts/validate-deck-academy.py --authoring-sources` when the local
+`python3 tools/client/validate-deck-academy.py --authoring-sources` when the local
 recording sources are present. The default validator verifies the complete
 content inventory, replay facts and publisher bindings independently.
 
@@ -132,8 +159,8 @@ frame timestamps for video editing. Exported dimensions must be even, between
 ## Optional macOS packages
 
 ```sh
-python3 scripts/package-client-release.py
-python3 scripts/package-client-dmg.py
+python3 tools/client/package_macos_zip.py
+python3 tools/client/package_macos_dmg.py
 ```
 
 This verifies the release manifest, assembly, notices and application

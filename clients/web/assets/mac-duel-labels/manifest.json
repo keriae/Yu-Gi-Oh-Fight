@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Built-in/duel",
+  "items": {
+    "PowerPointText": {
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "m_LocalRotation": {
+        "x": 0.7071068286895752,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 0.7071068286895752
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.100000023841858,
+        "z": 1.0
+      }
+    },
+    "font": {
+      "name": "AtkDef",
+      "path": "/assets/mac-card-atkdef.woff2",
+      "font_size": 24.149999618530273,
+      "font_style": 1,
+      "bounds": {
+        "x": 8.0,
+        "y": 2.0
+      }
+    },
+    "IconLevel": {
+      "path": "/assets/mac-duel-labels/IconLevel.png",
+      "name": "GUI_T_Icon1_Other_Level",
+      "size": {
+        "x": 0.6399999856948853,
+        "y": 0.6399999856948853
+      },
+      "scale": {
+        "x": 2.200000047683716,
+        "y": 2.200000047683716,
+        "z": 1.0
+      },
+      "position": {
+        "x": -0.6000000238418579,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "sha256": "b2da0553b8328e0aac3517a9805968f11e6b83693eebf8bfdb1a03b709576b9b"
+    },
+    "CardPowerPoint": {
+      "m_LocalPosition": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -4.699999809265137
+      },
+      "m_LocalRotation": {
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 1.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "MonsterMaterialsRoot": {
+      "m_LocalPosition": {
+        "x": -2.0,
+        "y": 0.0,
+        "z": -2.799999952316284
+      },
+      "m_LocalRotation": {
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 1.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "MonsterMaterialsIcon": {
+      "path": "/assets/mac-duel-labels/MonsterMaterialsIcon.png",
+      "name": "GUI_Icon_XyzMaterial",
+      "size": {
+        "x": 0.6399999856948853,
+        "y": 0.6399999856948853
+      },
+      "scale": {
+        "x": 2.200000047683716,
+        "y": 2.200000047683716,
+        "z": 1.0
+      },
+      "position": {
+        "x": -0.6000000238418579,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "sha256": "64faef0cbbd5776f773794a5bced5b1a723311bbd0be179e857c618c4795949c"
+    },
+    "background": {
+      "name": "bg_01",
+      "path": "/assets/mac-duel-labels/power-point-background.png",
+      "color": {
+        "r": 0.0,
+        "g": 0.0,
+        "b": 0.0,
+        "a": 0.6666666865348816
+      },
+      "scale": {
+        "x": 5.0,
+        "y": 5.0,
+        "z": 1.0
+      },
+      "size": {
+        "x": 1.600000023841858,
+        "y": 0.3400000035762787
+      },
+      "width": 160,
+      "height": 34,
+      "sha256": "b4139051e7397a73fe9b0e4f4573699092a7c57d07510f6a0392f46d9358df71"
+    },
+    "CardLevel": {
+      "m_LocalPosition": {
+        "x": 2.299999952316284,
+        "y": 0.0,
+        "z": -2.799999952316284
+      },
+      "m_LocalRotation": {
+        "x": -0.0,
+        "y": -0.0,
+        "z": -0.0,
+        "w": 1.0
+      },
+      "m_LocalScale": {
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0
+      }
+    },
+    "IconLink": {
+      "path": "/assets/mac-duel-labels/IconLink.png",
+      "name": "GUI_T_Icon1_Other_Link",
+      "size": {
+        "x": 0.6399999856948853,
+        "y": 0.6200000047683716
+      },
+      "scale": {
+        "x": 2.200000047683716,
+        "y": 2.200000047683716,
+        "z": 1.0
+      },
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "sha256": "217acb702f7081e20a8b2ac0693017c1553c619f7544d4f52b60c82763da778d"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Isolated resource-export environment; never install over the pinned macOS importer.
+-r ../assets/client/requirements.txt
+fonttools[woff]==4.68.0
+imageio-ffmpeg==0.8.1

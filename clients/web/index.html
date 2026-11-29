@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#3b4354" />
+    <title>Yu-Gi-Oh! Fight</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/mac-client.css" />
+    <link rel="stylesheet" href="/duel-ui.css" />
+    <link rel="stylesheet" href="/duel-clock.css" />
+    <link rel="stylesheet" href="/replay-browser.css" />
+    <link rel="stylesheet" href="/puzzle-view.css" />
+    <link rel="stylesheet" href="/native-deck-detail.css" />
+    <link rel="stylesheet" href="/settings-native.css" />
+    <link rel="stylesheet" href="/ai-quota-view.css" />
+    <link rel="stylesheet" href="/collection-native.css" />
+    <link rel="stylesheet" href="/light-theme.css" />
+    <link rel="stylesheet" href="/light-pages.css" />
+    <link rel="stylesheet" href="/light-home.css" />
+    <link rel="stylesheet" href="/login.css" />
+    <link rel="stylesheet" href="/player-progress.css" />
+    <link rel="stylesheet" href="/room-lobby.css" />
+    <link rel="stylesheet" href="/friends-panel.css" />
+    <link rel="stylesheet" href="/home-friends.css" />
+    <link rel="stylesheet" href="/light-duel-theme.css" />
+    <link rel="stylesheet" href="/resource-loading.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"></div>
+    <div id="app"></div>
+    <div
+      id="startup-cover"
+      class="startup-cover"
+      role="status"
+      aria-label="正在准备游戏"
+    >
+      <img src="/assets/brand.webp" alt="Yu-Gi-Oh! Fight" />
+      <div class="resource-progress" role="status" aria-live="polite">
+        <p data-resource-label>正在准备常用资源…</p>
+        <progress data-resource-progress max="1" value="0"></progress>
+        <small data-resource-count>正在读取本地缓存…</small>
+        <small data-resource-storage-warning hidden>浏览器未能持久保存资源，当前页面仍可使用。</small>
+        <p class="form-error" id="startup-resource-error"></p>
+        <button id="startup-resource-retry" hidden>继续加载</button>
+      </div>
+    </div>
+    <div id="modal-root"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

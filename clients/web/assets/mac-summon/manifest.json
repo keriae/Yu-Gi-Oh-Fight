@@ -1,0 +1,1107 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "89631139",
+      "code": 89631139,
+      "source_code": 89631139,
+      "name": "青眼白龙",
+      "image": "/card-art/89631139",
+      "atlas": "/assets/mac-cutins/89631139/P3801.atlas",
+      "skeleton": "/assets/mac-cutins/89631139/P3801.json",
+      "animation": "animation_kde",
+      "duration": 1.6332999467849731,
+      "native_aliases": [
+        89631155
+      ],
+      "decks": [
+        "经典-青眼",
+        "银河眼·时空转生",
+        "青眼白龙·混沌极龙",
+        "青眼白龙·精灵同调"
+      ],
+      "native_binding": {
+        "prefab": "P3801",
+        "director_id": "513277278838806140",
+        "skeleton_animation_id": "-6267798316388826720",
+        "skeleton_data": "P3801JS_SkeletonData",
+        "skeleton_data_id": "-5488821059308195363",
+        "skeleton_json": "P3801JS",
+        "atlas_asset": "P3801_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "135721525712002076",
+        "animation_reference": "animation_kde",
+        "animation_reference_id": "4463569937193009558",
+        "clip_asset_id": "-2737535751127519184",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.001999999985098838,
+          0.001999999985098838
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "青眼白龙",
+        "type": 17,
+        "atk": 3000,
+        "def": 2500,
+        "level": 8,
+        "attribute": 16,
+        "link": 0
+      }
+    },
+    {
+      "id": "89604813",
+      "code": 89604813,
+      "source_code": 89604813,
+      "name": "青眼究极灵龙",
+      "image": "/card-art/89604813",
+      "atlas": "/assets/mac-cutins/89604813/P20607.atlas",
+      "skeleton": "/assets/mac-cutins/89604813/P20607.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [],
+      "decks": [
+        "经典-青眼",
+        "青眼白龙·精灵同调"
+      ],
+      "native_binding": {
+        "prefab": "P20607",
+        "director_id": "8384988038807778830",
+        "skeleton_animation_id": "9007260038754967243",
+        "skeleton_data": "P20607JS_SkeletonData",
+        "skeleton_data_id": "2470455195151180040",
+        "skeleton_json": "P20607JS",
+        "atlas_asset": "P20607_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "-7823039778995788786",
+        "animation_reference": "animation",
+        "animation_reference_id": "-5914396201348992897",
+        "clip_asset_id": "364408490563501837",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.0022999999903142443,
+          0.0022999999903142443
+        ],
+        "position": [
+          0.0,
+          -0.07999999821186066
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "青眼究极灵龙",
+        "type": 8225,
+        "atk": 3500,
+        "def": 4000,
+        "level": 12,
+        "attribute": 16,
+        "link": 0
+      }
+    },
+    {
+      "id": "55410871",
+      "code": 55410871,
+      "source_code": 55410871,
+      "name": "青眼混沌极龙",
+      "image": "/card-art/55410871",
+      "atlas": "/assets/mac-cutins/55410871/P12487_SkeletonData.atlas",
+      "skeleton": "/assets/mac-cutins/55410871/P12487_SkeletonData.json",
+      "animation": "P12487",
+      "duration": 1.600000023841858,
+      "native_aliases": [],
+      "decks": [
+        "青眼白龙·混沌极龙"
+      ],
+      "native_binding": {
+        "prefab": "P12487",
+        "director_id": "3119282164136338626",
+        "skeleton_animation_id": "2090886233504628013",
+        "skeleton_data": "P12487_SkeletonData",
+        "skeleton_data_id": "4101311274754226979",
+        "skeleton_json": "P12487JS",
+        "atlas_asset": "P12487_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "3484673088270631683",
+        "animation_reference": "P12487",
+        "animation_reference_id": "5310605652890042233",
+        "clip_asset_id": "8048005333431029206",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.001999999985098838,
+          0.001999999985098838
+        ],
+        "position": [
+          -0.5400000214576721,
+          0.8700000047683716
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "青眼混沌极龙",
+        "type": 161,
+        "atk": 4000,
+        "def": 0,
+        "level": 8,
+        "attribute": 32,
+        "link": 0
+      }
+    },
+    {
+      "id": "59400890",
+      "code": 59400890,
+      "source_code": 59400890,
+      "name": "毁灭之黑魔术师",
+      "image": "/card-art/59400890",
+      "atlas": "/assets/mac-cutins/59400890/P21610.atlas",
+      "skeleton": "/assets/mac-cutins/59400890/P21610.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [],
+      "decks": [
+        "经典-黑魔导"
+      ],
+      "native_binding": {
+        "prefab": "P21610",
+        "director_id": "-8339395043250020285",
+        "skeleton_animation_id": "-606813652975814841",
+        "skeleton_data": "P21610JS_SkeletonData",
+        "skeleton_data_id": "-1504973973333340049",
+        "skeleton_json": "P21610JS",
+        "atlas_asset": "P21610_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "2048825904135613544",
+        "animation_reference": "animation",
+        "animation_reference_id": "-303716491827828732",
+        "clip_asset_id": "-548010592447774974",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.001999999985098838,
+          0.001999999985098838
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "毁灭之黑魔术师",
+        "type": 97,
+        "atk": 2800,
+        "def": 2600,
+        "level": 8,
+        "attribute": 32,
+        "link": 0
+      }
+    },
+    {
+      "id": "37818794",
+      "code": 37818794,
+      "source_code": 37818794,
+      "name": "超魔导龙骑士-真红眼龙骑士",
+      "image": "/card-art/37818794",
+      "atlas": "/assets/mac-cutins/37818794/P14952.atlas",
+      "skeleton": "/assets/mac-cutins/37818794/P14952.json",
+      "animation": "animation_kde",
+      "duration": 1.600000023841858,
+      "native_aliases": [
+        37818795
+      ],
+      "decks": [
+        "经典-黑魔导",
+        "经典-真红眼",
+        "真红眼黑龙·龙骑钢炎",
+        "黑魔术师·玩具双魂",
+        "黑魔术师·蒂迈欧龙骑"
+      ],
+      "native_binding": {
+        "prefab": "P14952",
+        "director_id": "-7888577792798788966",
+        "skeleton_animation_id": "-2206485352475997462",
+        "skeleton_data": "P14952JS_SkeletonData",
+        "skeleton_data_id": "-3171505983713991600",
+        "skeleton_json": "P14952JS",
+        "atlas_asset": "P14952_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "-1068321768460815526",
+        "animation_reference": "animation_kde",
+        "animation_reference_id": "-7003589596338912151",
+        "clip_asset_id": "-3252338496682932333",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.0022999999903142443,
+          0.0022999999903142443
+        ],
+        "position": [
+          0.0,
+          0.07999999821186066
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "超魔导龙骑士-真红眼龙骑士",
+        "type": 97,
+        "atk": 3000,
+        "def": 2500,
+        "level": 8,
+        "attribute": 32,
+        "link": 0
+      }
+    },
+    {
+      "id": "44508094",
+      "code": 44508094,
+      "source_code": 44508094,
+      "name": "星尘龙",
+      "image": "/card-art/44508094",
+      "atlas": "/assets/mac-cutins/44508094/P7734.atlas",
+      "skeleton": "/assets/mac-cutins/44508094/P7734.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [
+        44508096
+      ],
+      "decks": [
+        "经典-星尘同调士",
+        "经典-龙骑兵团",
+        "经典-光道",
+        "幻煌龙·帕西菲斯控制",
+        "影灵衣·神魔镜仪式",
+        "星尘·同调士增速",
+        "灰篮·坏兽夺取",
+        "超重武者·纯怪兽同调"
+      ],
+      "native_binding": {
+        "prefab": "P7734",
+        "director_id": "4682018009684914863",
+        "skeleton_animation_id": "1578596196139130835",
+        "skeleton_data": "P7734JS_SkeletonData",
+        "skeleton_data_id": "-5573485985960858041",
+        "skeleton_json": "P7734JS",
+        "atlas_asset": "P7734_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "6551889407254874163",
+        "animation_reference": "animation",
+        "animation_reference_id": "121830154925130816",
+        "clip_asset_id": "5412955555830565900",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.0023999998927116406,
+          0.0023999998927116406
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "星尘龙",
+        "type": 8225,
+        "atk": 2500,
+        "def": 2000,
+        "level": 8,
+        "attribute": 8,
+        "link": 0
+      }
+    },
+    {
+      "id": "10443957",
+      "code": 10443957,
+      "source_code": 10443957,
+      "name": "电子龙·无限",
+      "image": "/card-art/10443957",
+      "atlas": "/assets/mac-cutins/10443957/P11765.atlas",
+      "skeleton": "/assets/mac-cutins/10443957/P11765.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [],
+      "decks": [
+        "经典-电子龙",
+        "电子龙·无限狂暴",
+        "电子龙·机械驱动",
+        "银河眼·光子龙皇"
+      ],
+      "native_binding": {
+        "prefab": "P11765",
+        "director_id": "1614203164374097875",
+        "skeleton_animation_id": "1584013629991034540",
+        "skeleton_data": "P11765JS_SkeletonData",
+        "skeleton_data_id": "970882083769817345",
+        "skeleton_json": "P11765JS",
+        "atlas_asset": "P11765_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "-8627459478700946334",
+        "animation_reference": "animation",
+        "animation_reference_id": "3368439716637511012",
+        "clip_asset_id": "936762659769484042",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.0022999999903142443,
+          0.0022999999903142443
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "电子龙·无限",
+        "type": 8388641,
+        "atk": 2100,
+        "def": 1600,
+        "level": 6,
+        "attribute": 16,
+        "link": 0
+      }
+    },
+    {
+      "id": "84013237",
+      "code": 84013237,
+      "source_code": 84013237,
+      "name": "No.39 希望皇 霍普",
+      "image": "/card-art/84013237",
+      "atlas": "/assets/mac-cutins/84013237/P9575_SkeletonData.atlas",
+      "skeleton": "/assets/mac-cutins/84013237/P9575_SkeletonData.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [
+        84013240
+      ],
+      "decks": [
+        "竞技-雷火沸动",
+        "经典-希望皇",
+        "入魔·俄菲翁封锁",
+        "天空龙·绘札上级",
+        "妖仙兽·镰鼬回手",
+        "希望皇霍普·升阶龙皇",
+        "影灵衣·神魔镜仪式",
+        "救祓少女·圣母驱魔",
+        "时间潜行者·表盘控制"
+      ],
+      "native_binding": {
+        "prefab": "P9575",
+        "director_id": "4068505165353095680",
+        "skeleton_animation_id": "-8410023089320462949",
+        "skeleton_data": "P9575_SkeletonData",
+        "skeleton_data_id": "-1150640192598021194",
+        "skeleton_json": "P9575JS",
+        "atlas_asset": "P9575_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "-7174480566192317405",
+        "animation_reference": "animation",
+        "animation_reference_id": "-3761759960736874031",
+        "clip_asset_id": "2592393087074872278",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.001299999923259021,
+          0.001299999923259021
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "No.39 希望皇 霍普",
+        "type": 8388641,
+        "atk": 2500,
+        "def": 2000,
+        "level": 4,
+        "attribute": 16,
+        "link": 0
+      }
+    },
+    {
+      "id": "29301450",
+      "code": 29301450,
+      "source_code": 29301450,
+      "name": "S：P小夜骑士",
+      "image": "/card-art/29301450",
+      "atlas": "/assets/mac-cutins/29301450/P19188.atlas",
+      "skeleton": "/assets/mac-cutins/29301450/P19188.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [],
+      "decks": [
+        "竞技-巳剑",
+        "竞技-K9征服斗魂",
+        "竞技-于贝尔",
+        "经典-珠泪",
+        "经典-白银城",
+        "经典-暗黑界",
+        "经典-光道",
+        "经典-雷龙",
+        "经典-自奏圣乐",
+        "经典-幻影骑士团",
+        "经典-彼岸",
+        "经典-卫星闪灵",
+        "三幻魔·新生混沌",
+        "不知火·不死世界",
+        "六武众·真魔双紫炎",
+        "天空龙·荷鲁斯复活",
+        "巨神兵·荷鲁斯解场",
+        "幻变骚灵·链接协议",
+        "恐龙·废铁进化",
+        "救援王牌·消防调度",
+        "淘气仙星·扩散融合",
+        "灰篮·坏兽夺取",
+        "灵使·凭依共鸣",
+        "电子界·编解码语者",
+        "磁石战士·电磁新生",
+        "神数·龙星魔力",
+        "神碑·自然同调",
+        "红莲魔兽·除外强攻",
+        "超重武者·纯怪兽同调",
+        "邪恶双子·卫星闪灵",
+        "阿匹卜·王之神殿",
+        "魔女术·代理师傅",
+        "齿轮·机甲续航"
+      ],
+      "native_binding": {
+        "prefab": "P19188",
+        "director_id": "-2602331106793244903",
+        "skeleton_animation_id": "-3527238311483035110",
+        "skeleton_data": "P19188JS_SkeletonData",
+        "skeleton_data_id": "377621483776984667",
+        "skeleton_json": "P19188JS",
+        "atlas_asset": "P19188_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "5645032270478507915",
+        "animation_reference": "animation",
+        "animation_reference_id": "5512505659586459029",
+        "clip_asset_id": "-800208510853732098",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.001599999928474427,
+          0.001599999928474427
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "S：P小夜骑士",
+        "type": 67108897,
+        "atk": 1600,
+        "def": 40,
+        "level": 2,
+        "attribute": 32,
+        "link": 2
+      }
+    },
+    {
+      "id": "86066372",
+      "code": 86066372,
+      "source_code": 86066372,
+      "name": "访问码语者",
+      "image": "/card-art/86066372",
+      "atlas": "/assets/mac-cutins/86066372/P15032.atlas",
+      "skeleton": "/assets/mac-cutins/86066372/P15032.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [],
+      "decks": [
+        "竞技-码丽丝",
+        "经典-珠泪",
+        "经典-铁兽",
+        "经典-暗黑界",
+        "经典-光道",
+        "经典-雷龙",
+        "经典-斩机",
+        "经典-源数",
+        "三幻魔·新生混沌",
+        "不知火·不死世界",
+        "六武众·真魔双紫炎",
+        "天空龙·荷鲁斯复活",
+        "巨神兵·荷鲁斯解场",
+        "幻变骚灵·链接协议",
+        "异色眼·霸弧灵摆",
+        "恐龙·废铁进化",
+        "救援王牌·消防调度",
+        "淘气仙星·扩散融合",
+        "灵使·凭依共鸣",
+        "电子界·编解码语者",
+        "磁石战士·电磁新生",
+        "神数·龙星魔力",
+        "红莲魔兽·除外强攻",
+        "超重武者·纯怪兽同调",
+        "魔女术·代理师傅",
+        "黑魔术师·玩具双魂"
+      ],
+      "native_binding": {
+        "prefab": "P15032",
+        "director_id": "-8815449650122990600",
+        "skeleton_animation_id": "-2195036979816232448",
+        "skeleton_data": "P15032JS_SkeletonData",
+        "skeleton_data_id": "604239837995509715",
+        "skeleton_json": "P15032JS",
+        "atlas_asset": "P15032_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "-2852600347477341747",
+        "animation_reference": "animation",
+        "animation_reference_id": "-4353728951355107447",
+        "clip_asset_id": "-4118163885155591399",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.0022999999903142443,
+          0.0022999999903142443
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "访问码语者",
+        "type": 67108897,
+        "atk": 2300,
+        "def": 170,
+        "level": 4,
+        "attribute": 32,
+        "link": 4
+      }
+    },
+    {
+      "id": "84815190",
+      "code": 84815190,
+      "source_code": 84815190,
+      "name": "鲜花女男爵",
+      "image": "/card-art/84815190",
+      "atlas": "/assets/mac-cutins/84815190/P16386.atlas",
+      "skeleton": "/assets/mac-cutins/84815190/P16386.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [],
+      "decks": [
+        "经典-珠泪",
+        "经典-相剑",
+        "经典-光道",
+        "六武众·真魔双紫炎",
+        "异色眼·霸弧灵摆",
+        "星尘·同调士增速",
+        "灰篮·坏兽夺取",
+        "神数·龙星魔力",
+        "神碑·自然同调",
+        "超重武者·纯怪兽同调"
+      ],
+      "native_binding": {
+        "prefab": "P16386",
+        "director_id": "-8196948934198896226",
+        "skeleton_animation_id": "-7176898020568455991",
+        "skeleton_data": "P16386JS_SkeletonData",
+        "skeleton_data_id": "-483792656815302683",
+        "skeleton_json": "P16386JS",
+        "atlas_asset": "P16386_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "-6491000948178664937",
+        "animation_reference": "animation",
+        "animation_reference_id": "8586319341107537041",
+        "clip_asset_id": "-6093410317844192955",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.001699999979883432,
+          0.001699999979883432
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "鲜花女男爵",
+        "type": 8225,
+        "atk": 3000,
+        "def": 2400,
+        "level": 10,
+        "attribute": 8,
+        "link": 0
+      }
+    },
+    {
+      "id": "90448279",
+      "code": 90448279,
+      "source_code": 90448279,
+      "name": "天霆号 阿宙斯",
+      "image": "/card-art/90448279",
+      "atlas": "/assets/mac-cutins/90448279/P15524.atlas",
+      "skeleton": "/assets/mac-cutins/90448279/P15524.json",
+      "animation": "animation3",
+      "duration": 1.600000023841858,
+      "native_aliases": [],
+      "decks": [
+        "竞技-雷火沸动",
+        "竞技-巳剑",
+        "竞技-K9征服斗魂",
+        "经典-十二兽",
+        "经典-幻影骑士团",
+        "经典-彼岸",
+        "经典-恐龙",
+        "入魔·俄菲翁封锁",
+        "天空龙·荷鲁斯复活",
+        "妖仙兽·镰鼬回手",
+        "巨神兵·荷鲁斯解场",
+        "幻煌龙·帕西菲斯控制",
+        "影灵衣·神魔镜仪式",
+        "救祓少女·圣母驱魔",
+        "时间潜行者·表盘控制",
+        "机壳·工具解放",
+        "源数·坏兽突破",
+        "红莲魔兽·除外强攻",
+        "邪恶双子·卫星闪灵",
+        "阿匹卜·王之神殿",
+        "黄金国·永生药控制",
+        "齿轮·无限起动地机械",
+        "齿轮·机甲续航"
+      ],
+      "native_binding": {
+        "prefab": "P15524",
+        "director_id": "3772854823361259105",
+        "skeleton_animation_id": "5073805974088760444",
+        "skeleton_data": "P15524JS_SkeletonData",
+        "skeleton_data_id": "-8808302307982002694",
+        "skeleton_json": "P15524JS",
+        "atlas_asset": "P15524_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "-7832220290128104273",
+        "animation_reference": "animation3",
+        "animation_reference_id": "3187528721113796115",
+        "clip_asset_id": "-2435510270817665879",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.0015000000260770308,
+          0.0015000000260770308
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "天霆号 阿宙斯",
+        "type": 8388641,
+        "atk": 3000,
+        "def": 3000,
+        "level": 12,
+        "attribute": 16,
+        "link": 0
+      }
+    },
+    {
+      "id": "44146295",
+      "code": 44146295,
+      "source_code": 44146295,
+      "name": "冰剑龙 幻冰龙",
+      "image": "/card-art/44146295",
+      "atlas": "/assets/mac-cutins/44146295/P17069.atlas",
+      "skeleton": "/assets/mac-cutins/44146295/P17069.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [
+        44146296
+      ],
+      "decks": [
+        "竞技-星辰",
+        "竞技-烙印"
+      ],
+      "native_binding": {
+        "prefab": "P17069",
+        "director_id": "6267924593725295395",
+        "skeleton_animation_id": "-4306188258228441325",
+        "skeleton_data": "P17069JS_SkeletonData",
+        "skeleton_data_id": "559769484259740827",
+        "skeleton_json": "P17069JS",
+        "atlas_asset": "P17069_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "-5210654365324449251",
+        "animation_reference": "P17069animation",
+        "animation_reference_id": "-2813179209890502926",
+        "clip_asset_id": "-5689433442963745303",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.0016500000286847338,
+          0.0016500000286847338
+        ],
+        "position": [
+          0.0,
+          -0.27000001072883606
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "冰剑龙 幻冰龙",
+        "type": 97,
+        "atk": 3000,
+        "def": 2500,
+        "level": 8,
+        "attribute": 32,
+        "link": 0
+      }
+    },
+    {
+      "id": "99726621",
+      "code": 99726621,
+      "source_code": 99726621,
+      "name": "铁兽战线 凶鸟之施莱格",
+      "image": "/card-art/99726621",
+      "atlas": "/assets/mac-cutins/99726621/P15527.atlas",
+      "skeleton": "/assets/mac-cutins/99726621/P15527.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [],
+      "decks": [
+        "经典-铁兽"
+      ],
+      "native_binding": {
+        "prefab": "P15527",
+        "director_id": "-9197053105939802009",
+        "skeleton_animation_id": "-7884206955461505983",
+        "skeleton_data": "P15527JS_SkeletonData",
+        "skeleton_data_id": "2135735806132318003",
+        "skeleton_json": "P15527JS",
+        "atlas_asset": "P15527_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "9071866237325308730",
+        "animation_reference": "animation",
+        "animation_reference_id": "-1513078197655314034",
+        "clip_asset_id": "-2545186174165507125",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.001800000031292437,
+          0.001800000031292437
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "铁兽战线 凶鸟之施莱格",
+        "type": 67108897,
+        "atk": 3000,
+        "def": 45,
+        "level": 4,
+        "attribute": 32,
+        "link": 4
+      }
+    },
+    {
+      "id": "42632209",
+      "code": 42632209,
+      "source_code": 42632209,
+      "name": "炎斩机 终末西格马",
+      "image": "/card-art/42632209",
+      "atlas": "/assets/mac-cutins/42632209/P14751.atlas",
+      "skeleton": "/assets/mac-cutins/42632209/P14751.json",
+      "animation": "animation_kde",
+      "duration": 1.6167000532150269,
+      "native_aliases": [],
+      "decks": [
+        "经典-相剑",
+        "经典-斩机"
+      ],
+      "native_binding": {
+        "prefab": "P14751",
+        "director_id": "2829852101779776708",
+        "skeleton_animation_id": "-5668632258915558025",
+        "skeleton_data": "P14751JS_SkeletonData",
+        "skeleton_data_id": "4958633421927435112",
+        "skeleton_json": "P14751JS",
+        "atlas_asset": "P14751_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "-5016566525435288203",
+        "animation_reference": "animation_kde",
+        "animation_reference_id": "8583537661236049343",
+        "clip_asset_id": "2207299699371843449",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.001999999985098838,
+          0.001999999985098838
+        ],
+        "position": [
+          0.0,
+          0.36000001430511475
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "炎斩机 终末西格马",
+        "type": 8225,
+        "atk": 3000,
+        "def": 0,
+        "level": 12,
+        "attribute": 4,
+        "link": 0
+      }
+    },
+    {
+      "id": "34909328",
+      "code": 34909328,
+      "source_code": 34909328,
+      "name": "雷火沸动死旋爆震机",
+      "image": "/card-art/34909328",
+      "atlas": "/assets/mac-cutins/34909328/P20578.atlas",
+      "skeleton": "/assets/mac-cutins/34909328/P20578.json",
+      "animation": "animation",
+      "duration": 1.600000023841858,
+      "native_aliases": [],
+      "decks": [
+        "竞技-雷火沸动"
+      ],
+      "native_binding": {
+        "prefab": "P20578",
+        "director_id": "-137015865964408350",
+        "skeleton_animation_id": "3083663997724053176",
+        "skeleton_data": "P20578JS_SkeletonData",
+        "skeleton_data_id": "6380055487418826482",
+        "skeleton_json": "P20578JS",
+        "atlas_asset": "P20578_Atlas",
+        "track": "Spine Animation State Track",
+        "track_id": "3898942601764267633",
+        "animation_reference": "animation",
+        "animation_reference_id": "6373871628556425372",
+        "clip_asset_id": "-1087820210331424995",
+        "clip_start": 0.0,
+        "clip_in": 0.0,
+        "time_scale": 1.0
+      },
+      "runtime": "Spine 4.2",
+      "native_view": {
+        "scale": [
+          0.001599999928474427,
+          0.001599999928474427
+        ],
+        "position": [
+          0.0,
+          0.0
+        ],
+        "z": 0.0,
+        "camera_position": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": -10.0
+        },
+        "orthographic": false,
+        "orthographic_size": 5.0,
+        "field_of_view": 30.0
+      },
+      "native_card": {
+        "name": "雷火沸动死旋爆震机",
+        "type": 8388641,
+        "atk": 3000,
+        "def": 2500,
+        "level": 4,
+        "attribute": 16,
+        "link": 0
+      }
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 .DS_Store
 __pycache__/
 *.pyc
+*.cpuprofile
+*.heapsnapshot
 .tools/*
 !.tools/dotnet8/
 !.tools/mono-cecil-0.11.6/
@@ -32,3 +34,18 @@ vendor/MDPro3-mac-metadata/*
 # Keep the complete pinned SDK, including any nested bin/obj paths.
 !.tools/dotnet8/**
 !.tools/mono-cecil-0.11.6/**
+
+# Web account data, model credentials, copied deployment resources.
+web/data/
+web/resources/
+web/config.json
+web/server.local.json
+web/*.local.json
+web/.env.local
+
+# Local deployment state and credentials in the platform layout.
+deploy/**/*.local.json
+deploy/**/.env
+deploy/**/.env.*
+!deploy/**/compose.env.example
+var/

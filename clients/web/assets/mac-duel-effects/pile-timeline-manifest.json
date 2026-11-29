@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "source": "MDPro3 publisher DuelCardMove Timeline bundles",
+  "implementation_source": "GameCard.SequenceFromGrave; GameCard.SequenceToGrave; GameCard.SequenceToExclude",
+  "subset": "Original front/back/side meshes, hierarchy, position/rotation/scale, material RGBA, activation tracks and the original single stationary flash burst. Unity fake lighting is rendered with unlit card materials.",
+  "variants": [
+    {
+      "name": "DuelFromGrave01",
+      "duration": 583.333333,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelFromGrave01",
+      "source_sha256": "d89132cad7f04008cc3ab1156e70a168c69da92cb4f98cb6820b7e7047cdda78",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelFromExclude01",
+      "duration": 583.333333,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelFromExclude01",
+      "source_sha256": "d9e25009ddd161d4bb6cac7449589705cd193f813b57c256d3d90d37be0ce727",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelToGrave01",
+      "duration": 500.0,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToGrave01",
+      "source_sha256": "efa6bf76328faadbc72429e53e3774321c4c5bbb83e2a93a23c06c6151dc65f4",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelToGrave02",
+      "duration": 500.0,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToGrave02",
+      "source_sha256": "4c742aa79fc8e6bc3ce6fb9664f092d2ec53ec07ac0fd6efe065d50b8c514261",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelToGrave03",
+      "duration": 500.0,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToGrave03",
+      "source_sha256": "066ce9fc2197278412aaa9f131da4e3444a1c9e67ee531c817287682d2dd730e",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelToGrave04",
+      "duration": 500.0,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToGrave04",
+      "source_sha256": "d51d6db3e878570be6f207db180a605840a29a59d02e3f72a1c2b26ec96ff59d",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelToGrave05",
+      "duration": 500.0,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToGrave05",
+      "source_sha256": "ffc8b529dec61cdba8fc637b7a494f207bf8ffe44578f8eba37c5805bf0f1936",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelToExclude01",
+      "duration": 500.0,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToExclude01",
+      "source_sha256": "cb4f47bb63668830313f11212410aaf85e89a7d8c87594589a57b7df4286f4ad",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelToExclude02",
+      "duration": 500.0,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToExclude02",
+      "source_sha256": "f8f79b8ab81676118e3d058096e16710fdcd9ef4a193143ce9e448224640f915",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelToExclude03",
+      "duration": 500.0,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToExclude03",
+      "source_sha256": "42890cac8795c1e07950b459f49a377a330fa9f64d7a7e44f3a2a6552e25f589",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelToExclude04",
+      "duration": 500.0,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToExclude04",
+      "source_sha256": "0cf351aadfe55b4667b43c5c0625b1b773082fd4b4e47be9587d4ba6f669e702",
+      "mesh_count": 6,
+      "particle_count": 1
+    },
+    {
+      "name": "DuelToExclude05",
+      "duration": 500.0,
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToExclude05",
+      "source_sha256": "2c3be811121f3b2caec84d2e50b26abb89a05b2c0b969055ce868fd65854381d",
+      "mesh_count": 6,
+      "particle_count": 1
+    }
+  ],
+  "items": [
+    {
+      "path": "/assets/mac-duel-effects/pile-images-img-chara-bglow-bdc6232bea01.png",
+      "name": "_images_img_chara_bgLow",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToExclude05",
+      "object_id": "744938879124961514",
+      "width": 8,
+      "height": 512,
+      "sha256": "100157f1720de4d750e9fdcdf1953ea637418f16b078da96b17ea72ab28df46d"
+    },
+    {
+      "path": "/assets/mac-duel-effects/pile-effcardeffect-decide00-01-c69a4f961906.png",
+      "name": "EFFCardEffect_DECIDE00_01",
+      "source_bundle": "vendor/MDPro3-mac/StandaloneOSX/MasterDuel/Timeline/DuelCardMove/DuelToExclude05",
+      "object_id": "173444843588242189",
+      "width": 512,
+      "height": 512,
+      "sha256": "d81eaaf7341fff40a563cbad4dbad68cfcf7969ba1c0376c385c4fa700b2ffc5"
+    }
+  ]
+}
